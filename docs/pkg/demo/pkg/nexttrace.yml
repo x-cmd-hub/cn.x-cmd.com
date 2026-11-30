@@ -1,0 +1,6 @@
+zh:
+  - name: nexttrace
+    desc: 可视化路由跟踪工具，支持多种 IP 数据库，助你深入解析网络路径
+    btn: 路由跟踪
+    demo: <iframe src="//player.bilibili.com/player.html?isOutside=true&aid=113520196718232&bvid=BV1DqUUYQER2&cid=26876249710&p=1" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"></iframe>
+en:

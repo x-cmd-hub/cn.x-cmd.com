@@ -1,0 +1,6 @@
+zh:
+  - name: chatgpt
+    desc: ChatGPT 聊天助手，带你体验高效的多轮对话，智能上下文记忆
+    btn: 聊天助手
+    demo: <iframe src="//player.bilibili.com/player.html?isOutside=true&aid=113525951299888&bvid=BV1xPBqYJEdX&cid=26903120765&p=1" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"></iframe>
+en:

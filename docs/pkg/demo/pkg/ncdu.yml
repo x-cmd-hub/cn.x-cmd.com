@@ -1,0 +1,7 @@
+zh:
+  - name: ncdu
+    desc: 类似于 du 命令的磁盘使用分析器
+    demo: <iframe src="//player.bilibili.com/player.html?isOutside=true&aid=113039043070027&bvid=BV1cesKeGE2g&cid=25620777284&p=1" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"></iframe>
+    btn: 磁盘使用分析器
+
+en:

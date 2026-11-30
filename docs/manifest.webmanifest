@@ -1,0 +1,35 @@
+{
+  "name": "X-CMD",
+  "short_name": "X-CMD",
+  "description": "X-CMD 为 AI Agent 注入 Shell 超能力。X-CMD（读作 X Command）是为 POSIX Shell（bash、zsh、ash、dash）设计的现代工具库，让 Shell 拥有媲美 Python 标准库的强大能力。可与 Claude Code、OpenClaw、Codex 等 AI Agent 协同使用；内置 100+ 功能模块，秒级拉起 1000+ 命令行工具。",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#191919",
+  "lang": "en",
+  "scope": "/",
+  "id": "/",
+  "icons": [
+    {
+      "src": "/icons/apple-touch-120x120.png",
+      "sizes": "120x120",
+      "type": "image/png"
+    },
+    {
+      "src": "/pwa-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/pwa-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "/icons/logo-origin.svg",
+      "sizes": "165x165",
+      "type": "image/svg",
+      "purpose": "any maskable"
+    }
+  ]
+}

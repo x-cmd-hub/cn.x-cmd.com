@@ -1,0 +1,12 @@
+
+zh:
+  - name: fd
+    desc: 文件查找工具，能作为 find 命令的替代品
+    btn: 文件查找工具
+    demo: <iframe src="//player.bilibili.com/player.html?isOutside=true&aid=113241929876916&bvid=BV1ExxSe8E6f&cid=26119703315&p=1" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"></iframe>
+  - name: fd
+    desc: 控制搜索范围和输出结果
+    btn: 控制搜索范围和输出结果
+    demo: <iframe src="//player.bilibili.com/player.html?isOutside=true&aid=113248103826569&bvid=BV1cz4FehEDP&cid=26136347431&p=1" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"></iframe>
+
+en:

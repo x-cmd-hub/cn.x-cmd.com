@@ -1,0 +1,15 @@
+
+zh:
+  - name: bat
+    desc: cat 命令现代化替代品，终端用户必备工具
+    btn: cat 命令替代品
+    demo: <iframe src="//player.bilibili.com/player.html?isOutside=true&aid=113176028909389&bvid=BV1pAtyeoEsz&cid=25950489135&p=1" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"></iframe>
+  - name: bat
+    desc: 控制输出样式
+    btn: 控制输出样式
+    demo: <iframe src="//player.bilibili.com/player.html?isOutside=true&aid=113181229911137&bvid=BV1JpsCe5EUs&cid=25682580978&p=1" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"></iframe>
+  - name: bat
+    desc: 查看多个文件
+    btn: 查看多个文件
+    demo: <iframe src="//player.bilibili.com/player.html?isOutside=true&aid=113206764767074&bvid=BV1yEsoeWE18&cid=26022645633&p=1" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"></iframe>
+en:

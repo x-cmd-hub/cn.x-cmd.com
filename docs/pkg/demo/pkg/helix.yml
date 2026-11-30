@@ -1,0 +1,7 @@
+
+zh:
+  - name: helix
+    desc: 用 Rust 打造的文本编辑器，内置 LSP 和语法高亮，兼容 Vim 用户习惯
+    btn: 文本编辑器
+    demo: <iframe src="//player.bilibili.com/player.html?isOutside=true&aid=113501674671906&bvid=BV1TVUnYvEo6&cid=26817988326&p=1" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"></iframe>
+en:

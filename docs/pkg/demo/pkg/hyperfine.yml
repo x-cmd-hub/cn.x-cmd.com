@@ -1,0 +1,7 @@
+
+zh:
+  - name: hyperfine
+    desc: 终端基准测试神器，轻松掌控命令性能，从冷启动到热运行
+    btn: 基准测试
+    demo: <iframe src="//player.bilibili.com/player.html?isOutside=true&aid=113560445259486&bvid=BV1ZqzhYxExJ&cid=27076333115&p=1" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"></iframe>v
+en:

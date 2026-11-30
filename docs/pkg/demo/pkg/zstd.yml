@@ -1,0 +1,7 @@
+
+zh:
+  - name: zstd
+    desc: 极速压缩，无损还原，可解压多种压缩格式
+    btn: 压缩与解压
+    demo: <iframe src="//player.bilibili.com/player.html?isOutside=true&aid=113503989926761&bvid=BV1RCUpYQED9&cid=26826571982&p=1" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"></iframe>
+en:

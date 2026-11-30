@@ -1,0 +1,12 @@
+zh:
+  - name: ctop
+    desc: 实时监控 docker 容器的资源使用情况
+    btn: 实时监控
+    demo: <iframe src="//player.bilibili.com/player.html?isOutside=true&aid=113045636516026&bvid=BV1dJHTefEot&cid=25643125613&p=1" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"></iframe>
+  - name: ctop
+    desc: 高效管理和搜索 docker 容器
+    btn: 管理和搜索
+    demo: <iframe src="//player.bilibili.com/player.html?isOutside=true&aid=113055518297058&bvid=BV1cdnZe5E4e&cid=25671828908&p=1" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"></iframe>
+
+en:
+

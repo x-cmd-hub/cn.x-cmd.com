@@ -1,0 +1,7 @@
+
+zh:
+  - name: tcping
+    desc: 基于 TCP 协议的 ping，轻松验证 TCP 端口的连通性和延迟
+    btn: 验证 TCP 端口的连通性和延迟
+    demo: <iframe src="//player.bilibili.com/player.html?isOutside=true&aid=113893657545682&bvid=BV15sFNewEzN&cid=28089977278&p=1" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"></iframe>
+en:

@@ -1,0 +1,22 @@
+zh:
+  - name: fzf
+    desc: 通用命令行模糊查找器
+    btn: 命令行模糊查找器
+    demo: <iframe src="//player.bilibili.com/player.html?isOutside=true&aid=1356427160&bvid=BV1Ez421i7EU&cid=1624599667&p=1" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"></iframe>
+  - name: fzf
+    desc: 强大的模糊搜索工具，一条命令颠覆你的命令行交互体验
+    btn: 模糊搜索工具
+    demo: <iframe src="//player.bilibili.com/player.html?isOutside=true&aid=113904898344325&bvid=BV18gFseVEus&cid=28123203399&p=1" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"></iframe>
+  - name: fzf
+    desc: 轻松集成交互式模糊搜索，全面增强命令行工具的交互体验和搜索效率
+    btn: 增强交互体验和搜索效率
+    demo: <iframe src="//player.bilibili.com/player.html?isOutside=true&aid=113917833514499&bvid=BV1YMF7ehE6Q&cid=28153810645&p=1" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"></iframe>
+  - name: fzf
+    desc: fzf 颜值大改造，自定义界面布局与配色，打造炫酷终端
+    btn: 自定义界面布局与配色
+    demo: <iframe src="//player.bilibili.com/player.html?isOutside=true&aid=113940432490179&bvid=BV1TNPoerEjG&cid=28202634221&p=1" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"></iframe>
+  - name: fzf
+    desc: fzf 隐藏技巧，教你扩展 UI 界面的预览窗口与快捷键功能
+    btn: 扩展 UI 界面
+    demo: <iframe src="//player.bilibili.com/player.html?isOutside=true&aid=113955833974500&bvid=BV1MyNJeVEZW&cid=28241626449&p=1" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"></iframe>
+en:

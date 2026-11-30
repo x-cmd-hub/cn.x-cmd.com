@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <sitemap><loc>https://cn.x-cmd.com/sitemap-main.xml</loc></sitemap>
+  <sitemap><loc>https://cn.x-cmd.com/sitemap-install.xml</loc></sitemap>
+  <sitemap><loc>https://cn.x-cmd.com/sitemap-pkg.xml</loc></sitemap>
+  <sitemap><loc>https://cn.x-cmd.com/sitemap-blog.xml</loc></sitemap>
+  <sitemap><loc>https://cn.x-cmd.com/sitemap-cve.xml</loc></sitemap>
+  <sitemap><loc>https://cn.x-cmd.com/sitemap-cwe.xml</loc></sitemap>
+  <sitemap><loc>https://cn.x-cmd.com/sitemap-deb.xml</loc></sitemap>
+  <sitemap><loc>https://cn.x-cmd.com/sitemap-rpm.xml</loc></sitemap>
+</sitemapindex>

@@ -1,0 +1,12 @@
+
+zh:
+  - name: ripgrep
+    desc: 文本搜索工具，能作为 grep 命令的替代品
+    btn: 文本搜索工具
+    demo: <iframe src="//player.bilibili.com/player.html?isOutside=true&aid=113225085551954&bvid=BV1zcxxebEYe&cid=26072973960&p=1" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"></iframe>
+  - name: ripgrep
+    desc: 控制搜索范围和输出结果
+    btn: 控制搜索范围和输出结果
+    demo: <iframe src="//player.bilibili.com/player.html?isOutside=true&aid=113229296567989&bvid=BV1NrxaexErv&cid=26085362635&p=1" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"></iframe>
+
+en:

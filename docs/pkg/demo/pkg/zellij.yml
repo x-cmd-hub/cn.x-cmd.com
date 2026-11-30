@@ -1,0 +1,7 @@
+
+zh:
+  - name: zellij
+    desc: 终端复用器，能作为 tmux 的替代品
+    btn: 终端复用器
+    demo: <iframe src="//player.bilibili.com/player.html?isOutside=true&aid=113280232194690&bvid=BV1SR2MYcEAX&cid=26221217357&p=1" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"></iframe>
+en:

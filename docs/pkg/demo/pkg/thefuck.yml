@@ -1,0 +1,10 @@
+zh:
+  - name: thefuck
+    desc: 终端命令纠错工具
+    btn: 命令纠正
+    demo: <iframe src="//player.bilibili.com/player.html?isOutside=true&aid=112963428027204&bvid=BV17hexe7EdW&cid=500001649861546&p=1" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"></iframe>
+en:
+  - name: thefuck
+    desc: correct previously typed incorrect commands
+    btn: CMD correction
+    demo: <iframe width="560" height="315" src="https://www.youtube.com/embed/HlI55s20feo?si=lREO8SHyDemkG-QT" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>

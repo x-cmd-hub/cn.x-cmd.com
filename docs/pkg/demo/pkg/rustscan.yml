@@ -1,0 +1,7 @@
+
+zh:
+  - name: rustscan
+    desc: 专为安全从业者打造的端口扫描工具，全面集成 Nmap 和脚本引擎
+    btn: 端口扫描
+    demo: <iframe src="//player.bilibili.com/player.html?isOutside=true&aid=113548466325091&bvid=BV1UHzGY9EXh&cid=27039302240&p=1" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"></iframe>
+en:

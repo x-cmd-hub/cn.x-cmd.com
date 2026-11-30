@@ -1,0 +1,7 @@
+
+zh:
+  - name: ascii-image-converter
+    desc: 图像转换，将图片变为 ASCII 艺术画
+    btn: 图像转换 ASCII
+    demo: <iframe src="//player.bilibili.com/player.html?isOutside=true&aid=113287882605107&bvid=BV19R22YyEuz&cid=26241139250&p=1" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"></iframe>
+en:

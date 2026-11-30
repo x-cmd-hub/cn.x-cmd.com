@@ -1,0 +1,6 @@
+zh:
+  - name: procs
+    desc: 实时进程监控，ps 的理想替代品，Rust 编写
+    btn: 实时进程监控
+    demo: <iframe src="//player.bilibili.com/player.html?isOutside=true&aid=113382271290752&bvid=BV1LZ1GYQEdX&cid=26496533102&p=1" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"></iframe>
+en:

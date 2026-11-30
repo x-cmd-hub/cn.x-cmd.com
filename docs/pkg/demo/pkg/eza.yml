@@ -1,0 +1,14 @@
+zh:
+  - name: eza
+    desc: ls 命令的现代替代品
+    btn: 查看目录
+    demo: <iframe src="//player.bilibili.com/player.html?isOutside=true&aid=113201010183555&bvid=BV1PMxVeKEsM&cid=26007570102&p=1" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"></iframe>
+  - name: eza
+    desc: 文件排序
+    btn: 文件排序
+    demo: <iframe src="//player.bilibili.com/player.html?isOutside=true&aid=113208660592906&bvid=BV18msoeeEzf&cid=26028606168&p=1" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"></iframe>
+  - name: eza
+    desc: 搭配第三方工具使用 (find, fzf, rg)
+    btn: 搭配其他工具
+    demo: <iframe src="//player.bilibili.com/player.html?isOutside=true&aid=113213223994315&bvid=BV1ZGxTeMEPr&cid=26040667502&p=1" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"></iframe>
+en:

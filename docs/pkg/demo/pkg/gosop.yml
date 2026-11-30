@@ -1,0 +1,14 @@
+zh:
+  - name: gosop
+    desc: gpg 命令的替代方案，轻松生成 OpenPGP 密钥对，快速加密解密数据
+    btn: gpg 命令的替代方案
+    demo: <iframe src="//player.bilibili.com/player.html?isOutside=true&aid=113860807754239&bvid=BV1DswseSEqs&cid=27979025138&p=1" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"></iframe>
+  - name: gosop
+    desc: 轻松创建和验证数字签名，确保数据完整性
+    btn: 创建和验证数字签名
+    demo: <iframe src="//player.bilibili.com/player.html?isOutside=true&aid=113870823753889&bvid=BV16bf8YrE8G&cid=28011203633&p=1" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"></iframe>
+  - name: gosop
+    desc: 多重加密与格式转换，全面提升信息安全
+    btn: 多重加密与格式转换
+    demo: <iframe src="//player.bilibili.com/player.html?isOutside=true&aid=113882433586532&bvid=BV1rGfHYnEvy&cid=28052226556&p=1" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"></iframe>
+en:

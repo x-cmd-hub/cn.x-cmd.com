@@ -1,0 +1,10 @@
+zh:
+  - name: tig
+    desc: Git 可视化神器，让你的代码管理更轻松
+    btn: 代码管理
+    demo: <iframe src="//player.bilibili.com/player.html?isOutside=true&aid=113084123319298&bvid=BV11gpMemExU&cid=25748899713&p=1" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"></iframe>
+  - name: tig
+    desc: 带你体验 Git 的交互式提交代码流程
+    btn: 交互式提交
+    demo: <iframe src="//player.bilibili.com/player.html?isOutside=true&aid=113141434419258&bvid=BV13g4DeWEsV&cid=25870862013&p=1" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"></iframe>
+en:
