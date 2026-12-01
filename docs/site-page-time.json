@@ -3216,8 +3216,8 @@
     "contentChangedAt": "2026-11-28T03:13:10Z"
   },
   "/blog/261130/": {
-    "contentHash": "sha256:432ad583ccc63ea9a1ecaf4fea6e08d33a859067ccfa597b0f4078c4181248d3",
-    "contentChangedAt": "2026-11-30T02:03:55Z"
+    "contentHash": "sha256:50b6cce12e73600f95d40cd6b2fb395443492dd0fe48981826bb3ceb04bdf737",
+    "contentChangedAt": "2026-12-01T11:47:01Z"
   },
   "/contact/": {
     "contentHash": "sha256:01badff0ed2a5b13744a644f14bba55e414b9d16e983d71b663bf05253b87d1c",
@@ -3260,100 +3260,100 @@
     "contentChangedAt": "2026-10-21T18:21:37Z"
   },
   "/dbnomics/": {
-    "contentHash": "sha256:e385bb9d1f25ce5cd2a0ca52f8477719a0c4fcfc3e5c563665e6daaa3e7fbad6",
-    "contentChangedAt": "2026-11-02T14:33:45Z"
+    "contentHash": "sha256:bbc302818345c104fea90ff5ec904378b7cf67960c6a4b0d865f60bacfe1482b",
+    "contentChangedAt": "2026-12-01T11:47:01Z"
   },
   "/dbnomics/beveridge-curve/": {
-    "contentHash": "sha256:09f159fcd9f20d78c8cab83cbfb4d8816e78913e6df19ffcce939092bf5f62d8",
-    "contentChangedAt": "2026-11-02T14:33:45Z"
+    "contentHash": "sha256:46d640c4911a9c1457e1cac328dfa6563de4d382ae8737a4e6e697e2277849f7",
+    "contentChangedAt": "2026-12-01T11:47:01Z"
   },
   "/dbnomics/china-provinces/": {
-    "contentHash": "sha256:44326d25375ccf08198abcc32e1ef38e52ba7ae8720db0b2d440c077d86ecc1e",
-    "contentChangedAt": "2026-11-27T05:01:00Z"
+    "contentHash": "sha256:5071d12daa56487a5d8dda93c563cc85de6e910f70c8586e2a14da89b8a9350d",
+    "contentChangedAt": "2026-12-01T11:47:01Z"
   },
   "/dbnomics/demography-savings/": {
-    "contentHash": "sha256:f6a35591976a2331d8af68560ee4bee29a296812ec2bb9185fc94c09557f1d54",
-    "contentChangedAt": "2026-11-02T14:33:45Z"
+    "contentHash": "sha256:48d47aaac6dc46916625e1df9fe3f1e9ec1f5cc7171fcec2ac04dd336109603f",
+    "contentChangedAt": "2026-12-01T11:47:01Z"
   },
   "/dbnomics/europe-convergence/": {
-    "contentHash": "sha256:f06e536ea14f1e44de07af6972d63cf3a1b54b54fb32dfcc71fd9fb932eaf3f4",
-    "contentChangedAt": "2026-11-02T14:33:45Z"
+    "contentHash": "sha256:acf32b9b2e4ea4a31166221224ad653459bea9c941768804515f68b84e0a158b",
+    "contentChangedAt": "2026-12-01T11:47:01Z"
   },
   "/dbnomics/external-balance/": {
-    "contentHash": "sha256:6876acb8a322e00deb4437627da03d69376ce8fe67a5d38e00f4a7f1e8a6b5a9",
-    "contentChangedAt": "2026-11-02T14:33:45Z"
+    "contentHash": "sha256:38ed1fa79dd9e31b58b2576caa51c99de2d199793b441be82c97acde930eec1c",
+    "contentChangedAt": "2026-12-01T11:47:01Z"
   },
   "/dbnomics/french-debt-sustainability/": {
-    "contentHash": "sha256:dae9cbe407cee2bd21cfecc68a97afe1e04598c3c0d649a1b77ceb066403bd03",
-    "contentChangedAt": "2026-11-02T14:33:45Z"
+    "contentHash": "sha256:e95859f5fcd2cfd4e66ab515745d6696ba96d4c8df7914233cea040e0b721fb2",
+    "contentChangedAt": "2026-12-01T11:47:01Z"
   },
   "/dbnomics/gdp-trade-balance/": {
     "contentHash": "sha256:1a2c88d82405981ecb2630949beb3c5cb434649ac54483b5318f7387d0be8528",
     "contentChangedAt": "2026-10-28T12:48:11Z"
   },
   "/dbnomics/gdp/": {
-    "contentHash": "sha256:bfbfb8c66c98e43fed306de0a0101ca5bd60ffcd37cb224ad79832103aff64d5",
-    "contentChangedAt": "2026-11-02T14:33:45Z"
+    "contentHash": "sha256:5f599ed2d49d952052090da43910f659eae235a8fd7b35caeaf1cf5899a395e7",
+    "contentChangedAt": "2026-12-01T11:47:01Z"
   },
   "/dbnomics/government-debt/": {
-    "contentHash": "sha256:9d3b425c2f86a6c9c88d4601c56dba5b392cd3e1206704b37708809934db4473",
-    "contentChangedAt": "2026-11-02T14:33:45Z"
+    "contentHash": "sha256:812592346abd2fb0acdb3d3e333bc4a9562d617d9c7dd1c36b5e64f0ab2f7c88",
+    "contentChangedAt": "2026-12-01T11:47:01Z"
   },
   "/dbnomics/growth-trade-balance/": {
-    "contentHash": "sha256:e707d9a8266967b7ea96040a18471a396e1c7a048047e1d8e6ccb71a59856413",
-    "contentChangedAt": "2026-11-02T14:33:45Z"
+    "contentHash": "sha256:ab54ccc0bdcf4f49d5f173d17a1ee6e3850871d9026385517d4d0d9b9015ec71",
+    "contentChangedAt": "2026-12-01T11:47:01Z"
   },
   "/dbnomics/growth/": {
-    "contentHash": "sha256:21bca72cc33fedf66bdb2925117958ebcfbc7fbd2cc0413162b1a97d8cd99c14",
-    "contentChangedAt": "2026-11-02T14:33:45Z"
+    "contentHash": "sha256:a48b34c5a8fbe511ee88106ac1f75fbce4ce1929cccd2125406ffa6e4a962df3",
+    "contentChangedAt": "2026-12-01T11:47:01Z"
   },
   "/dbnomics/inflation/": {
-    "contentHash": "sha256:978262a87e30d18ce5eca662f9597bea88ac06a7e801260a72ba364cf813c692",
-    "contentChangedAt": "2026-11-02T14:33:45Z"
+    "contentHash": "sha256:7145e3b36818259082bf139d9faf05e8a098d52efb24bf61d74a5f0c2328d19e",
+    "contentChangedAt": "2026-12-01T11:47:01Z"
   },
   "/dbnomics/laffer-curve/": {
-    "contentHash": "sha256:5b5457fc09461588b8e223b9c79198ab082e7dbaae1c00f54467d5c051b37468",
-    "contentChangedAt": "2026-11-02T14:33:45Z"
+    "contentHash": "sha256:1a91aaf57a26c0aca13245938ff75446049cd6da17468239b850bf6e20f2e96a",
+    "contentChangedAt": "2026-12-01T11:47:01Z"
   },
   "/dbnomics/macroeconomic-outlook/": {
-    "contentHash": "sha256:3bb39fee09052f749bca8966a3e4a5b084c5dc0c75865f8cb9b0e4586329b84b",
-    "contentChangedAt": "2026-11-02T14:33:45Z"
+    "contentHash": "sha256:2df0e05e4fe3442c3397d5c9d7e654b6455db01335579b272a51b919d549e89a",
+    "contentChangedAt": "2026-12-01T11:47:01Z"
   },
   "/dbnomics/okuns-law/": {
-    "contentHash": "sha256:3ad174e75df9b1caf2bd313182baf8ad028cfe3195a2e63542d271fd2cdebeea",
-    "contentChangedAt": "2026-11-02T14:33:45Z"
+    "contentHash": "sha256:49a2498f612340f062a49b50a8e37d56f30be7d28df233571f9e7e1300516822",
+    "contentChangedAt": "2026-12-01T11:47:01Z"
   },
   "/dbnomics/phillips-curve/": {
-    "contentHash": "sha256:86782e226aa356c8be9bebb2ad92b0ed89ebc93b2e8da8983ef9c0f2a0aa1b3c",
-    "contentChangedAt": "2026-11-02T14:33:45Z"
+    "contentHash": "sha256:9ceb519e2f06e74ba79978d95d4769c97d79b23e46f098994951d186d8d60eef",
+    "contentChangedAt": "2026-12-01T11:47:01Z"
   },
   "/dbnomics/policy-rates/": {
-    "contentHash": "sha256:f6475a929ad35fb6c94935e0790f3f8cc8b22f04564c428f0501bc9656659b06",
-    "contentChangedAt": "2026-11-02T14:33:45Z"
+    "contentHash": "sha256:eb25593740a60780ddbda6caf0e58a19378ec0dd4aa5cabcfc284136fb61e667",
+    "contentChangedAt": "2026-12-01T11:47:01Z"
   },
   "/dbnomics/three-economies/": {
-    "contentHash": "sha256:0fbc97a372a8ddf7f9b0d4e2a91cba85a23fbdd6e332bc2c760442f4487ed8fd",
-    "contentChangedAt": "2026-11-02T14:33:45Z"
+    "contentHash": "sha256:ae25560a7e732fe1da0079262a3a73bb6bdeed67d3bb37ef063e0432fe4c9bd8",
+    "contentChangedAt": "2026-12-01T11:47:01Z"
   },
   "/dbnomics/unemployment/": {
-    "contentHash": "sha256:ba5d5bddcd06b420203efd870c2120e795ce747963807ad59bf4d11a93505955",
-    "contentChangedAt": "2026-11-02T14:33:45Z"
+    "contentHash": "sha256:2dff42e1ddadb383441e519cedc451da7d471b6d8075fc0e6e6730b4683f12c8",
+    "contentChangedAt": "2026-12-01T11:47:01Z"
   },
   "/dbnomics/united-states/": {
-    "contentHash": "sha256:8c777ce1a6363d76d6d77502b6e4defb96e44610e8031d5d90202c50b85fd73e",
-    "contentChangedAt": "2026-11-02T14:33:45Z"
+    "contentHash": "sha256:43e3e78e8729f9896347588c441eef94695e7882b466ad5734b7f10fa62a25e0",
+    "contentChangedAt": "2026-12-01T11:47:01Z"
   },
   "/dbnomics/us-states/": {
-    "contentHash": "sha256:12f18fadc3490076ecac93bd5ea92803dac4ee9d7d6c818675f493f0c791d550",
-    "contentChangedAt": "2026-11-07T02:47:23Z"
+    "contentHash": "sha256:e1b8300df0587e81dc2952fecdac87adf970ae163d0b39e634c974b6e101da93",
+    "contentChangedAt": "2026-12-01T11:47:01Z"
   },
   "/dbnomics/us-yield-curve/": {
-    "contentHash": "sha256:9d2f5e4d115d0143b2659c9dffec4be11e1fd9fde49deff93ed0cf48dbab4d46",
-    "contentChangedAt": "2026-11-02T14:33:45Z"
+    "contentHash": "sha256:cb36699968166d779086044137073c1134dbdcab7324627187bb1a355ea4e4e7",
+    "contentChangedAt": "2026-12-01T11:47:01Z"
   },
   "/dbnomics/wagners-law/": {
-    "contentHash": "sha256:e2364009534e2c62c4b739a49acf732751d589af6a5e6d3956440b2bbe26ffc8",
-    "contentChangedAt": "2026-11-02T14:33:45Z"
+    "contentHash": "sha256:e9ace6053946733f17d5dd924a30c8fa0435fb2526c1bfd6b42308db24a733c2",
+    "contentChangedAt": "2026-12-01T11:47:01Z"
   },
   "/dbnomics/yield-curve/": {
     "contentHash": "sha256:207f9b91a1dde08f9aeb500cc7e0dad43d548485e9544a8917551cfb205a2aa2",
