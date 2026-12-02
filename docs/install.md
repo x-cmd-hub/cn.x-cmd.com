@@ -61,6 +61,7 @@ x install <软件名>
 - [ainovel-cli](/ainovel-cli): 多 Agent 实现的全自动 AI 小说生成工具
 - [aiwitch](/aiwitch): AI CLI（Codex、Claude Code）多账号管理器
 - [anthropic-cli](/anthropic-cli): Claude API 的 CLI
+- [antigravity-cli](/antigravity-cli): Google Antigravity 命令行工具：把 Antigravity 智能体的多步推理、多文件编辑与工具调用能力带进终端
 - [anything-llm](/anything-llm): 本地优先的强大 Agent 体验，让你拥有自己的智能而非租用
 - [apm](/apm): APM（Agent Package Manager）是面向 AI 编码代理的社区驱动依赖管理器，通过一份 apm.yml 清单即可在 Copilot、Claude Code、Cursor、OpenCode、Codex、Gemini、Windsurf、Kiro 等客户端之间声明、同步并治理指令、技能、插件与 MCP 服务器。
 - [architecture-diagram-generator](/architecture-diagram-generator): Cocoon-AI 开源的 Claude Skill，向 Claude 描述系统即可生成专业深色主题架构图（自包含 HTML 文件），内置 Copy/PNG/PDF 导出，零设计基础也能迭代。
