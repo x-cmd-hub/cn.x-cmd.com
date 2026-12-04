@@ -3388,8 +3388,8 @@
     "contentChangedAt": "2026-10-28T18:01:17Z"
   },
   "/draw/docs/": {
-    "contentHash": "sha256:42ace54a0ba1312cc453957205dbf299eaebacd43d0b6beb051a3c5fd531b4a1",
-    "contentChangedAt": "2026-11-11T09:31:31Z"
+    "contentHash": "sha256:fc7db879ab2ed4e435892bd3f99efa7508a0db0422175c79c9d82c3b55a1ed6d",
+    "contentChangedAt": "2026-12-04T11:17:48Z"
   },
   "/draw/docs/ai-coding-era/": {
     "contentHash": "sha256:4cb8874777fab3625abd18d93aaa52c1a76da3b05b79537f6b9edab487f911e6",
@@ -13236,8 +13236,8 @@
     "contentChangedAt": "2026-12-02T07:07:12Z"
   },
   "/install/yazi/": {
-    "contentHash": "sha256:45544ae87f1f75ee3c9d1bafc373199424ec25e2a4136b4d429f3c9bae28a99b",
-    "contentChangedAt": "2026-12-02T07:07:12Z"
+    "contentHash": "sha256:aa4a7b6c06ece5d295524082966ed7bcf0b0b1df6194292884fe4a8b3242f448",
+    "contentChangedAt": "2026-12-04T11:17:48Z"
   },
   "/install/yewtube/": {
     "contentHash": "sha256:597944c038a56117e81142002e236b6ace487719a77e7747ff903ae5900adda2",
@@ -13304,8 +13304,8 @@
     "contentChangedAt": "2026-12-02T07:07:12Z"
   },
   "/install/zellij/": {
-    "contentHash": "sha256:91cc9df02383220878f7833a6abcf5b575487fb8ffa15e1c68f92c2cfbdea24b",
-    "contentChangedAt": "2026-12-02T07:07:12Z"
+    "contentHash": "sha256:2b2da636ea8d743758fce120686e776714952eb33933a7acdc320db361a44228",
+    "contentChangedAt": "2026-12-04T11:17:48Z"
   },
   "/install/zen-browser/": {
     "contentHash": "sha256:bdd94fe2707f5da0ba230e05d322a642a2363d03210baa9dd260d2db6ea4a395",
@@ -23640,8 +23640,8 @@
     "contentChangedAt": "2026-06-22T15:50:39Z"
   },
   "/pkg/yazi/": {
-    "contentHash": "sha256:bae7d0d978abb59fe774ba1ed4af0366241b97ce9f0923210565590a25dee087",
-    "contentChangedAt": "2026-12-02T07:07:12Z"
+    "contentHash": "sha256:5b3edd378c4d9fe01dcd2aa61343842907972bd3c2da3a0157c0b871ed01827c",
+    "contentChangedAt": "2026-12-04T11:17:48Z"
   },
   "/pkg/yazi/1min/": {
     "contentHash": "sha256:149e43f3adf58e8eb6bc948374ee3b11f5f739bf1776c27cb7f9490a7745070b",
@@ -23680,8 +23680,8 @@
     "contentChangedAt": "2026-06-22T15:50:39Z"
   },
   "/pkg/zellij/": {
-    "contentHash": "sha256:47b0c258e55740596895f28e44e8dfade3805f14b66ca9622825ace45e6be661",
-    "contentChangedAt": "2026-12-02T07:07:12Z"
+    "contentHash": "sha256:fba93e3003a901b09828b385ff949f350d916c61f9a319cb745896f23dcc2d26",
+    "contentChangedAt": "2026-12-04T11:17:48Z"
   },
   "/pkg/zellij/1min/": {
     "contentHash": "sha256:7063a7d13868b9f2a0ef5eeeea6f50271a202d7e7ffa65c23a271d4df3f95dc5",
