@@ -68,8 +68,8 @@
     "contentChangedAt": "2026-10-31T10:51:50Z"
   },
   "/blog/": {
-    "contentHash": "sha256:9266058f1487ede3e8acfad03234c63a992032ce37100a1e2eb61e90b9a81b18",
-    "contentChangedAt": "2026-12-03T02:03:50Z"
+    "contentHash": "sha256:034e2c166968a95f04462d7412641d8fb4f1a75903c91cdeecfea1eb53a796c6",
+    "contentChangedAt": "2026-12-04T02:03:55Z"
   },
   "/blog/240503/": {
     "contentHash": "sha256:9d4c8bde40aae363c488c321a46566971aceabcd02d0092e72583cc69a559c83",
@@ -3226,6 +3226,10 @@
   "/blog/261203/": {
     "contentHash": "sha256:04f3b311c72a9dbf9fc2b8b17b98392fd12e71a3cf3e4bbee65d873e4e9aea44",
     "contentChangedAt": "2026-12-03T02:03:50Z"
+  },
+  "/blog/261204/": {
+    "contentHash": "sha256:e37e73409508d97dd8c3849e392d9fc288048a928b3bc1cead23a3324df4d5a8",
+    "contentChangedAt": "2026-12-04T02:03:55Z"
   },
   "/contact/": {
     "contentHash": "sha256:01badff0ed2a5b13744a644f14bba55e414b9d16e983d71b663bf05253b87d1c",

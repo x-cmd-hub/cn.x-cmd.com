@@ -4,7 +4,7 @@
         <title>X-CMD Blog</title>
         <link>https://cn.x-cmd.com/blog/</link>
         <description>X-CMD 官方博客，分享命令行工具、开发技巧与技术洞察。</description>
-        <lastBuildDate>Thu, 03 Dec 2026 22:17:55 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 04 Dec 2026 02:04:28 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <image>
@@ -14,6 +14,15 @@
         </image>
         <copyright>CC BY-NC-ND 4.0 2024 © 李均豪(Li Junhao)</copyright>
         <atom:link href="https://cn.x-cmd.com/feed.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[[261204] 扒了 1274 条开源发版记录：有人周更如时钟，有人 6 小时疯狂救火]]></title>
+            <link>https://cn.x-cmd.com/blog/261204/</link>
+            <guid isPermaLink="false">https://cn.x-cmd.com/blog/261204/</guid>
+            <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>发版时段</strong>：周四（26%）和 UTC 16—20 点最集中，不同项目时间分布反映各团队作息。</li><li><strong>节奏双峰</strong>：一边是 6—8 天的规律周更（如 Deno），另一边是 6 小时内紧急补丁（如 Ruff 占 16%），Neovim 则多超 15 天。</li><li><strong>包体膨胀</strong>：Deno 增至 42MB、Bun 增至 51.3MB，持续推高 CI、镜像与分发成本。</li><li><strong>说明演进</strong>：社区扩容推动 Release Notes 自动化（Bun、Ruff 外部贡献者激增），摘要则转向精选重点（Neovim 降至 5 条）。</li></ul><p><a href="https://cn.x-cmd.com/blog/261204/">阅读原文<a/></p>]]></content:encoded>
+            <author>official@x-cmd.com (X-CMD Blog)</author>
+            <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
+        </item>
         <item>
             <title><![CDATA[[261203] Ubuntu 把 cp、mv、rm 换成 Rust，真只是为了安全？]]></title>
             <link>https://cn.x-cmd.com/blog/261203/</link>
@@ -2700,15 +2709,6 @@
             <guid isPermaLink="false">https://cn.x-cmd.com/blog/250909/</guid>
             <pubDate>Tue, 09 Sep 2025 00:00:00 GMT</pubDate>
             <content:encoded><![CDATA[<p><b>TLDR</b></p><p><strong>Debian 13.1 已发布，主要更新包括：</strong></p><ul><li><strong>安全修复：</strong> 大量软件包（如 <code>linux</code> 内核、<code>git</code>、<code>imagemagick</code>、<code>postgresql-17</code> 等）已更新以修复已知安全漏洞。</li><li><strong>稳定性提升：</strong> 解决了多个关键性问题，并对核心组件进行了更新。</li><li><strong>无需重新安装：</strong> 现有 Debian 13 用户可通过系统更新获取。</li><li><strong>移除 <code>guix</code> 包：</strong> 因不可支持和安全问题被移除。</li><li><strong>安装镜像更新：</strong> 新的安装镜像即将发布。</li></ul><p><a href="https://cn.x-cmd.com/blog/250909/">阅读原文<a/></p>]]></content:encoded>
-            <author>official@x-cmd.com (X-CMD Blog)</author>
-            <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[[250908] Radicle 1.4.0 “Lily” 发布：优化核心功能，提升用户体验与跨平台兼容性]]></title>
-            <link>https://cn.x-cmd.com/blog/250908/</link>
-            <guid isPermaLink="false">https://cn.x-cmd.com/blog/250908/</guid>
-            <pubDate>Mon, 08 Sep 2025 00:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><p>Radicle 1.4.0 “Lily” 发布，重点是修复了序列化和 SQLite 读取中的 panic 问题，改进了规范引用计算以增强用户对 Git 历史的控制，提升了 Windows 兼容性，并增加了引导节点的连接方式。<code>rad sync</code> 和 <code>rad cob log</code> 命令也得到了功能和体验上的优化。</p><p><a href="https://cn.x-cmd.com/blog/250908/">阅读原文<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
