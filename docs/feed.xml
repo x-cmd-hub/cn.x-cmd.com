@@ -4,7 +4,7 @@
         <title>X-CMD Blog</title>
         <link>https://cn.x-cmd.com/blog/</link>
         <description>X-CMD 官方博客，分享命令行工具、开发技巧与技术洞察。</description>
-        <lastBuildDate>Sat, 05 Dec 2026 04:26:27 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 06 Dec 2026 02:04:53 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <image>
@@ -14,6 +14,15 @@
         </image>
         <copyright>CC BY-NC-ND 4.0 2024 © 李均豪(Li Junhao)</copyright>
         <atom:link href="https://cn.x-cmd.com/feed.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[[261206] 开发还没开始，先花半天画图？]]></title>
+            <link>https://cn.x-cmd.com/blog/261206/</link>
+            <guid isPermaLink="false">https://cn.x-cmd.com/blog/261206/</guid>
+            <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>AI + x-cmd Draw 快速出图</strong>：结合需求让 AI 生成架构图、时序图、状态图，经 x-cmd Draw 输出 SVG 嵌入 Markdown，几句话即可快速拼出一页技术设计方案初稿</li><li><strong>需求变更易于迭代</strong>：需求或状态调整时可让 AI 基于现有定义修改图表，减少重调布局与连线的重复劳动</li><li><strong>URL 即定义，AI 与工程友好</strong>：x-cmd Draw 将节点、连线、文本与布局编码进 URL 参数，便于 AI Agent 直接解析/修改，也方便保存、分享及接入脚本与 CI 随文档维护</li></ul><p><a href="https://cn.x-cmd.com/blog/261206/">阅读原文<a/></p>]]></content:encoded>
+            <author>official@x-cmd.com (X-CMD Blog)</author>
+            <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
+        </item>
         <item>
             <title><![CDATA[[261204] 扒了 1274 条开源发版记录：有人周更如时钟，有人 6 小时疯狂救火]]></title>
             <link>https://cn.x-cmd.com/blog/261204/</link>
@@ -2700,15 +2709,6 @@
             <guid isPermaLink="false">https://cn.x-cmd.com/blog/250910/</guid>
             <pubDate>Wed, 10 Sep 2025 00:00:00 GMT</pubDate>
             <content:encoded><![CDATA[<p><b>TLDR</b></p><p>拉脱维亚人工智能公司 Tilde 发布了其首个开源大型语言模型 (LLM) TildeOpen LLM，该模型专注于欧洲语言，特别是那些在主流 LLM 中代表性不足的语言。该模型由欧洲委员会委托开发，旨在提供更准确、更安全、更符合欧盟数据隐私标准的解决方案，并已在 Hugging Face 平台上免费提供。</p><p><a href="https://cn.x-cmd.com/blog/250910/">阅读原文<a/></p>]]></content:encoded>
-            <author>official@x-cmd.com (X-CMD Blog)</author>
-            <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[[250909] Debian 13 (trixie) 发布首个重要更新：13.1 版本带来安全修复与稳定性提升]]></title>
-            <link>https://cn.x-cmd.com/blog/250909/</link>
-            <guid isPermaLink="false">https://cn.x-cmd.com/blog/250909/</guid>
-            <pubDate>Tue, 09 Sep 2025 00:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><p><strong>Debian 13.1 已发布，主要更新包括：</strong></p><ul><li><strong>安全修复：</strong> 大量软件包（如 <code>linux</code> 内核、<code>git</code>、<code>imagemagick</code>、<code>postgresql-17</code> 等）已更新以修复已知安全漏洞。</li><li><strong>稳定性提升：</strong> 解决了多个关键性问题，并对核心组件进行了更新。</li><li><strong>无需重新安装：</strong> 现有 Debian 13 用户可通过系统更新获取。</li><li><strong>移除 <code>guix</code> 包：</strong> 因不可支持和安全问题被移除。</li><li><strong>安装镜像更新：</strong> 新的安装镜像即将发布。</li></ul><p><a href="https://cn.x-cmd.com/blog/250909/">阅读原文<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
