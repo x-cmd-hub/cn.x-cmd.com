@@ -5748,8 +5748,8 @@
     "contentChangedAt": "2026-12-02T07:07:12Z"
   },
   "/install/diskwatch/": {
-    "contentHash": "sha256:c4f17208819f508b644a627ffd9094e31bd79f36871dcfbcfd36af1d572ee2f6",
-    "contentChangedAt": "2026-12-02T07:07:12Z"
+    "contentHash": "sha256:6279d8ee2d7861dd8107e315f655084148cfe3377848574ceae23653043c5f6f",
+    "contentChangedAt": "2026-12-08T23:16:03Z"
   },
   "/install/dive/": {
     "contentHash": "sha256:963e43afd830d3b12e735be6c3dbb58346af23a7ecfb813ea1662496f36ea004",
