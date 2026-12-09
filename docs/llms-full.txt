@@ -23093,6 +23093,15 @@ x docker setup <container name or id>
 :::
 ::::
 
+## 其它系统包管理器
+
+| 包管理器 | 状态 | 追踪 |
+|---------|------|------|
+| apt | 审核中 | [Debian](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=1099644), [Kali](https://bugs.kali.org/view.php?id=9101) |
+| apk | 审核中 | [Alpine MR !104548](https://gitlab.alpinelinux.org/alpine/aports/-/merge_requests/104548) |
+| pacman | 审核中 | [Arch AUR 页面](https://aur.archlinux.org/packages/x-cmd) |
+| dnf | 审核中 | [Red Hat Bugzilla #2351807](https://bugzilla.redhat.com/show_bug.cgi?id=2351807) |
+
 ## FAQ
 
 ### Q: 如何更新 x-cmd？
@@ -38887,32 +38896,46 @@ x agent init
 url: /mod/claw/cookbook-10.md
 ---
 
-# 服务器异常了？x claw 自动分析故障根因，飞书秒推送
+# 服务器挂了？x claw 秒级分析根因，推送到飞书
 
-对于需要维护服务器稳定性的运维工程师或者独立开发者来说，最怕的就是半夜收到报警短信，或者服务挂了却不知道根因在哪里。传统的监控方式要么滞后方，发现时已经影响了大面积用户；要么报警信息过于简陋，没有上下文，根本无从下手排查。
+对 SRE、DevOps 工程师，或自己维护服务器稳定性的独立开发者来说，没有什么比凌晨三点收到告警更糟——服务挂了，却完全不知道从哪开始排查。传统监控要么太迟——用户已经受影响了；要么告警内容太干，没有任何有用的上下文。
 
 ## AI 监控告警系统
 
-借助 x claw，你可以把飞书变成**智能监控中枢**，让 x claw 帮你盯盘、分析问题。
+借助 x claw，你可以把飞书变成**智能监控中枢**——让 x claw 盯着你的系统、分析问题。
 
 ::::ul
-:::li 异常自动捕获
-服务器后台运行定时脚本，x claw 持续监控 CPU、内存、磁盘、API 响应时间等关键指标，一旦出现异常立刻触发告警
+:::li 异常自动检测
+在服务器上跑一个后台脚本，x claw 持续监控 CPU、内存、磁盘、API 响应时间——一旦有异常立刻触发告警
 
-:::li 日志智能分析
-发现异常后，x claw 自动拦截前后相关日志片段，调用大模型进行根因分析，判断是内存溢出、高并发冲击还是代码死循环
+:::li 智能日志分析
+发现异常后，x claw 抓取前后相关的日志片段，调用大语言模型做根因分析——判断是 OOM、流量激增还是死循环
 
-:::li 飞书精美卡片推送
-x claw 将分析结果整理成结构化卡片，包含异常服务、发生时间、核心报错、分析结论、建议操作，一目了然
+:::li 飞书富卡片通知
+x claw 把分析结果整理成结构化卡片：受影响的服务、时间戳、核心错误信息、x claw 的结论、建议动作——一览无余
 
 :::li 手机远程控制
-收到报警后，运维人员无需打开电脑，直接在飞书群回复指令或点击卡片按钮，即可触发服务器端脚本执行重启等操作
+告警触发时，不用打开电脑——在飞书群里回一句指令，或点一下卡片按钮，就能触发服务器端脚本执行重启等操作
 :::
 ::::
 
 ## 核心配置
 
-x claw 支持多种 IM 平台接入，你可以参考 [飞书 接入 AI Agent](/mod/claw/2-cn.md) 完成基础配置。
+x claw 支持多种 IM 平台。基础配置请参考 [飞书接入 AI Agent](/mod/claw/2-cn.md)。
+
+## 效果
+
+**故障响应时间：数小时 → 数分钟**
+
+1. 发生 OOM——x claw 在 30 秒内检测到
+2. x claw 抓取相关日志并分析：高并发导致内存溢出
+3. 飞书群收到带完整上下文和处置方案的富告警卡片
+4. SRE 在手机上一下重启就处理完，服务 2 分钟恢复
+
+**人在环中的安全性**
+
+- x claw 负责分析，人做最终决策——避免盲目自动重启带来的数据损坏风险
+- 所有远程操作都记录在群里——可追溯、可审计
 
 ---
 url: /mod/claw/cookbook-2.md
@@ -39058,30 +39081,36 @@ url: /mod/claw/cookbook-4.md
 
 # 企业微信接入 AI Agent
 
-`x qywx` 提供企业微信机器人接入能力。搭配 `x claw` 使用，登录后启动机器人服务，即可在企业微信中与 AI Agent 交互。
+`x qywx` 提供企业微信机器人的接入能力。搭配 `x claw`，你可以直接在企业微信中与 AI Agent 交互。
 
-## 创建企业微信智能机器人
+## 创建企业微信机器人
 
-1. 在企业微信客户端中，点击「工作台」-「智能机器人」，然后「创建机器人」-「手动创建」，选择 API 模式创建
+1. 在 WxWork 客户端中，点击「工作台」-「智能机器人」，然后「创建机器人」-「手动创建」，选择 API 模式创建
 
 ![创建机器人](/image/mod/openclaw.8_1.webp)
 ![选择 API 模式创建](/image/mod/openclaw.8_2.webp)
 
-2. 选择以「长连接」方式创建，获取 **Bot ID** 和 **Secret**，记录备用
+2. 选择以「长连接」方式创建，获取 **Bot ID** 和 **Secret**，保存备用
 
 ![选择长连接并获取凭证](/image/mod/openclaw.8_3.webp)
 
-## 初始化配置
+## 初始配置
 
-配置 webhook：
+配置凭证：
 
 ```bash
 x qywx init
 ```
 
-## 启动 Claw
+## 启动服务
 
-接下来启动 Claw 服务：
+```bash
+x qywx abot service start
+```
+
+服务在后台运行。
+
+## 启动 Claw
 
 ```bash
 x claw start
@@ -39089,8 +39118,7 @@ x claw start
 
 ## 开始使用
 
-在企业微信中向机器人发送消息，`x claw` 自动接收并调用 Claude Code 处理后回复。
-
+在企业微信中向机器人发送消息。`x claw` 自动接收、处理，并通过 Claude Code 回复。
 
 ---
 url: /mod/claw/cookbook-5.md
@@ -39098,18 +39126,18 @@ url: /mod/claw/cookbook-5.md
 
 # Telegram 接入 AI Agent
 
-`x telegram` 提供 Telegram 机器人接入能力。搭配 `x claw` 使用，登录后启动机器人服务，即可在 Telegram 中与 AI Agent 交互。
+`x telegram` 提供 Telegram 机器人的接入能力。搭配 `x claw`，你可以直接在 Telegram 中与 AI Agent 交互。
 
 ## 创建 Telegram 机器人
 
 1. 添加 [BotFather](https://t.me/botfather) channel
 
-2. 发送 /newbot 指令，按提示设置机器人名称和用户名（必须以bot结尾）。
-- 创建成功后，BotFather 会提供一串API Token，复制并保存好。
+2. 发送 /newbot 指令，按提示设置机器人名称和用户名（必须以 "bot" 结尾）。
+- 创建成功后，BotFather 会提供一串 API Token，复制并保存好。
 
 ![BotFather](/image/mod/openclaw.5_1.webp)
 
-## 初始化配置
+## 初始配置
 
 配置 token：
 
@@ -39117,9 +39145,15 @@ url: /mod/claw/cookbook-5.md
 x telegram init
 ```
 
-## 启动 Claw
+## 启动服务
 
-接下来启动 Claw 服务：
+```bash
+x telegram bot service start
+```
+
+服务在后台运行。
+
+## 启动 Claw
 
 ```bash
 x claw start
@@ -39127,7 +39161,7 @@ x claw start
 
 ## 开始使用
 
-在 Telegram 中向机器人发送消息，`x claw` 自动接收并调用 Claude Code 处理后回复。
+在 Telegram 中向机器人发送消息。`x claw` 自动接收、处理，并通过 Claude Code 回复。
 
 ---
 url: /mod/claw/cookbook-6.md
@@ -39242,32 +39276,52 @@ x claw 支持多种 IM 平台接入，你可以参考 [飞书 接入 AI Agent](/
 url: /mod/claw/cookbook-9.md
 ---
 
-# 每天自动抓取金融热点，AI 根据我的仓位给出投资建议
+# 每天自动抓取金融新闻，AI 根据我的仓位给出投资建议
 
-对于一个股票投资者来说，如果不使用 AI，每天要手动浏览财经网站、微博、雪球等多个平台，从海量财经新闻里筛选真正有价值的信息，结合自己的持仓情况判断这条消息对我有没有意义。这个过程每天要花费大半天，而且脱离持仓情况的信息根本没有意义。
+对专业投资者来说，信息就是金钱。每天都要面对海量金融新闻、社交媒体讨论和研究报告——如何高效筛出真正有价值的信息，而不是被噪声淹没？
 
-## 自动化投研助手
+## 我的痛点
 
-借助 x claw，你可以把飞书变成**自动化投研助手**。
+手动逛财经网站、微博、雪球、微信公众号，耗时耗力，效率却很低。更关键的是，**脱离持仓的信息毫无意义**。同一个政策利好，对重仓新能源的我和空仓的人来说，价值天差地别。
+
+我想要的助手能做到：
+
+- 实时捕捉我关注的媒体上的最新金融新闻
+- 结合我的股票持仓和投资习惯
+- 自动分析情绪面和技术面
+- 生成投资建议，推送到我的飞书表格
+
+## 我的方案
+
+借助 x claw 的 IM 平台接入和 AI Agent 执行能力，我做了一个**自动化投研助手**。
 
 ::::ul
 :::li 数据采集
-通过定时任务，每天早盘前自动从 X、Reddit、雪球等平台抓取金融热点新闻
+通过定时任务，每天早盘前自动从 X、Reddit、雪球等平台抓取金融热点
 
 :::li AI 分析
-让 AI 根据我的持仓情况（新能源、半导体、消费），筛选相关的资讯，剔除无关噪声
+让 AI 筛选出与我的持仓（新能源、半导体、消费）相关的新闻，过滤掉无关噪声
 
 :::li 投资建议生成
-AI 结合消息面情绪、技术面形态，给出"值得重点关注 / 可观望 / 暂不理会"的分级建议
+AI 结合情绪面与技术面形态，给出分级建议："值得重点关注 / 可观望 / 暂不理会"
 
 :::li 飞书存档
-最终结果自动写入飞书多维表格，包含股票名称、事件描述、情绪评分、建议操作等字段，方便我随时复盘
+最终结果自动写入飞书多维表格，包含股票名称、事件描述、情绪评分、建议操作等字段
 :::
 ::::
 
 ## 核心配置
 
-x claw 支持多种 IM 平台接入，你可以参考 [飞书 接入 AI Agent](/mod/claw/2-cn.md) 完成基础配置。
+x claw 支持多种 IM 平台。基础配置请参考 [Telegram 接入](/mod/claw/2-en.md)。
+
+### 配置 AI Agent 引擎
+
+```bash
+x agent --cfg zero_harness=claude
+```
+
+### 设置定时抓取任务
+用系统 cron 或 x claw 的任务调度，在每天早盘前的 9:00 触发抓取与分析
 
 ---
 url: /mod/claw/cron.md
@@ -59629,6 +59683,14 @@ url: /mod/font/cookbook-2.md
 2.  在搜索框中输入 `terminal.integrated.fontFamily`。
 3.  将其值设置为你安装的 Nerd Font 名称，例如 `"FriaCode Nerd Font"`。
 4.  接着搜索 `terminal.integrated.fontLigatures`，勾选此选项以启用字体连字（如果字体支持）。
+
+或者，添加一项 JSON 配置：
+
+```json{2}
+{
+  "terminal.integrated.fontFamily": "FiraCode Nerd Font"
+}
+```
 
 ## Windows Terminal (Windows)
 
@@ -94849,47 +94911,34 @@ url: /mod/openclaw/cookbook-3.md
 # 配置2：让你的 OpenClaw 打通社交软件 🦞
 
 ::: danger ⚠️ 安全提示
-OpenClaw 是一个强大的 AI Agent（智能体）平台，具备执行复杂任务的能力。<br>为防止智能体失控或持续运行，X-CMD 提供了"最后手段"工具 [`x gram`](https://x-cmd.com/mod/gram)。
+OpenClaw（以前叫 Clawdbot）以及相关的 agent 功能可能存在一定风险。<br>为防止 agent 失控或持续运行，X-CMD 提供了"最后手段"工具 [`x gram`](https://x-cmd.com/mod/gram)。
 
 该工具可作为"紧急制动"手段，可执行以下操作：
-- 强制熔断：立即终止所有相关的智能体进程；
-- 数据保全：归档智能体的记忆数据；
+- 强制终止：立即终止所有相关的 agent 进程；
+- 数据保全：归档 agent 的记忆数据；
 - 彻底清理：清除原始运行目录，根除其自动恢复运行的风险。
 
 相关阅读：[[0201] 不要在 root 上使用 clawdbot openclaw！x-cmd 发布 0.7.15，一句命令杀死所有运行的 Agent](https://x-cmd.com/blog/260201)
 :::
 
-
 恭喜你，已经进入到最后一项配置。这项配置可能稍微需要一些耐性。
 
 OpenClaw 的核心是一个 **Gateway（网关）**。无论你连接的是哪个软件，所有的信息最终都会汇聚到这个网关处理。
 
-从上手容易角度，我们推荐你首选 whatsapp 和 telegram；如果你在中国大陆访问，那么推荐飞书和企业微信。
+从上手容易角度，我们推荐你首选 WhatsApp 和 Telegram；如果你在中国大陆访问，那么推荐飞书（Lark）和企业微信。
 
 ## 1. 社交平台选择指南
 
-::: info 内置渠道
-OpenClaw 2026.2 及以上版本已**内置 20+ 渠道**，包括 WhatsApp、Telegram、Discord、Slack、飞书、Teams 等，**无需安装额外插件**，直接在向导中配置即可。
-:::
+从上手难度和功能丰富度来看，我们对热门渠道进行了横向对比：
 
-从上手难度和功能丰富度来看，我们对热门的渠道进行了横向对比：
-
-| 社交软件 | 配置难度 | 独立服务器| 备注 |
+| 社交软件 | 配置难度 | 独立服务器 | 备注 |
 | --- | --- | --- | --- |
 | **WhatsApp** | ⭐ (扫码即用) | 不需要 | 这是最简单的配置方式 -- 注意在中国大陆不可使用 |
-| **企业微信** | ⭐⭐ | 不需要 | 需要安装插件，支持长连接模式 |
-| **Telegram** | ⭐⭐ (需要配置 bot) | 不需要 | 配置好这个 bot 后，后面还能与 x-cmd 和 其它智能体衍生很多玩法，强烈建议 -- 注意在中国大陆不可使用 |
+| **Telegram** | ⭐⭐ (需要配置 bot) | 不需要 | 配置好这个 bot 后，后面还能与 x-cmd 和其它 agent 衍生很多玩法，强烈建议 -- 注意在中国大陆不可使用 |
 | **Discord** | ⭐⭐⭐ (开发者模式) | 不需要 | 需要创建一个 Discord 应用程序，获取 Bot 令牌，并进行相应的配置 |
-| **Slack** | ⭐⭐⭐ | 不需要 | 适合团队协作场景 |
-| **Microsoft Teams** | ⭐⭐⭐ | 不需要 | 微软生态集成 |
-| **Google Chat** | ⭐⭐⭐ | 不需要 | 适合 Google 生态用户 |
-| **飞书** | ⭐⭐⭐ | 不需要 | **内置渠道**，在向导中直接配置，这是在中国大陆最好的配置玩法，强烈建议 |
-| **Signal** | ⭐⭐⭐ | 不需要 | 需要 signal-cli |
-| **BlueBubbles** | ⭐⭐⭐ | 不需要 | iMessage 推荐方式 |
+| **飞书 (Lark)** | ⭐⭐⭐ | 不需要 | 需要安装插件和后台配置。这是在中国大陆最好的配置方式，强烈建议 |
+| **企业微信** | ⭐⭐⭐⭐ | **需要** | 需要后台配置，相对更复杂 |
 | **iMessage** | ⭐⭐⭐ | 不需要 | 注意，你需要两个 iMessage 账号才能完成配置 |
-| **Twitch** | ⭐⭐⭐ | 不需要 | 直播平台集成 |
-| **LINE** | ⭐⭐⭐ | 不需要 | 日本/东南亚常用 |
-| **Matrix** | ⭐⭐⭐⭐ | 不需要 | 去中心化通讯 |
 
 ![创建机器人应用](/image/mod/openclaw.5_2.webp)
 
@@ -94897,11 +94946,11 @@ OpenClaw 2026.2 及以上版本已**内置 20+ 渠道**，包括 WhatsApp、Tele
 
 - [接入 WhatsApp](/mod/openclaw/cookbook-4.md)
 - [接入 Telegram](/mod/openclaw/cookbook-5.md)
-- [接入飞书](/mod/openclaw/cookbook-6.md)
+- [接入飞书 (Lark)](/mod/openclaw/cookbook-6.md)
 
 我们教程还在不断补充当中。你可以选择适合的方式。后续更新更多软件的接入方式。
 
-## 2. 核心概念：你必须知道的“潜规则”
+## 2. 核心概念：你必须知道的"潜规则"
 
 在开始配置前，请理解以下 OpenClaw 的设计逻辑：
 
@@ -94918,7 +94967,7 @@ OpenClaw 2026.2 及以上版本已**内置 20+ 渠道**，包括 WhatsApp、Tele
 
 * **私聊 (DMs)**：默认共享 Agent 的 `main` 会话。
 * **群聊 (Groups)**：每个群组都有独立的会话 ID，防止上下文混淆。
-* **提权响应**：在群聊中，OpenClaw 通常需要被 **@提及 (Mention)** 才会回复，避免刷屏。
+* **提及响应**：在群聊中，OpenClaw 通常需要被 **@提及 (Mention)** 才会回复，避免刷屏。
 
 ## FAQ
 
