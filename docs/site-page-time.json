@@ -1,7 +1,7 @@
 {
   "/": {
-    "contentHash": "sha256:f7a95205607e7d35f547c1b0cb96eb294c881db0b4d9aebd76f7d79998c1605a",
-    "contentChangedAt": "2026-12-02T07:07:12Z"
+    "contentHash": "sha256:8dfd58c94ae44aab4d9da8a0125504ddc7a151edc6e0e3715314301b0a680d8d",
+    "contentChangedAt": "2026-12-10T11:19:10Z"
   },
   "/about-zhongshan/": {
     "contentHash": "sha256:71bf977774cbd10bbaeb12d7dc291cc22c95da74f130c9c97b37cdbfbd3ba63b",
@@ -68,8 +68,8 @@
     "contentChangedAt": "2026-10-31T10:51:50Z"
   },
   "/blog/": {
-    "contentHash": "sha256:eb21a12aaf0b4269d3d10ae9b1d695da37d5bb371e1e411847b9bc49c4223bbf",
-    "contentChangedAt": "2026-12-10T08:43:40Z"
+    "contentHash": "sha256:5de786ae37941e65062eaec096295b514742b2fb9885bf4edf7c1560d3be8d37",
+    "contentChangedAt": "2026-12-10T11:19:10Z"
   },
   "/blog/240503/": {
     "contentHash": "sha256:38a8a2d4d0f759edd7d89864ab90b4f4d06d323699a14e5488caf8b3fd6d404c",
@@ -3316,8 +3316,8 @@
     "contentChangedAt": "2026-12-09T13:45:27Z"
   },
   "/blog/261210-mature-tech-discussion/": {
-    "contentHash": "sha256:7153e0b1f89b1bb0c60804fc8a45dd9232ea78f1bf1e32347698ef38d1b2dbdb",
-    "contentChangedAt": "2026-12-09T13:45:27Z"
+    "contentHash": "sha256:8616c0799aca8458a1e4afeaa4da95cf4f9a0e17d8450925bd867bcb3be39be4",
+    "contentChangedAt": "2026-12-10T11:19:10Z"
   },
   "/blog/261210-niche-language-salary/": {
     "contentHash": "sha256:9f19272504a3e3151646e61afb937fb68759bcaf538a636e9f90934d476c27d7",
@@ -3348,16 +3348,16 @@
     "contentChangedAt": "2026-12-09T13:45:27Z"
   },
   "/blog/261210-submarine-cable-retirement/": {
-    "contentHash": "sha256:0bdb8ac85ad1352331a0bb3ff0e77758729ebeff1b6217fcdc67d326735525cd",
-    "contentChangedAt": "2026-12-09T13:45:27Z"
+    "contentHash": "sha256:2a71e316096818c143f1e3ac8998bee5d04afba3ad97ac778c62681453704250",
+    "contentChangedAt": "2026-12-10T11:19:10Z"
   },
   "/blog/261210-terminal-for-ai-builders/": {
     "contentHash": "sha256:b00cddcb4614221794da0cc1fcf6627055fc5253a77ced4cbc123a39e55f5dfc",
     "contentChangedAt": "2026-12-09T13:45:27Z"
   },
   "/blog/261210/": {
-    "contentHash": "sha256:d6762c77dd38ef177a7969da15ddc3a9aa6e605fd612f8753ee5e1e584f04a57",
-    "contentChangedAt": "2026-12-10T08:43:40Z"
+    "contentHash": "sha256:f3820cc6e279d5496622b17d9f467b3532dd81181b272f62414ceae1a13cd4c7",
+    "contentChangedAt": "2026-12-10T11:19:10Z"
   },
   "/contact/": {
     "contentHash": "sha256:01badff0ed2a5b13744a644f14bba55e414b9d16e983d71b663bf05253b87d1c",
@@ -3554,6 +3554,10 @@
   "/draw/docs/calendar/": {
     "contentHash": "sha256:327a423b52e944019373555d4114cea68d4dffa7fd14c6b45ef9ae6c5f47d93b",
     "contentChangedAt": "2026-11-13T03:26:20Z"
+  },
+  "/draw/docs/chart-templates/": {
+    "contentHash": "sha256:1f7017d9c2ec1f03df04bb1150d6dd11c6ca0dae51c3b06d86f38b27a3d0decb",
+    "contentChangedAt": "2026-12-10T11:19:10Z"
   },
   "/draw/docs/chemistry/": {
     "contentHash": "sha256:fa7945ac5b32713371a3ad28a1a1b372f8f3ddbcb2c1d94de9448989ea2ad315",
@@ -3800,8 +3804,8 @@
     "contentChangedAt": "2026-02-26T11:30:36Z"
   },
   "/install/": {
-    "contentHash": "sha256:059d547b0d02977772afd6d0e3616b79bd47dc0f1803e24861fd15794e65ee9f",
-    "contentChangedAt": "2026-12-02T07:07:12Z"
+    "contentHash": "sha256:b7d3e7298ac4adff2b8f736ff0b051a872c7a409a53869a95003bed7f88c06be",
+    "contentChangedAt": "2026-12-10T11:19:10Z"
   },
   "/install/0xproto-nerd-font/": {
     "contentHash": "sha256:e789107a9432b75492be8a33f9c2d5841f11ea40957ade7ebb14e5fe81d00c0f",
@@ -5656,8 +5660,8 @@
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/datarig/": {
-    "contentHash": "sha256:98f381d1d58618a3c1a200b1f0a793933b19d3284ae45c4c0f9b4fa5b9c11abb",
-    "contentChangedAt": "2026-11-29T03:44:35Z"
+    "contentHash": "sha256:c2303512ae963154a488413aaecf8c51f800a14668e3879f81cd3f2d16998067",
+    "contentChangedAt": "2026-12-10T11:19:10Z"
   },
   "/install/datasette/": {
     "contentHash": "sha256:731b25693163ac414f06c7a732e2ac0b5f136f36a26b3a8bdf7c968b2ed35bde",
@@ -5802,6 +5806,10 @@
   "/install/didyoumean/": {
     "contentHash": "sha256:0a51516085c8edd1b87ef7c24970ddee1617a250113b24dc18c6d98c88450f52",
     "contentChangedAt": "2026-12-08T23:41:25Z"
+  },
+  "/install/diff-tour/": {
+    "contentHash": "sha256:a600f9d29353ef37ee450fd775e61cb28927f0af8e7a53278ed528a0a19758cf",
+    "contentChangedAt": "2026-12-10T11:19:10Z"
   },
   "/install/diffnav/": {
     "contentHash": "sha256:c58d2783252756f67207de8684f0d0851a9e49979048aae2166fbb45143576b1",
@@ -12215,6 +12223,10 @@
     "contentHash": "sha256:2f62d62a49ccf4a63f809f5c865498bf3636625615208ce8632178b1ce12ce21",
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
+  "/install/tdl-next/": {
+    "contentHash": "sha256:40384b28eb99396760bf2805483e6c56a3ddd33ac4fd109ced9b65553af33243",
+    "contentChangedAt": "2026-12-10T11:19:10Z"
+  },
   "/install/tea/": {
     "contentHash": "sha256:bb3f97f8d83e5ea82a741d5651d9b26d7e3acdf5f00994581b07b60737df389f",
     "contentChangedAt": "2026-12-08T23:41:25Z"
@@ -12675,6 +12687,10 @@
     "contentHash": "sha256:ae277214f7f22f9f8dd0b9552f61be7b6ac1c235b07ca6cdc24998802be7227f",
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
+  "/install/ttl/": {
+    "contentHash": "sha256:dd11e3d3864bd7ff4f0743c7be1c92211ffe219002b856e61c1d6037b6447b39",
+    "contentChangedAt": "2026-12-10T11:19:10Z"
+  },
   "/install/ttop/": {
     "contentHash": "sha256:e501e73763eace0b45ffd58a14eab363a5f7db4adcf57f5c0717a78c4db91dcf",
     "contentChangedAt": "2026-12-08T23:41:25Z"
@@ -12690,6 +12706,10 @@
   "/install/ttyplot/": {
     "contentHash": "sha256:ed67b9a433ba50091e287daa7749059a0f61d5d651aaca985bc5a3925c98fbd3",
     "contentChangedAt": "2026-12-08T23:41:25Z"
+  },
+  "/install/tubetui/": {
+    "contentHash": "sha256:b7c56b1b3a167722a541c090ef80f8af654128b9093edef4c1ebff0a6da4a8e8",
+    "contentChangedAt": "2026-12-10T11:19:10Z"
   },
   "/install/tufw/": {
     "contentHash": "sha256:26ed87d979c8019c9b4c32e9390809654f8779649c267980b1b13d7290942b11",
@@ -12978,6 +12998,10 @@
   "/install/vivid/": {
     "contentHash": "sha256:6cdc8c9cdea3b367fc639fba65aef36aacb4377a8f567cbcd709cd6bd5172464",
     "contentChangedAt": "2026-12-08T23:41:25Z"
+  },
+  "/install/vl/": {
+    "contentHash": "sha256:8dfc670b7e1ec96c5858895f7a4803c26e296ad17e6be514ab5eed0a0e7ac515",
+    "contentChangedAt": "2026-12-10T11:19:10Z"
   },
   "/install/vlc/": {
     "contentHash": "sha256:957509ce7711bb1d3032fd659a332397aa3dfc8d9d6fc175c819d945d13e0c5c",
@@ -13483,6 +13507,10 @@
     "contentHash": "sha256:b0225d6df3ab2049657ebd87c734bceb0bd7f1f6984b634299b59fb2225ab8e6",
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
+  "/install/zlib/": {
+    "contentHash": "sha256:b939fcde32edbe1dd197a30ebaa93cef40bb4e16716b95bd74f0061ca9b6a968",
+    "contentChangedAt": "2026-12-10T11:19:10Z"
+  },
   "/install/znai/": {
     "contentHash": "sha256:361e1fdebf6ef40e797d7efce35e4dc18a3ee1283904b2b65120fe5981957387",
     "contentChangedAt": "2026-12-08T23:41:25Z"
@@ -13490,6 +13518,10 @@
   "/install/zoetic/": {
     "contentHash": "sha256:e03064537d0de6971e08da8614a24b3d10f638fcaa0fba97d7e1ca76f9b39bf1",
     "contentChangedAt": "2026-12-08T23:41:25Z"
+  },
+  "/install/zoetrope/": {
+    "contentHash": "sha256:511ab5c50fd6f94de343d9d4a7b910902b770b8026c82d5f1dd2bbd0518024b3",
+    "contentChangedAt": "2026-12-10T11:19:10Z"
   },
   "/install/zola/": {
     "contentHash": "sha256:0e5c4c2a8fa00a2b12b1c57c7a77627b92f26464a0afe41db2a9f843f1c0d6db",

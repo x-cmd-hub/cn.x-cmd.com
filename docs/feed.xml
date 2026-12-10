@@ -4,7 +4,7 @@
         <title>X-CMD Blog</title>
         <link>https://cn.x-cmd.com/blog/</link>
         <description>X-CMD 官方博客，分享命令行工具、开发技巧与技术洞察。</description>
-        <lastBuildDate>Thu, 10 Dec 2026 08:44:18 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 10 Dec 2026 11:30:42 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <image>
@@ -205,12 +205,12 @@
             <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[20 万条技术热帖证明：越成熟的技术，越没人讨论]]></title>
+            <title><![CDATA[20 万条技术热帖证明：越成熟的技术，越少出现在热门榜]]></title>
             <link>https://cn.x-cmd.com/blog/261210-mature-tech-discussion/</link>
             <guid isPermaLink="false">https://cn.x-cmd.com/blog/261210-mature-tech-discussion/</guid>
             <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[AI 抢走了话题：标题含 AI/LLM 的比例从 2022 年的 2.44% 涨到 2026 年的 16.49%，2023 年起成为占比最大的词；Python 悄悄退场：它在高分帖标题中的占比从 2012 年的 1.68% 一路降…（2026-12-10 · X-CMD Blog）]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>AI 抢走了话题</strong>：标题含 AI/LLM 的比例从 2022 年的 2.44% 涨到 2026 年的 16.49%，2023 年起成为占比最大的词。</li><li><strong>Python 悄悄退场</strong>：它在高分帖标题中的占比从 2012 年的 1.68% 一路降到 2026 年的 0.38%。</li><li><strong>老牌工具也一样</strong>：Docker 2014 年峰值 0.53%、Kubernetes 2018 年峰值 0.40%，到 2026 年分别只剩 0.12% 和 0.07%。</li><li><strong>讨论方式不同</strong>：问句标题的帖子评论最多，Show HN 的帖子评论最少。</li><li><strong>榜单门槛抬升</strong>：日榜前十的分数中位数从 2012 年的 171 分涨到 2026 年的 408 分。</li></ul><p><a href="https://cn.x-cmd.com/blog/261210-mature-tech-discussion/">阅读原文<a/></p>]]></content:encoded>
+            <description><![CDATA[成熟技术退场：Python 在高分帖标题中的占比从 2012 年的 1.68% 降到 2026 年的 0.38%，Docker、Kubernetes 也早已过了热潮；AI 接棒：标题含 AI/LLM 的比例 2022 年还不到 3…（2026-12-10 · X-CMD Blog）]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>成熟技术退场</strong>：Python 在高分帖标题中的占比从 2012 年的 1.68% 降到 2026 年的 0.38%，Docker、Kubernetes 也早已过了热潮。</li><li><strong>AI 接棒</strong>：标题含 AI/LLM 的比例 2022 年还不到 3%，2026 年已经达到 16.49%。</li><li><strong>AI 帖子又多又热</strong>：这类帖子从 2016 年的 266 条涨到 2026 年的 2209 条，得分中位数比其他帖子高 33 分。</li><li><strong>点赞不等于讨论</strong>：800 条样本里，问句标题的帖子评论中位数达到 197.5；一条停火新闻只有 605 个赞，却引来 2031 条评论。</li><li><strong>榜单门槛抬高</strong>：日榜第十名的得分中位数从 2012 年的 171 分升到 2026 年的 408 分。</li></ul><p><a href="https://cn.x-cmd.com/blog/261210-mature-tech-discussion/">阅读原文<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
@@ -275,12 +275,12 @@
             <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[别只盯着云端和 AI 了！撑起 99% 跨国流量的海底网线，已经快过期了]]></title>
+            <title><![CDATA[全球海底光缆正在老化，近半线路已服役超过 15 年]]></title>
             <link>https://cn.x-cmd.com/blog/261210-submarine-cable-retirement/</link>
             <guid isPermaLink="false">https://cn.x-cmd.com/blog/261210-submarine-cable-retirement/</guid>
             <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[近半已经老了：516 套海缆里有 49.8% 服役超过 15 年，中位服役年龄 15 年，最老的线路可以追溯到 1989 年；设计寿命只有 25 年：一条跨洋线路往往需要数年建设、投入数亿美元，而软件更新以周为单位；干线越来越老…（2026-12-10 · X-CMD Blog）]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>近半已经老了</strong>：516 套海缆里有 49.8% 服役超过 15 年，中位服役年龄 15 年，最老的线路可以追溯到 1989 年。</li><li><strong>设计寿命只有 25 年</strong>：一条跨洋线路往往需要数年建设、投入数亿美元，而软件更新以周为单位。</li><li><strong>干线越来越老</strong>：长度 ≥1.5 万公里的 27 条干线里，12 条投产于 2005 年前；与此同时 53% 的海缆却不到 1000 公里。</li><li><strong>咽喉就那么几个</strong>：新加坡两岸接入 29 套、红海走廊 33 条，孟买 16 条、巴淡 15 条。</li><li><strong>86% 的故障来自人</strong>：全球每年约 200 起海缆故障，渔业作业占 57%、船舶抛锚占 29%。</li></ul><p><a href="https://cn.x-cmd.com/blog/261210-submarine-cable-retirement/">阅读原文<a/></p>]]></content:encoded>
+            <description><![CDATA[近半已经老了：全球约 49.8% 的海缆已服役超过 15 年，中位服役年龄 15 年，部分线路可追溯到 1989 年；长度差异很大：超过一半的海缆长度不足 1000 公里；跨洋线路中，SEA-ME-WE 3 全长约 3.9 万公里…（2026-12-10 · X-CMD Blog）]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>近半已经老了</strong>：全球约 49.8% 的海缆已服役超过 15 年，中位服役年龄 15 年，部分线路可追溯到 1989 年。</li><li><strong>长度差异很大</strong>：超过一半的海缆长度不足 1000 公里；跨洋线路中，SEA-ME-WE 3 全长约 3.9 万公里、2Africa 约 4.5 万公里。</li><li><strong>咽喉集中在少数海峡</strong>：新加坡、孟买、巴淡岛等地接入大量海缆；马祖群岛 2018 至 2022 年对外海缆被切断 27 次。</li><li><strong>86% 的故障来自人和船</strong>：全球每年约发生 200 起海缆故障，渔业作业和船舶抛锚占 86%。</li><li><strong>故障推高延迟，维修也不便宜</strong>：Rubymar 事故前后，新加坡到伦敦的网络延迟中位数增加约 13 毫秒；一次维修需要 50 万至 100 万美元。</li></ul><p><a href="https://cn.x-cmd.com/blog/261210-submarine-cable-retirement/">阅读原文<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
@@ -295,7 +295,7 @@
             <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[一个 PR 改了什么，画张图就清楚了]]></title>
+            <title><![CDATA[复杂 PR 不用逐个文件看，几张图就能理清]]></title>
             <link>https://cn.x-cmd.com/blog/261210/</link>
             <guid isPermaLink="false">https://cn.x-cmd.com/blog/261210/</guid>
             <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>

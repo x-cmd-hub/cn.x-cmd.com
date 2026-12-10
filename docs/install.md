@@ -335,6 +335,7 @@ x install <软件名>
 - [whispercpp](/whispercpp): OpenAI 的 Whisper 模型在 C/C++ 中的移植
 - [whisperlivekit](/whisperlivekit): 超低延迟、自托管的语音转文本功能，并且能够区分音频中不同说话人
 - [yai](/yai): 使用 OpenAI ChatGPT 为您构建和运行命令的助手。
+- [zoetrope](/zoetrope): 在终端里把 Claude Code 或 Codex 的会话画成实时流程图：主代理、子代理与每一次工具调用
 
 ### GUI APP
 
@@ -966,6 +967,7 @@ x install <软件名>
 - [textual-paint](/textual-paint): 在终端里复刻 MS Paint 的字符艺术编辑器，基于 Textual 框架
 - [tuios](/tuios): 终端 UI 操作系统(终端复用器)
 - [vim](/vim): Vim 是旧的 UNIX 编辑器 Vi 的一个大大改进的版本
+- [vl](/vl): 像 VS Code 一样在终端里读代码、审阅 Git diff、快速改文件
 - [wordgrinder](/wordgrinder): 让你专注写作、不挡道的文字处理器
 - [ytm-player](/ytm-player): 支持 Vim 键位、同步歌词和跨平台媒体键的 YouTube Music TUI 客户端
 - [zf](/zf): 用于过滤文件路径的命令行模糊查找器和 zig 模块
@@ -1538,11 +1540,13 @@ x install <软件名>
 - [spotui](/spotui): spotui 是一个在终端中运行的 Spotify 客户端。
 - [stego](/stego): stego 是一把隐写瑞士军刀
 - [streamtop](/streamtop): streamtop 是用 Rust 写的 TUI/CLI，监控 HLS、DASH、IPTV 与 WHEP 流：线缆探测、TR 101 290、SCTE-35、linter 评分、Prometheus 指标与 CI 友好的 JSON 摘要。
+- [tdl-next](/tdl-next): 快速、可断点续传的 Telegram 下载器、上传器与导出器，兼具命令行界面和全屏 TUI
 - [terminal-image-cli](/terminal-image-cli): 在终端中显示图像
 - [termsvg](/termsvg): 记录，共享和导出您的终端作为一个动画 SVG 图像
 - [themer](/themer): 可定制的编辑器、终端、壁纸等主题生成器。
 - [tinify](/tinify): Node.js 客户端调用 Tinify (压缩图像) API。
 - [tintin](/tintin): TinTin++（又称 tt++）是一款免费的 MUD 客户端，支持 Android、iOS、Linux、Mac OS X 和 Windows。
+- [tubetui](/tubetui): 在终端里看 YouTube 和本地视频音乐：多标签页、kitty 内嵌画面、订阅与播放列表、断点续播、下载、SponsorBlock、章节、评论与浏览器登录
 - [vhs](/vhs): 命令行录制工具，用于将终端的操作过程录制成视频文件
 - [video-to-ascii](/video-to-ascii): 一个简单的 python 包，用于使用 ASCII 字符在终端中播放视频
 - [whisper](/whisper): 基于大规模弱监督的稳健语音识别
@@ -1687,6 +1691,7 @@ x install <软件名>
 - [traceroute](/traceroute): 一款网络诊断工具，用于跟踪数据包从源主机到目标主机之间的路径
 - [trippy](/trippy): Trippy 结合了 traceroute 和 ping 的功能，旨在协助分析网络问题
 - [trurl](/trurl): trurl 是一个与 tr 精神类似的工具，但是用于 URL
+- [ttl](/ttl): 比 mtr 更好用的现代 traceroute：实时 TUI、逐跳丢包与时延统计、ASN 与地理归属查询、ECMP 多路径探测和 MPLS 标签解析
 - [tun2brook](/tun2brook): Brook GUI 的 CLI 版本
 - [tunasync](/tunasync): 镜像 job 管理工具
 - [unifly](/unifly): 优雅的 UniFi 网络管理 CLI 与 TUI，面向人与 Agent
@@ -1963,6 +1968,7 @@ x install <软件名>
 - [qman](/qman): 更现代的终端 man 手册查看器
 - [treemd](/treemd): 基于树状结构导航的 Markdown 浏览器（TUI/CLI）
 - [wiki-tui](/wiki-tui): wiki-tui 是一个简单易用的 Rust 编写的维基百科文本用户界面。
+- [zlib](/zlib): Z-Library 的命令行客户端：搜索并下载电子书、查看封面与元数据、推送到 Kindle 或微信读书，另有全屏 TUI 与本地 OPDS 书库服务
 
 ### 科学计算
 
@@ -2338,6 +2344,7 @@ x install <软件名>
 - [convco](/convco): 传统的提交、更改日志、版本控制、验证
 - [critique](/critique): 用于审查 git 改动的 TUI
 - [czg](/czg): 生成标准化 git 提交消息的交互式 CLI
+- [diff-tour](/diff-tour): 把一次 git 改动变成可逐步翻阅的导览：只读的 TUI，像资深工程师读代码那样带你走一遍 diff
 - [diffnav](/diffnav): 基于 delta 的 git diff 分页器，带 GitHub 风格的文件树
 - [eureka](/eureka): eureka 是一个 CLI 工具，它允许您使用首选编辑器快速写下一个想法，然后将这个想法提交并推送到您的想法 git 存储库中
 - [forgit](/forgit): 用于使用 Git 交互的命令行工具，由 fzf 提供支持
