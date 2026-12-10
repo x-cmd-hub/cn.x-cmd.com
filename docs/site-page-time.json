@@ -68,8 +68,8 @@
     "contentChangedAt": "2026-10-31T10:51:50Z"
   },
   "/blog/": {
-    "contentHash": "sha256:357559d90ecb2272e6dad662a878f44ed36258ba6a4bd3407c7626c9279e436a",
-    "contentChangedAt": "2026-12-10T02:04:03Z"
+    "contentHash": "sha256:eb21a12aaf0b4269d3d10ae9b1d695da37d5bb371e1e411847b9bc49c4223bbf",
+    "contentChangedAt": "2026-12-10T08:43:40Z"
   },
   "/blog/240503/": {
     "contentHash": "sha256:38a8a2d4d0f759edd7d89864ab90b4f4d06d323699a14e5488caf8b3fd6d404c",
@@ -3248,8 +3248,8 @@
     "contentChangedAt": "2026-12-09T13:45:27Z"
   },
   "/blog/261210-ai-taking-over-jobs/": {
-    "contentHash": "sha256:eca946ca590f425fe7f768e79e226ae7595f76d7ab8a9b9bee50f3055cdb2001",
-    "contentChangedAt": "2026-12-09T13:45:27Z"
+    "contentHash": "sha256:d02e5fbe2de56c3e3e28422f863f8141e9a4eb28b7876b9c6afbc89f4a79a533",
+    "contentChangedAt": "2026-12-10T08:43:40Z"
   },
   "/blog/261210-air-city-rhythm/": {
     "contentHash": "sha256:b5dde46d233f26b78b27e4b0e6f408e1dbe387c0c486a1c425f139d0f3f5a306",
@@ -3276,28 +3276,28 @@
     "contentChangedAt": "2026-12-09T13:45:27Z"
   },
   "/blog/261210-el-nino-commodities/": {
-    "contentHash": "sha256:b6e8b510207f84b692d09b85bdf3fb63d1429e2025cc9ce4b96e27afcac12656",
-    "contentChangedAt": "2026-12-09T13:45:27Z"
+    "contentHash": "sha256:1fa877cb27f530de0d11dc526b843dadf1b760cd63d269d1e501876c686704ef",
+    "contentChangedAt": "2026-12-10T08:43:40Z"
   },
   "/blog/261210-eol-software-support/": {
-    "contentHash": "sha256:19c7628b4f277fb0acb50426f9932475af189f53ad62d6350c19e705090597b7",
-    "contentChangedAt": "2026-12-09T13:45:27Z"
+    "contentHash": "sha256:7e7bfa1cee271481118b0cab690f7e34d50bd8c5ab2e763b77f6063981c1b9f1",
+    "contentChangedAt": "2026-12-10T08:43:40Z"
   },
   "/blog/261210-exercise-calorie-efficiency/": {
-    "contentHash": "sha256:9171ac60fad46b143ab4819d391236607683de7d5de77bb7c415ee182a1355b2",
-    "contentChangedAt": "2026-12-09T13:45:27Z"
+    "contentHash": "sha256:0770d0ac48c84fa3aa3852cab39d4b903c7565a55768d40e6297b9ac5e5b643f",
+    "contentChangedAt": "2026-12-10T08:43:40Z"
   },
   "/blog/261210-github-project-fame-fade/": {
     "contentHash": "sha256:963a23cbcecb3eceb31d78f6c6cdee996c0986c41afb830c2b24e2de6ac322af",
     "contentChangedAt": "2026-12-09T13:45:27Z"
   },
   "/blog/261210-hiring-industry-profit/": {
-    "contentHash": "sha256:6e2e664af9bc7e4f0baabaea2687fff2b0d8aae1e49bcd8cea368ca7efc45296",
-    "contentChangedAt": "2026-12-09T13:45:27Z"
+    "contentHash": "sha256:3d7e30cc3f5e4d93460e444861b985eb7d408dc0ce69c8f44dc504742fedca7c",
+    "contentChangedAt": "2026-12-10T08:43:40Z"
   },
   "/blog/261210-hn-hiring-trends/": {
-    "contentHash": "sha256:8d7769d64697f55ff81ec9376f1cdfae37aff34ceae7048734ad5a48ddf4dbe0",
-    "contentChangedAt": "2026-12-09T13:45:27Z"
+    "contentHash": "sha256:47445a0357056b2b2bb942e76313cac0bd9d61249664d7a1bb5c1db184bfb0b0",
+    "contentChangedAt": "2026-12-10T08:43:40Z"
   },
   "/blog/261210-jensen-huang-resignation/": {
     "contentHash": "sha256:5a93a597f206e56599c4fc9d6facde95502cfd8c9414ffb0071a618f5be0c890",
@@ -3328,12 +3328,12 @@
     "contentChangedAt": "2026-12-09T13:45:27Z"
   },
   "/blog/261210-openai-loss-capex/": {
-    "contentHash": "sha256:65e78bb169ec0ad17e6d03bc9adf961837520a929f8d837bbaded4920ddbac76",
-    "contentChangedAt": "2026-12-09T13:45:27Z"
+    "contentHash": "sha256:c6386137032f39486101438a517ff06a54fee094833e80f15fa3b79bc0c8679f",
+    "contentChangedAt": "2026-12-10T08:43:40Z"
   },
   "/blog/261210-personal-ai-agent-landscape/": {
-    "contentHash": "sha256:80a992e991db6631d3b952d582eb5bef21c0ceefa469c7839faf2b52010f7c94",
-    "contentChangedAt": "2026-12-09T13:45:27Z"
+    "contentHash": "sha256:1c21faf85cc9aec66c0e17e3b48086a896cf79c33a7552c7155b9ba060a2420c",
+    "contentChangedAt": "2026-12-10T08:43:40Z"
   },
   "/blog/261210-quantum-cryptography-timeline/": {
     "contentHash": "sha256:9dc6d8add71939cb016414cdc84b49cf735809f9babccbab4f06a1e1b42d3c1d",
@@ -3356,8 +3356,8 @@
     "contentChangedAt": "2026-12-09T13:45:27Z"
   },
   "/blog/261210/": {
-    "contentHash": "sha256:1211b555333fe927151ee9ddf66369d9df0516c643a7ab767da037033cc2ec7e",
-    "contentChangedAt": "2026-12-10T02:04:03Z"
+    "contentHash": "sha256:d6762c77dd38ef177a7969da15ddc3a9aa6e605fd612f8753ee5e1e584f04a57",
+    "contentChangedAt": "2026-12-10T08:43:40Z"
   },
   "/contact/": {
     "contentHash": "sha256:01badff0ed2a5b13744a644f14bba55e414b9d16e983d71b663bf05253b87d1c",

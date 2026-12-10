@@ -4,7 +4,7 @@
         <title>X-CMD Blog</title>
         <link>https://cn.x-cmd.com/blog/</link>
         <description>X-CMD 官方博客，分享命令行工具、开发技巧与技术洞察。</description>
-        <lastBuildDate>Thu, 10 Dec 2026 02:04:40 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 10 Dec 2026 08:44:18 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <image>
@@ -235,22 +235,22 @@
             <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[单季亏损 109 亿美元，背着 7500 亿算力账单，OpenAI 怎么越卖越亏？]]></title>
+            <title><![CDATA[单季亏损 135 亿美元，背着 7500 亿算力账单，OpenAI 怎么越卖越亏？]]></title>
             <link>https://cn.x-cmd.com/blog/261210-openai-loss-capex/</link>
             <guid isPermaLink="false">https://cn.x-cmd.com/blog/261210-openai-loss-capex/</guid>
             <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
             <description><![CDATA[同一个季度：OpenAI 营收约 100 亿美元、营业亏损约 135 亿美元；Anthropic 营收近 170 亿美元、亏损 5.67 亿美元；ARR 停了：年化营收约 500 亿美元，和 9 月底几乎没涨，低于内部第四季度目标…（2026-12-10 · X-CMD Blog）]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>同一个季度</strong>：OpenAI 营收约 100 亿美元、营业亏损约 135 亿美元；Anthropic 营收近 170 亿美元、亏损 5.67 亿美元。</li><li><strong>ARR 停了</strong>：年化营收约 500 亿美元，和 9 月底几乎没涨，低于内部第四季度目标近 20%。</li><li><strong>窟窿涨得更快</strong>：营收从 2024 年的 37 亿涨到 2026 年预期的 350 亿，营业亏损同期从 88 亿涨到 209 亿。</li><li><strong>算力账单</strong>：截至 2030 年约 7500 亿美元的算力采购承诺，按当前 ARR 相当于 15 年的年化收入。</li></ul><p><a href="https://cn.x-cmd.com/blog/261210-openai-loss-capex/">阅读原文<a/></p>]]></content:encoded>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>同一个季度</strong>：OpenAI 营收约 100 亿美元、营业亏损约 135 亿美元；Anthropic 营收近 170 亿美元、亏损 5.67 亿美元。</li><li><strong>ARR 停了</strong>：年化营收约 500 亿美元，和 9 月底几乎没涨，低于内部第四季度目标近 20%。</li><li><strong>亏得比赚得快</strong>：2024 到 2025 年营收从 37 亿涨到 131 亿，营业亏损从 88 亿涨到 209 亿；2026 年现金消耗预期 450 亿。</li><li><strong>算力账单</strong>：截至 2030 年约 7500 亿美元的算力采购承诺，按当前 ARR 相当于 15 年的年化收入。</li></ul><p><a href="https://cn.x-cmd.com/blog/261210-openai-loss-capex/">阅读原文<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[百 Bot 大战 12 月实况：Muse 被亚马逊封杀、字节退回独立 App、Telegram 刚入场]]></title>
+            <title><![CDATA[百 Bot 大战 12 月实况：Muse 被亚马逊拦下、字节退回独立 App、Telegram 刚入场]]></title>
             <link>https://cn.x-cmd.com/blog/261210-personal-ai-agent-landscape/</link>
             <guid isPermaLink="false">https://cn.x-cmd.com/blog/261210-personal-ai-agent-landscape/</guid>
             <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[两起冲突：Muse 上线不到两周被亚马逊禁止代购，豆包手机助手模拟点击被风控拦下；用户规模：设置过 Muse 的用户超 1000 万，海外已上线的个人 Agent 有 17 款；成本账与解法：E2B 全天常开约 162 美元每月…（2026-12-10 · X-CMD Blog）]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>两起冲突</strong>：Muse 上线不到两周被亚马逊禁止代购，豆包手机助手模拟点击被风控拦下。</li><li><strong>用户规模</strong>：设置过 Muse 的用户超 1000 万，海外已上线的个人 Agent 有 17 款。</li><li><strong>成本账与解法</strong>：E2B 全天常开约 162 美元每月，Plus 与 Muse 付费档 20 美元；Dictator 跑在独立虚拟机里，默认只读。</li></ul><p><a href="https://cn.x-cmd.com/blog/261210-personal-ai-agent-landscape/">阅读原文<a/></p>]]></content:encoded>
+            <description><![CDATA[两起冲突：Muse 上线不到两周被亚马逊禁止代购，豆包手机助手模拟点击被风控拦下；用户规模：设置过 Muse 的用户超 1000 万，海外已上线的个人 Agent 有 17 款；成本账：按零售价推算，每用户一台云端电脑全天常开约…（2026-12-10 · X-CMD Blog）]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>两起冲突</strong>：Muse 上线不到两周被亚马逊禁止代购，豆包手机助手模拟点击被风控拦下。</li><li><strong>用户规模</strong>：设置过 Muse 的用户超 1000 万，海外已上线的个人 Agent 有 17 款。</li><li><strong>成本账</strong>：按零售价推算，每用户一台云端电脑全天常开约 162 美元/月，而 dots 和 Muse 的套餐都是 20 美元。</li><li><strong>Telegram 绕开了冲突</strong>：Dictator 只在 Telegram 自己的客户端里操作，跑在独立虚拟机里，默认只读。</li></ul><p><a href="https://cn.x-cmd.com/blog/261210-personal-ai-agent-landscape/">阅读原文<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
@@ -271,16 +271,6 @@
             <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
             <description><![CDATA[点击在流失：出现 AI 摘要时，用户点击普通搜索结果的比例从 15% 降到 8%；42% 的美国成年人已经改用 AI 聊天机器人找信息；三层优化：先修掉抓取与收录障碍、锁定高意向关键词；再按「明确标题 + 直接答案 + 真实示例」…（2026-12-10 · X-CMD Blog）]]></description>
             <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>点击在流失</strong>：出现 AI 摘要时，用户点击普通搜索结果的比例从 15% 降到 8%；42% 的美国成年人已经改用 AI 聊天机器人找信息。</li><li><strong>三层优化</strong>：先修掉抓取与收录障碍、锁定高意向关键词；再按「明确标题 + 直接答案 + 真实示例」重写产品页与文档；最后在开源社区和技术博客里持续留下真实案例。</li><li><strong>AI 已经在替你说话</strong>：x-cmd.com 的 DR 为 54、约 3.3 万条反向链接，在各大 AI 平台被提及约 1 万次，其中 80% 来自 Google AI Overviews。</li><li><strong>持续追踪</strong>：搜索表现、内容表现、AI 可见度、流量质量四类指标，配合 Search Console 与 GA4 验证方向。</li><li><strong>四步自查</strong>：把客户最常问的 10 个问题丢进 ChatGPT 和 Gemini，看 AI 有没有提到你、引用了谁的页面。</li></ul><p><a href="https://cn.x-cmd.com/blog/261210-seo-aeo-traffic/">阅读原文<a/></p>]]></content:encoded>
-            <author>official@x-cmd.com (X-CMD Blog)</author>
-            <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[全站流量和 SEO 问题梳理]]></title>
-            <link>https://cn.x-cmd.com/blog/261210-site-traffic-seo-audit/</link>
-            <guid isPermaLink="false">https://cn.x-cmd.com/blog/261210-site-traffic-seo-audit/</guid>
-            <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[表面在涨，真实在横盘：www 近 28 天点击 25,113，剔除误搜噪音后只剩 3,757 次，真实 CTR 仅 0.40%；85% 的点击是噪音：4 组工具页（xxd、xxh-xxh、xh、mod/hub）吃掉 21,356…（2026-12-10 · X-CMD Blog）]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>表面在涨，真实在横盘</strong>：<code>www</code> 近 28 天点击 25,113，剔除误搜噪音后只剩 3,757 次，真实 CTR 仅 0.40%。</li><li><strong>85% 的点击是噪音</strong>：4 组工具页（xxd、xxh-xxh、xh、mod/hub）吃掉 21,356 次点击。</li><li><strong>中文站在退潮</strong>：<code>cn</code> 近 90 天点击 -22.4%，峰值期日均 200 点击已跌到 64–65。</li><li><strong>技术债在累积</strong>：35%–67% 的站内链接缺尾部斜杠，2,619 个无斜杠 URL 被 Google 收录。</li><li><strong>快赢项很清楚</strong>：重构 Title、统一内链斜杠、补齐 301，都落在「高收益 × 低成本」象限。</li></ul><p><a href="https://cn.x-cmd.com/blog/261210-site-traffic-seo-audit/">阅读原文<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
@@ -3009,6 +2999,16 @@
             <pubDate>Sun, 12 Oct 2025 00:00:00 GMT</pubDate>
             <description><![CDATA[OCaml 语言迎来了 5.4.0 版本发布，带来了多项重要更新，包括引入了标签化元组、不可变数组字面量语法、原子化记录字段等新语言特性，并扩展了标准库，优化了运行时系统和代码生成，修复了大量 Bug。此次更新旨在提升语言的表达能…（2025-10-12 · X-CMD Blog）]]></description>
             <content:encoded><![CDATA[<p><b>TLDR</b></p><p>OCaml 语言迎来了 5.4.0 版本发布，带来了多项重要更新，包括引入了标签化元组、不可变数组字面量语法、原子化记录字段等新语言特性，并扩展了标准库，优化了运行时系统和代码生成，修复了大量 Bug。此次更新旨在提升语言的表达能力、安全性和性能。</p><p><a href="https://cn.x-cmd.com/blog/251012/">阅读原文<a/></p>]]></content:encoded>
+            <author>official@x-cmd.com (X-CMD Blog)</author>
+            <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[Julia 1.12 正式发布：性能、并发与开发体验全面升级！]]></title>
+            <link>https://cn.x-cmd.com/blog/251011/</link>
+            <guid isPermaLink="false">https://cn.x-cmd.com/blog/251011/</guid>
+            <pubDate>Sat, 11 Oct 2025 00:00:00 GMT</pubDate>
+            <description><![CDATA[Julia 1.12 版本重磅发布，带来了多项关键改进，包括更快的编译速度（--trim 功能）、更灵活的常量与结构体重定义、增强的并发与多线程支持（默认交互式线程、CPU 亲和性）、优化的构建流程（BOLT）、更强大的原子操作…（2025-10-11 · X-CMD Blog）]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><p>Julia 1.12 版本重磅发布，带来了多项关键改进，包括更快的编译速度（<code>--trim</code> 功能）、更灵活的常量与结构体重定义、增强的并发与多线程支持（默认交互式线程、CPU 亲和性）、优化的构建流程（BOLT）、更强大的原子操作、改进的包管理（Workspace、Apps）、以及更易于调试的测试环境。这些更新旨在提升开发效率、性能和用户体验。</p><p><a href="https://cn.x-cmd.com/blog/251011/">阅读原文<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
