@@ -68,8 +68,8 @@
     "contentChangedAt": "2026-10-31T10:51:50Z"
   },
   "/blog/": {
-    "contentHash": "sha256:3d39d74971cc9444f30df5a403d1a65d78232645db3b9b47694116292aaf9442",
-    "contentChangedAt": "2026-12-09T13:45:27Z"
+    "contentHash": "sha256:357559d90ecb2272e6dad662a878f44ed36258ba6a4bd3407c7626c9279e436a",
+    "contentChangedAt": "2026-12-10T02:04:03Z"
   },
   "/blog/240503/": {
     "contentHash": "sha256:38a8a2d4d0f759edd7d89864ab90b4f4d06d323699a14e5488caf8b3fd6d404c",
@@ -3354,6 +3354,10 @@
   "/blog/261210-terminal-for-ai-builders/": {
     "contentHash": "sha256:b00cddcb4614221794da0cc1fcf6627055fc5253a77ced4cbc123a39e55f5dfc",
     "contentChangedAt": "2026-12-09T13:45:27Z"
+  },
+  "/blog/261210/": {
+    "contentHash": "sha256:1211b555333fe927151ee9ddf66369d9df0516c643a7ab767da037033cc2ec7e",
+    "contentChangedAt": "2026-12-10T02:04:03Z"
   },
   "/contact/": {
     "contentHash": "sha256:01badff0ed2a5b13744a644f14bba55e414b9d16e983d71b663bf05253b87d1c",
