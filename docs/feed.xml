@@ -4,7 +4,7 @@
         <title>X-CMD Blog</title>
         <link>https://cn.x-cmd.com/blog/</link>
         <description>X-CMD 官方博客，分享命令行工具、开发技巧与技术洞察。</description>
-        <lastBuildDate>Fri, 11 Dec 2026 12:15:21 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 11 Dec 2026 13:30:34 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <image>
@@ -21,6 +21,26 @@
             <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
             <description><![CDATA[媒体生成单价最高：语音转写、语音合成、视频生成和图像生成的每百万 Token 单价明显高于文本任务，视频生成单次调用开销尤其突出；软件开发胜在用量：代码实现、调试等任务单价不高，但消耗了大量 Token，主要成本压力来自用量而非单…（2026-12-11 · X-CMD Blog）]]></description>
             <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>媒体生成单价最高</strong>：语音转写、语音合成、视频生成和图像生成的每百万 Token 单价明显高于文本任务，视频生成单次调用开销尤其突出。</li><li><strong>软件开发胜在用量</strong>：代码实现、调试等任务单价不高，但消耗了大量 Token，主要成本压力来自用量而非单价。</li><li><strong>检索与文本处理靠累积</strong>：分类、向量嵌入、重排序等任务单价较低，但频繁出现在工作流多个环节，重复处理会推高长期开销。</li><li><strong>账单由三项共同决定</strong>：总成本取决于单位价格、Token 用量和调用频率，单看任何一项都可能误判。</li></ul><p><a href="https://cn.x-cmd.com/blog/261211-ai-agent-task-cost/">阅读原文<a/></p>]]></content:encoded>
+            <author>official@x-cmd.com (X-CMD Blog)</author>
+            <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[AI 编程成本还能降多少？同款模型价差近 17 倍，Token 均价下降 84%]]></title>
+            <link>https://cn.x-cmd.com/blog/261211-ai-coding-cost-drop/</link>
+            <guid isPermaLink="false">https://cn.x-cmd.com/blog/261211-ai-coding-cost-drop/</guid>
+            <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Token 均价一年降 84%：每百万付费 Token 综合均价从 1 月的 0.88 美元降至 11 月的 0.14 美元，缓存命中和开放权重模型是主因；同款模型价差近 17 倍：DeepSeek V4.1 Flash 在不同…（2026-12-11 · X-CMD Blog）]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>Token 均价一年降 84%</strong>：每百万付费 Token 综合均价从 1 月的 0.88 美元降至 11 月的 0.14 美元，缓存命中和开放权重模型是主因。</li><li><strong>同款模型价差近 17 倍</strong>：DeepSeek V4.1 Flash 在不同 API 服务商的有效单价从 $0.0064 到 $0.107 不等。</li><li><strong>国产模型占 34% 编程支出</strong>：编程付费支出中，Anthropic 份额从 74% 降至 39%，国产三强合计占 34%。</li><li><strong>Agent 消耗 79% 的 Token</strong>：Agent 请求次数只占 21%，却消耗了 79% 的 Token 和 54% 的付费支出。</li></ul><p><a href="https://cn.x-cmd.com/blog/261211-ai-coding-cost-drop/">阅读原文<a/></p>]]></content:encoded>
+            <author>official@x-cmd.com (X-CMD Blog)</author>
+            <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[存款和工资正在被变相抽税，全球政府陷入国债危机]]></title>
+            <link>https://cn.x-cmd.com/blog/261211-global-debt-crisis/</link>
+            <guid isPermaLink="false">https://cn.x-cmd.com/blog/261211-global-debt-crisis/</guid>
+            <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[债务会自己滚起来：财政赤字 → 发行国债 → 到期还本付息 → 没有盈余就继续发新债；利率会先压到你的房贷上：国债收益率上行会推高企业和居民的融资成本，房贷、企业投资、招聘和消费都会跟着变贵；国债会落到你头上：政府要么加税、要么削…（2026-12-11 · X-CMD Blog）]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>债务会自己滚起来</strong>：财政赤字 → 发行国债 → 到期还本付息 → 没有盈余就继续发新债。</li><li><strong>利率会先压到你的房贷上</strong>：国债收益率上行会推高企业和居民的融资成本，房贷、企业投资、招聘和消费都会跟着变贵。</li><li><strong>国债会落到你头上</strong>：政府要么加税、要么削减公共服务、要么继续借钱、要么用通胀稀释债务，四条路都要从普通人的钱包里出。</li></ul><p><a href="https://cn.x-cmd.com/blog/261211-global-debt-crisis/">阅读原文<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
@@ -85,7 +105,7 @@
             <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[健身不一定要办卡花冤枉钱，每天几分钟效果超出预期]]></title>
+            <title><![CDATA[办卡健身花冤枉钱，这几种运动几分钟也能减肥]]></title>
             <link>https://cn.x-cmd.com/blog/261210-daily-walk-vs-weekend-workout/</link>
             <guid isPermaLink="false">https://cn.x-cmd.com/blog/261210-daily-walk-vs-weekend-workout/</guid>
             <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
@@ -135,7 +155,7 @@
             <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[你的服务器安全隐患！近九成版本已经过期]]></title>
+            <title><![CDATA[你的服务器安全隐患！近九成版本过期]]></title>
             <link>https://cn.x-cmd.com/blog/261210-eol-software-support/</link>
             <guid isPermaLink="false">https://cn.x-cmd.com/blog/261210-eol-software-support/</guid>
             <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
@@ -165,7 +185,7 @@
             <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[哪些行业正在变成职场天坑？看起来正在扩招，实际收入却在缩水]]></title>
+            <title><![CDATA[职场天坑！哪些行业正在扩招，实际员工收入却在缩水]]></title>
             <link>https://cn.x-cmd.com/blog/261210-hiring-industry-profit/</link>
             <guid isPermaLink="false">https://cn.x-cmd.com/blog/261210-hiring-industry-profit/</guid>
             <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
@@ -195,7 +215,7 @@
             <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[极客周末都在卷什么？13 种编程语言，差距 8 倍]]></title>
+            <title><![CDATA[极客周末都在卷什么？13 种编程语言，8 倍差距]]></title>
             <link>https://cn.x-cmd.com/blog/261210-language-weekend-commits/</link>
             <guid isPermaLink="false">https://cn.x-cmd.com/blog/261210-language-weekend-commits/</guid>
             <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
@@ -225,7 +245,7 @@
             <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[你熟悉的技术还吃香吗？20 万条热帖揭示变化]]></title>
+            <title><![CDATA[你的技术还吃香吗？20 万条热帖揭示变化]]></title>
             <link>https://cn.x-cmd.com/blog/261210-mature-tech-discussion/</link>
             <guid isPermaLink="false">https://cn.x-cmd.com/blog/261210-mature-tech-discussion/</guid>
             <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
@@ -2989,26 +3009,6 @@
             <pubDate>Wed, 15 Oct 2025 00:00:00 GMT</pubDate>
             <description><![CDATA[claude-container 项目发布 1.3.0 版本。此次更新的核心亮点是集成了 Datasette，为 Claude Code API 的请求日志提供了可视化和分析能力。用户可以通过简单的命令启动 Datasette，并…（2025-10-15 · X-CMD Blog）]]></description>
             <content:encoded><![CDATA[<p><b>TLDR</b></p><p><code>claude-container</code> 项目发布 1.3.0 版本。此次更新的核心亮点是集成了 Datasette，为 Claude Code API 的请求日志提供了可视化和分析能力。用户可以通过简单的命令启动 Datasette，并通过 Web 界面直观地查看 API 请求数据，进行自定义查询和导出，极大地提升了日志分析的便捷性和效率。此外，新版本还优化了 Dashboard 配置和 CLI 代码补全功能。</p><p><a href="https://cn.x-cmd.com/blog/251015/">阅读原文<a/></p>]]></content:encoded>
-            <author>official@x-cmd.com (X-CMD Blog)</author>
-            <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[OpenCQRS 1.0 正式发布：拥抱 CQRS 与事件溯源，构建更健壮的 JVM 应用]]></title>
-            <link>https://cn.x-cmd.com/blog/251014/</link>
-            <guid isPermaLink="false">https://cn.x-cmd.com/blog/251014/</guid>
-            <pubDate>Tue, 14 Oct 2025 00:00:00 GMT</pubDate>
-            <description><![CDATA[OpenCQRS 是一个基于 JVM 的开源应用框架，专为构建采用 CQRS 和事件溯源模式的系统而设计。它与 EventSourcingDB 深度集成，提供命令、事件、聚合、投影和测试等核心构建块，旨在提升应用的可读性、可测试性…（2025-10-14 · X-CMD Blog）]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><p>OpenCQRS 是一个基于 JVM 的开源应用框架，专为构建采用 CQRS 和事件溯源模式的系统而设计。它与 EventSourcingDB 深度集成，提供命令、事件、聚合、投影和测试等核心构建块，旨在提升应用的可读性、可测试性和可维护性。最新发布的 1.0.0 版本在文档、核心组件和事件处理方面进行了优化。</p><p><a href="https://cn.x-cmd.com/blog/251014/">阅读原文<a/></p>]]></content:encoded>
-            <author>official@x-cmd.com (X-CMD Blog)</author>
-            <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[Ubuntu 25.10 "Questing Quokka" 发布：速览新特性与升级亮点！]]></title>
-            <link>https://cn.x-cmd.com/blog/251013/</link>
-            <guid isPermaLink="false">https://cn.x-cmd.com/blog/251013/</guid>
-            <pubDate>Mon, 13 Oct 2025 00:00:00 GMT</pubDate>
-            <description><![CDATA[Ubuntu 25.10 Questing Quokka 正式发布，带来了 Linux 内核 6.17、默认 sudo-rs、rust-coreutils、GNOME 49 等一系列重要更新。新版本在桌面、服务器、安全和平台支持方…（2025-10-13 · X-CMD Blog）]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><p>Ubuntu 25.10 &quot;Questing Quokka&quot; 正式发布，带来了 Linux 内核 6.17、默认 sudo-rs、rust-coreutils、GNOME 49 等一系列重要更新。新版本在桌面、服务器、安全和平台支持方面均有显著改进，并引入了 TPM 备份的全盘加密功能。同时，也存在一些已知问题，如 Nvidia 驱动兼容性、Wayland 性能等，官方提供了详细的解决方案和注意事项。</p><p><a href="https://cn.x-cmd.com/blog/251013/">阅读原文<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>

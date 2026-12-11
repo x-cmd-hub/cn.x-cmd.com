@@ -68,8 +68,8 @@
     "contentChangedAt": "2026-10-31T10:51:50Z"
   },
   "/blog/": {
-    "contentHash": "sha256:cffc92b7cd8600664dbbe8d770324e05d8a84ca556f780cd8c038602cb122f39",
-    "contentChangedAt": "2026-12-11T12:03:18Z"
+    "contentHash": "sha256:50ced765d828688ca87d2878cca65130ef976d2aa696463452f65a21a45c8c8b",
+    "contentChangedAt": "2026-12-11T13:29:57Z"
   },
   "/blog/240503/": {
     "contentHash": "sha256:38a8a2d4d0f759edd7d89864ab90b4f4d06d323699a14e5488caf8b3fd6d404c",
@@ -3260,8 +3260,8 @@
     "contentChangedAt": "2026-12-11T04:06:17Z"
   },
   "/blog/261210-daily-walk-vs-weekend-workout/": {
-    "contentHash": "sha256:29e0ecf32252b19999e8e038b647c0901f7786c5b8498fd65c9b270b45321b17",
-    "contentChangedAt": "2026-12-11T12:03:18Z"
+    "contentHash": "sha256:84817cbc016c63b7350b79acafb2cad84112d3a2a9e67315c57355f0d5483e6e",
+    "contentChangedAt": "2026-12-11T13:29:57Z"
   },
   "/blog/261210-database-ladder/": {
     "contentHash": "sha256:c54deceb282d994b119637106278df142a15594e9a95a0babe4855127962e146",
@@ -3280,8 +3280,8 @@
     "contentChangedAt": "2026-12-11T12:03:18Z"
   },
   "/blog/261210-eol-software-support/": {
-    "contentHash": "sha256:1dee8fb759e65b1b5d99714451758f5d80fa35b0c8c5f108030b69922f225e14",
-    "contentChangedAt": "2026-12-11T09:54:52Z"
+    "contentHash": "sha256:ef68b4ae30f8d581b48340a2d0ef7a162caf6ba447025147b0c96515154b9e1b",
+    "contentChangedAt": "2026-12-11T13:29:57Z"
   },
   "/blog/261210-exercise-calorie-efficiency/": {
     "contentHash": "sha256:ae5d0fabd1d0efa5c149c673cd8a6792c9cb18f51f028d6bd9d626502db1d7f4",
@@ -3292,8 +3292,8 @@
     "contentChangedAt": "2026-12-11T04:06:17Z"
   },
   "/blog/261210-hiring-industry-profit/": {
-    "contentHash": "sha256:38257dc7fd15e75fed14737c9d95788714a9f51b3022a5019d1998bbf860febc",
-    "contentChangedAt": "2026-12-11T12:03:18Z"
+    "contentHash": "sha256:bdabd5591f482efe5b39fa851508138a4265680aa6327a1f225582b839744a4e",
+    "contentChangedAt": "2026-12-11T13:29:57Z"
   },
   "/blog/261210-hn-hiring-trends/": {
     "contentHash": "sha256:0b5136bc25289ed9fdd4271b40e2b8e2a7f16c9f49ff461ae182e0fff67470bd",
@@ -3304,8 +3304,8 @@
     "contentChangedAt": "2026-12-11T04:06:17Z"
   },
   "/blog/261210-language-weekend-commits/": {
-    "contentHash": "sha256:f9a9968f4d810f77d3ac9075eedb79b0d1fd1df1b4f85951c61f293427aeddcf",
-    "contentChangedAt": "2026-12-11T12:03:18Z"
+    "contentHash": "sha256:0cea0fb8b4193a49a736e1f9958fb11d8cd52a311679c4286c210c5fe97904c9",
+    "contentChangedAt": "2026-12-11T13:29:57Z"
   },
   "/blog/261210-llm-arena-leaderboard/": {
     "contentHash": "sha256:f55aa14b850f6de78f70a78b80b4961afcc3a46dbf39bb7d9851df3d82a64c2e",
@@ -3316,8 +3316,8 @@
     "contentChangedAt": "2026-12-11T09:54:52Z"
   },
   "/blog/261210-mature-tech-discussion/": {
-    "contentHash": "sha256:946d163cba833b0be02dabd3be788ab3a05e03e75b0f297837ef153e89c2079c",
-    "contentChangedAt": "2026-12-11T04:06:17Z"
+    "contentHash": "sha256:1924e5536dc54f5b2a6ad80035ba6b5d96052e64a8c44b4f9441e97dc31d531f",
+    "contentChangedAt": "2026-12-11T13:29:57Z"
   },
   "/blog/261210-niche-language-salary/": {
     "contentHash": "sha256:6688f18f955bb211ee5728e46d50639f0ad90f7d0be82c3d52d1bdaa14c52dfe",
@@ -3362,6 +3362,14 @@
   "/blog/261211-ai-agent-task-cost/": {
     "contentHash": "sha256:a5002b52aff37b289df64050b9c567304b13227b14fa1265d9eb9421944a6777",
     "contentChangedAt": "2026-12-11T12:03:18Z"
+  },
+  "/blog/261211-ai-coding-cost-drop/": {
+    "contentHash": "sha256:93ebcfcda15699b74c3d5269109a8f61cb5d2ecc289467a123623c66b57e0994",
+    "contentChangedAt": "2026-12-11T13:29:57Z"
+  },
+  "/blog/261211-global-debt-crisis/": {
+    "contentHash": "sha256:cfcd6c749a4bddbd071716f82b31bec4d63d7e157a706bafeea371568b663780",
+    "contentChangedAt": "2026-12-11T13:29:57Z"
   },
   "/blog/261211-google-quantum-bitcoin/": {
     "contentHash": "sha256:5c3ef31aaf71591555b89532225c23c87cf9e8868378894c6a9d573254b8eac0",
