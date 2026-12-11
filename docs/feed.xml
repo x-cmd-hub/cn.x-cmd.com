@@ -4,7 +4,7 @@
         <title>X-CMD Blog</title>
         <link>https://cn.x-cmd.com/blog/</link>
         <description>X-CMD 官方博客，分享命令行工具、开发技巧与技术洞察。</description>
-        <lastBuildDate>Fri, 11 Dec 2026 09:55:31 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 11 Dec 2026 12:15:21 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <image>
@@ -14,6 +14,16 @@
         </image>
         <copyright>CC BY-NC-ND 4.0 2024 © 李均豪(Li Junhao)</copyright>
         <atom:link href="https://cn.x-cmd.com/feed.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[AI Agent 哪些任务最烧钱？3 千万亿 Token、40 类任务成本实测]]></title>
+            <link>https://cn.x-cmd.com/blog/261211-ai-agent-task-cost/</link>
+            <guid isPermaLink="false">https://cn.x-cmd.com/blog/261211-ai-agent-task-cost/</guid>
+            <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[媒体生成单价最高：语音转写、语音合成、视频生成和图像生成的每百万 Token 单价明显高于文本任务，视频生成单次调用开销尤其突出；软件开发胜在用量：代码实现、调试等任务单价不高，但消耗了大量 Token，主要成本压力来自用量而非单…（2026-12-11 · X-CMD Blog）]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>媒体生成单价最高</strong>：语音转写、语音合成、视频生成和图像生成的每百万 Token 单价明显高于文本任务，视频生成单次调用开销尤其突出。</li><li><strong>软件开发胜在用量</strong>：代码实现、调试等任务单价不高，但消耗了大量 Token，主要成本压力来自用量而非单价。</li><li><strong>检索与文本处理靠累积</strong>：分类、向量嵌入、重排序等任务单价较低，但频繁出现在工作流多个环节，重复处理会推高长期开销。</li><li><strong>账单由三项共同决定</strong>：总成本取决于单位价格、Token 用量和调用频率，单看任何一项都可能误判。</li></ul><p><a href="https://cn.x-cmd.com/blog/261211-ai-agent-task-cost/">阅读原文<a/></p>]]></content:encoded>
+            <author>official@x-cmd.com (X-CMD Blog)</author>
+            <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
+        </item>
         <item>
             <title><![CDATA[谷歌算出 21 秒破解比特币私钥，冷钱包也不安全了]]></title>
             <link>https://cn.x-cmd.com/blog/261211-google-quantum-bitcoin/</link>
@@ -75,7 +85,7 @@
             <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[健身不一定要办卡，每天几分钟效果超出预期]]></title>
+            <title><![CDATA[健身不一定要办卡花冤枉钱，每天几分钟效果超出预期]]></title>
             <link>https://cn.x-cmd.com/blog/261210-daily-walk-vs-weekend-workout/</link>
             <guid isPermaLink="false">https://cn.x-cmd.com/blog/261210-daily-walk-vs-weekend-workout/</guid>
             <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
@@ -155,7 +165,7 @@
             <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[哪些行业公司正在扩招，打工人的实际收入却在缩水]]></title>
+            <title><![CDATA[哪些行业正在变成职场天坑？看起来正在扩招，实际收入却在缩水]]></title>
             <link>https://cn.x-cmd.com/blog/261210-hiring-industry-profit/</link>
             <guid isPermaLink="false">https://cn.x-cmd.com/blog/261210-hiring-industry-profit/</guid>
             <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
@@ -185,12 +195,12 @@
             <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[TypeScript 是标准工作语言，Zig 才是纯粹的周末语言：13 种语言实测]]></title>
+            <title><![CDATA[极客周末都在卷什么？13 种编程语言，差距 8 倍]]></title>
             <link>https://cn.x-cmd.com/blog/261210-language-weekend-commits/</link>
             <guid isPermaLink="false">https://cn.x-cmd.com/blog/261210-language-weekend-commits/</guid>
             <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[差距 7.9 倍：TypeScript 周末提交占比 3.73%，Zig 29.41%；全网基准：周末 23.67%、深夜 19.60%、峰谷比只有 1.67；样本：1040 个仓库，2024 年 1 月 ~ 2025 年 5 月…（2026-12-10 · X-CMD Blog）]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>差距 7.9 倍</strong>：TypeScript 周末提交占比 3.73%，Zig 29.41%。</li><li><strong>全网基准</strong>：周末 23.67%、深夜 19.60%、峰谷比只有 1.67。</li><li><strong>样本</strong>：1040 个仓库，2024 年 1 月 ~ 2025 年 5 月共 17 个月的人类 push 事件。</li><li><strong>不是选样造成的</strong>：换成全池口径，绝对值上移约 4.6 个百分点，排序相关系数仍是 0.95。</li></ul><p><a href="https://cn.x-cmd.com/blog/261210-language-weekend-commits/">阅读原文<a/></p>]]></content:encoded>
+            <description><![CDATA[周末提交差距近 8 倍：TypeScript 周末提交占比只有 3.73%，Zig 达到 29.41%；作息分化明显：TypeScript 和 Go 集中在常规工作时段，Zig 和 Lua 夜间提交更多；周末提交更晚：大多数语言的…（2026-12-10 · X-CMD Blog）]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>周末提交差距近 8 倍</strong>：TypeScript 周末提交占比只有 3.73%，Zig 达到 29.41%。</li><li><strong>作息分化明显</strong>：TypeScript 和 Go 集中在常规工作时段，Zig 和 Lua 夜间提交更多。</li><li><strong>周末提交更晚</strong>：大多数语言的周末提交时间比工作日晚，Go 的变化尤其明显。</li><li><strong>越活跃越集中在工作日</strong>：13 种语言中最活跃的 40 个仓库，周末提交占比都低于其他仓库。</li></ul><p><a href="https://cn.x-cmd.com/blog/261210-language-weekend-commits/">阅读原文<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
@@ -225,12 +235,12 @@
             <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[哪些小众编程语言最赚钱？3 万份开发者薪资给出答案]]></title>
+            <title><![CDATA[哪些编程语言最赚钱？3 万份开发者薪资揭晓答案]]></title>
             <link>https://cn.x-cmd.com/blog/261210-niche-language-salary/</link>
             <guid isPermaLink="false">https://cn.x-cmd.com/blog/261210-niche-language-salary/</guid>
             <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[整体中位数：2026 年 9,360 名开发者填写了年薪，中位数 $80,078；冷门不等于高薪：20 种语言的使用率与薪资相关系数只有 +0.27，开发者口碑与薪资更是只有 +0.09；小众语言内部差距更大：Ruby 中位年薪…（2026-12-10 · X-CMD Blog）]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>整体中位数</strong>：2026 年 9,360 名开发者填写了年薪，中位数 $80,078。</li><li><strong>冷门不等于高薪</strong>：20 种语言的使用率与薪资相关系数只有 +0.27，开发者口碑与薪资更是只有 +0.09。</li><li><strong>小众语言内部差距更大</strong>：Ruby 中位年薪 $110,000 排第一，Dart 只有 $54,294；Rust 和 PHP 使用率接近，薪资却差 31%。</li><li><strong>经验是最硬的杠杆</strong>：1—5 年经验中位年薪 $39,899，16 年以上 $106,371，相差 2.67 倍。</li><li><strong>溢价正在回落</strong>：Erlang、Elixir、Scala、Rust 的薪资指数下降，TypeScript、SQL、C# 上升。</li></ul><p><a href="https://cn.x-cmd.com/blog/261210-niche-language-salary/">阅读原文<a/></p>]]></content:encoded>
+            <description><![CDATA[Ruby 最高、Dart 垫底：Ruby 中位年薪 $110,000 排名第一，Dart 为 $54,294；Rust 和 PHP 使用率接近，薪资却相差 31%；口碑不等于收入：Groovy 好感度只有 21.8%，年薪中位数却…（2026-12-10 · X-CMD Blog）]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>Ruby 最高、Dart 垫底</strong>：Ruby 中位年薪 $110,000 排名第一，Dart 为 $54,294；Rust 和 PHP 使用率接近，薪资却相差 31%。</li><li><strong>口碑不等于收入</strong>：Groovy 好感度只有 21.8%，年薪中位数却达 $92,762；Rust 好感度 67.4%，薪资反而低于 Groovy。</li><li><strong>Rust 最受关注</strong>：潜在学习需求占全部答卷的 14.2%，同时拥有较高的开发者口碑和学习热度。</li><li><strong>经验差距明显</strong>：1—5 年经验中位年薪 $39,899，16 年以上 $106,371，相差 2.67 倍；Ruby、Rust、Swift、Scala 早期薪资表现较好。</li><li><strong>高薪格局在变化</strong>：Erlang、Elixir、Scala、Rust 薪资优势回落，TypeScript、SQL、C# 逐渐追上。</li></ul><p><a href="https://cn.x-cmd.com/blog/261210-niche-language-salary/">阅读原文<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
@@ -269,8 +279,8 @@
             <link>https://cn.x-cmd.com/blog/261210-quantum-cryptography-timeline/</link>
             <guid isPermaLink="false">https://cn.x-cmd.com/blog/261210-quantum-cryptography-timeline/</guid>
             <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[基准设备：Hive Systems 2026 版用 16 张 RTX 5090、bcrypt（cost 10）作为破解基准；短密码最先扛不住：8 位纯数字在单张 RTX 3060 上约需 27 小时，换 8 张 RTX 5090…（2026-12-10 · X-CMD Blog）]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>基准设备</strong>：Hive Systems 2026 版用 16 张 RTX 5090、bcrypt（cost 10）作为破解基准。</li><li><strong>短密码最先扛不住</strong>：8 位纯数字在单张 RTX 3060 上约需 27 小时，换 8 张 RTX 5090 就缩到约 24 分钟。</li><li><strong>两位密码抵一大截字符集</strong>：8 位全字符约 132 年，10 位约 64.5 万年，12 位约 30 亿年。</li><li><strong>存储算法差数千万倍</strong>：同一个 8 位密码，MD5 约 83 秒，SHA-256 约 10.5 分钟，bcrypt 约 132 年。</li><li><strong>威胁分工</strong>：RSA、ECC 要应对 Shor，哈希与对称加密面对的是 Grover 的理论加速。</li></ul><p><a href="https://cn.x-cmd.com/blog/261210-quantum-cryptography-timeline/">阅读原文<a/></p>]]></content:encoded>
+            <description><![CDATA[算力基准：Hive Systems 2026 年密码破解时间表以 16 张 RTX 5090、bcrypt（cost 10）为基准；长度是最直接的防线：算力增长对短密码冲击明显，12 位复杂密码即便在 1024 张 RTX 509…（2026-12-10 · X-CMD Blog）]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>算力基准</strong>：Hive Systems 2026 年密码破解时间表以 16 张 RTX 5090、bcrypt（cost 10）为基准。</li><li><strong>长度是最直接的防线</strong>：算力增长对短密码冲击明显，12 位复杂密码即便在 1024 张 RTX 5090 下仍难以破解。</li><li><strong>存储算法差数千万倍</strong>：MD5、SHA-256 等快速哈希不适合存密码，bcrypt 和 Argon2id 能大幅提高破解成本。</li><li><strong>公钥密码面临升级压力</strong>：Shor 算法威胁 RSA、ECC，NIST 已推出后量子密码标准；Grover 加速搜索，但长度和哈希仍关键。</li></ul><p><a href="https://cn.x-cmd.com/blog/261210-quantum-cryptography-timeline/">阅读原文<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
@@ -2999,16 +3009,6 @@
             <pubDate>Mon, 13 Oct 2025 00:00:00 GMT</pubDate>
             <description><![CDATA[Ubuntu 25.10 Questing Quokka 正式发布，带来了 Linux 内核 6.17、默认 sudo-rs、rust-coreutils、GNOME 49 等一系列重要更新。新版本在桌面、服务器、安全和平台支持方…（2025-10-13 · X-CMD Blog）]]></description>
             <content:encoded><![CDATA[<p><b>TLDR</b></p><p>Ubuntu 25.10 &quot;Questing Quokka&quot; 正式发布，带来了 Linux 内核 6.17、默认 sudo-rs、rust-coreutils、GNOME 49 等一系列重要更新。新版本在桌面、服务器、安全和平台支持方面均有显著改进，并引入了 TPM 备份的全盘加密功能。同时，也存在一些已知问题，如 Nvidia 驱动兼容性、Wayland 性能等，官方提供了详细的解决方案和注意事项。</p><p><a href="https://cn.x-cmd.com/blog/251013/">阅读原文<a/></p>]]></content:encoded>
-            <author>official@x-cmd.com (X-CMD Blog)</author>
-            <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[OCaml 5.4.0 正式发布：标签化元组、不可变数组等重磅新特性深度解析]]></title>
-            <link>https://cn.x-cmd.com/blog/251012/</link>
-            <guid isPermaLink="false">https://cn.x-cmd.com/blog/251012/</guid>
-            <pubDate>Sun, 12 Oct 2025 00:00:00 GMT</pubDate>
-            <description><![CDATA[OCaml 语言迎来了 5.4.0 版本发布，带来了多项重要更新，包括引入了标签化元组、不可变数组字面量语法、原子化记录字段等新语言特性，并扩展了标准库，优化了运行时系统和代码生成，修复了大量 Bug。此次更新旨在提升语言的表达能…（2025-10-12 · X-CMD Blog）]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><p>OCaml 语言迎来了 5.4.0 版本发布，带来了多项重要更新，包括引入了标签化元组、不可变数组字面量语法、原子化记录字段等新语言特性，并扩展了标准库，优化了运行时系统和代码生成，修复了大量 Bug。此次更新旨在提升语言的表达能力、安全性和性能。</p><p><a href="https://cn.x-cmd.com/blog/251012/">阅读原文<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>

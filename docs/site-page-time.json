@@ -68,8 +68,8 @@
     "contentChangedAt": "2026-10-31T10:51:50Z"
   },
   "/blog/": {
-    "contentHash": "sha256:dff995fc3043e0743838613e7eea0c8d87db7457d566423d324169d25f511787",
-    "contentChangedAt": "2026-12-11T09:54:52Z"
+    "contentHash": "sha256:cffc92b7cd8600664dbbe8d770324e05d8a84ca556f780cd8c038602cb122f39",
+    "contentChangedAt": "2026-12-11T12:03:18Z"
   },
   "/blog/240503/": {
     "contentHash": "sha256:38a8a2d4d0f759edd7d89864ab90b4f4d06d323699a14e5488caf8b3fd6d404c",
@@ -3260,8 +3260,8 @@
     "contentChangedAt": "2026-12-11T04:06:17Z"
   },
   "/blog/261210-daily-walk-vs-weekend-workout/": {
-    "contentHash": "sha256:5b0e3549f480161bc67356f2a97338a56bee0a1c684a0bb6780342702b0bb67c",
-    "contentChangedAt": "2026-12-11T04:06:17Z"
+    "contentHash": "sha256:29e0ecf32252b19999e8e038b647c0901f7786c5b8498fd65c9b270b45321b17",
+    "contentChangedAt": "2026-12-11T12:03:18Z"
   },
   "/blog/261210-database-ladder/": {
     "contentHash": "sha256:c54deceb282d994b119637106278df142a15594e9a95a0babe4855127962e146",
@@ -3276,36 +3276,36 @@
     "contentChangedAt": "2026-12-11T09:54:52Z"
   },
   "/blog/261210-el-nino-commodities/": {
-    "contentHash": "sha256:97319191e0349190e090b1b5c60bc2189b7ca34aedc959c06d9c234798e6344d",
-    "contentChangedAt": "2026-12-11T04:06:17Z"
+    "contentHash": "sha256:aabc2151f61544f99c9484ce4ba3527fb770440f98d7159a88a09226e608c4fb",
+    "contentChangedAt": "2026-12-11T12:03:18Z"
   },
   "/blog/261210-eol-software-support/": {
     "contentHash": "sha256:1dee8fb759e65b1b5d99714451758f5d80fa35b0c8c5f108030b69922f225e14",
     "contentChangedAt": "2026-12-11T09:54:52Z"
   },
   "/blog/261210-exercise-calorie-efficiency/": {
-    "contentHash": "sha256:c238ff2ace71c8edcade4ea148e51d9626de579762b435811e167201bed870df",
-    "contentChangedAt": "2026-12-11T09:54:52Z"
+    "contentHash": "sha256:ae5d0fabd1d0efa5c149c673cd8a6792c9cb18f51f028d6bd9d626502db1d7f4",
+    "contentChangedAt": "2026-12-11T12:03:18Z"
   },
   "/blog/261210-github-project-fame-fade/": {
     "contentHash": "sha256:51c4606cfcd577220ee7a73570fe7273207375a244f513ba24b60032da5bc098",
     "contentChangedAt": "2026-12-11T04:06:17Z"
   },
   "/blog/261210-hiring-industry-profit/": {
-    "contentHash": "sha256:9c113e2e47b2194165bda117c1d9bd82892940d4007d8f5d52f1af6f2220ec67",
-    "contentChangedAt": "2026-12-11T09:54:52Z"
+    "contentHash": "sha256:38257dc7fd15e75fed14737c9d95788714a9f51b3022a5019d1998bbf860febc",
+    "contentChangedAt": "2026-12-11T12:03:18Z"
   },
   "/blog/261210-hn-hiring-trends/": {
-    "contentHash": "sha256:e00bfa2498815506fd3c1fc3b35fe12cc261299e2bcc6cfb4e61f58414b66288",
-    "contentChangedAt": "2026-12-11T04:06:17Z"
+    "contentHash": "sha256:0b5136bc25289ed9fdd4271b40e2b8e2a7f16c9f49ff461ae182e0fff67470bd",
+    "contentChangedAt": "2026-12-11T12:03:18Z"
   },
   "/blog/261210-jensen-huang-resignation/": {
     "contentHash": "sha256:73a13b8ce398997f366d74e277fbc96e5669802e5ee3e8024174900c2adb2c1c",
     "contentChangedAt": "2026-12-11T04:06:17Z"
   },
   "/blog/261210-language-weekend-commits/": {
-    "contentHash": "sha256:99a6020049624006f025ba33112513563fceec1f50a4003846a1fa89183011c0",
-    "contentChangedAt": "2026-12-09T13:45:27Z"
+    "contentHash": "sha256:f9a9968f4d810f77d3ac9075eedb79b0d1fd1df1b4f85951c61f293427aeddcf",
+    "contentChangedAt": "2026-12-11T12:03:18Z"
   },
   "/blog/261210-llm-arena-leaderboard/": {
     "contentHash": "sha256:f55aa14b850f6de78f70a78b80b4961afcc3a46dbf39bb7d9851df3d82a64c2e",
@@ -3320,24 +3320,24 @@
     "contentChangedAt": "2026-12-11T04:06:17Z"
   },
   "/blog/261210-niche-language-salary/": {
-    "contentHash": "sha256:9f19272504a3e3151646e61afb937fb68759bcaf538a636e9f90934d476c27d7",
-    "contentChangedAt": "2026-12-09T13:45:27Z"
+    "contentHash": "sha256:6688f18f955bb211ee5728e46d50639f0ad90f7d0be82c3d52d1bdaa14c52dfe",
+    "contentChangedAt": "2026-12-11T12:03:18Z"
   },
   "/blog/261210-npm-dependency-tree/": {
     "contentHash": "sha256:c7cf4a1ece9e56ead8eee978e97146bbfd002a29340bcea9f4aa517a4731fc53",
     "contentChangedAt": "2026-12-09T13:45:27Z"
   },
   "/blog/261210-openai-loss-capex/": {
-    "contentHash": "sha256:9d87cf979fe485b292b48db2240f32ad1fcf8b4532d4db9f4de435b2499c73b4",
-    "contentChangedAt": "2026-12-11T04:06:17Z"
+    "contentHash": "sha256:d0727cc1672c1f948f0aef81b8e1519ebc64d74df4bd1c057d3f66c4e709ccf3",
+    "contentChangedAt": "2026-12-11T12:03:18Z"
   },
   "/blog/261210-personal-ai-agent-landscape/": {
-    "contentHash": "sha256:300c2dcb406f8cf79cf60088c49bda7cb1c9afe6f02c9500ed2c1e96dda330e8",
-    "contentChangedAt": "2026-12-11T04:06:17Z"
+    "contentHash": "sha256:ed02c4d01b3bae383af77305727143bd6f7ce9920e85a05a5ac95095a3c49cec",
+    "contentChangedAt": "2026-12-11T12:03:18Z"
   },
   "/blog/261210-quantum-cryptography-timeline/": {
-    "contentHash": "sha256:9dc6d8add71939cb016414cdc84b49cf735809f9babccbab4f06a1e1b42d3c1d",
-    "contentChangedAt": "2026-12-09T13:45:27Z"
+    "contentHash": "sha256:768f4cc68187c17d829ceddb23d2054a32c4f6fdda125fd63526cddc82c9b58e",
+    "contentChangedAt": "2026-12-11T12:03:18Z"
   },
   "/blog/261210-seo-aeo-traffic/": {
     "contentHash": "sha256:d28e54ff8954d03316b44ecca088391a413a272c97c6d1c84cf3ddbb62516bca",
@@ -3359,9 +3359,13 @@
     "contentHash": "sha256:f3820cc6e279d5496622b17d9f467b3532dd81181b272f62414ceae1a13cd4c7",
     "contentChangedAt": "2026-12-10T11:19:10Z"
   },
+  "/blog/261211-ai-agent-task-cost/": {
+    "contentHash": "sha256:a5002b52aff37b289df64050b9c567304b13227b14fa1265d9eb9421944a6777",
+    "contentChangedAt": "2026-12-11T12:03:18Z"
+  },
   "/blog/261211-google-quantum-bitcoin/": {
-    "contentHash": "sha256:0e2ca288c575b90f1095841179e3bb57ba0ac552d40a983a3228d1b56d2837d9",
-    "contentChangedAt": "2026-12-11T09:54:52Z"
+    "contentHash": "sha256:5c3ef31aaf71591555b89532225c23c87cf9e8868378894c6a9d573254b8eac0",
+    "contentChangedAt": "2026-12-11T12:03:18Z"
   },
   "/contact/": {
     "contentHash": "sha256:01badff0ed2a5b13744a644f14bba55e414b9d16e983d71b663bf05253b87d1c",
@@ -3560,8 +3564,8 @@
     "contentChangedAt": "2026-11-13T03:26:20Z"
   },
   "/draw/docs/chart-templates/": {
-    "contentHash": "sha256:1f7017d9c2ec1f03df04bb1150d6dd11c6ca0dae51c3b06d86f38b27a3d0decb",
-    "contentChangedAt": "2026-12-10T11:19:10Z"
+    "contentHash": "sha256:6818cf0a349973c15faa7d3cca27ad02f8cfeec109dd4296132f048db1aea8ff",
+    "contentChangedAt": "2026-12-11T12:03:18Z"
   },
   "/draw/docs/chemistry/": {
     "contentHash": "sha256:fa7945ac5b32713371a3ad28a1a1b372f8f3ddbcb2c1d94de9448989ea2ad315",
@@ -3726,6 +3730,10 @@
   "/draw/docs/radar/": {
     "contentHash": "sha256:1722c36be90496ec509cbfcaf11a4d83de0cbad0e422117e3aeb139c9dc81de1",
     "contentChangedAt": "2026-11-11T09:31:31Z"
+  },
+  "/draw/docs/readable-urls/": {
+    "contentHash": "sha256:9ad72c688fb9f9996ef9f712514424f4744d699e9198474a689a01c8f72efc33",
+    "contentChangedAt": "2026-12-11T12:03:18Z"
   },
   "/draw/docs/reference-examples/": {
     "contentHash": "sha256:4853d86e1bece7bf00332c66cf19b6dd1c059fe7f5c92025d6e6ebc913ce55fa",
@@ -5812,8 +5820,8 @@
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/diff-tour/": {
-    "contentHash": "sha256:a600f9d29353ef37ee450fd775e61cb28927f0af8e7a53278ed528a0a19758cf",
-    "contentChangedAt": "2026-12-10T11:19:10Z"
+    "contentHash": "sha256:b7622256821d3208db015b94e13ffd04b0c6e4890d003fd4a315efa6065083e1",
+    "contentChangedAt": "2026-12-11T12:03:18Z"
   },
   "/install/diffnav/": {
     "contentHash": "sha256:c58d2783252756f67207de8684f0d0851a9e49979048aae2166fbb45143576b1",
@@ -11316,8 +11324,8 @@
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/rustel/": {
-    "contentHash": "sha256:502fdd0e79d2a3a455cdfaaf421dcee103ef551ea6c84c48348c4187631ec47d",
-    "contentChangedAt": "2026-11-29T03:44:35Z"
+    "contentHash": "sha256:0b2cf40361b7aff6cd9e7a242725b52bf844e1c3ecccc70d1aaf0271ba8d8fa5",
+    "contentChangedAt": "2026-12-11T12:03:18Z"
   },
   "/install/rustfs-cli/": {
     "contentHash": "sha256:76e3842fc1706e3e1aba5a478b391c684f18cb55b81bc0df00d963cb2c358c16",
@@ -12352,8 +12360,8 @@
     "contentChangedAt": "2026-12-02T07:07:12Z"
   },
   "/install/terrascope/": {
-    "contentHash": "sha256:9751d383588a5ac75779b48b710a9843188f42ad93c3af12a4c030048e5188aa",
-    "contentChangedAt": "2026-11-29T03:44:35Z"
+    "contentHash": "sha256:6ee974981ec64b5987932ae49a2aacdbca7addce9b6fa19cf94afab02721f9dc",
+    "contentChangedAt": "2026-12-11T12:03:18Z"
   },
   "/install/tetrigo/": {
     "contentHash": "sha256:a553c3ac55f5aff268fb929cd06c08b2136f6d18202d70f35b441766ec05fff7",
@@ -21332,8 +21340,8 @@
     "contentChangedAt": "2026-10-23T14:32:59Z"
   },
   "/pkg/7za/": {
-    "contentHash": "sha256:783552abc13c3b7abd3d17ea58b9720640f3855f9229cbcafdcb82049a849b2d",
-    "contentChangedAt": "2026-12-02T07:07:12Z"
+    "contentHash": "sha256:7a7666fb881b6fa8d837abb34dee81069b05f387af154ddee07375618429e5da",
+    "contentChangedAt": "2026-12-11T12:03:18Z"
   },
   "/pkg/7za/1min/": {
     "contentHash": "sha256:0ac9d49dfb592dadfc71dbb160b34f869c05265555b699be4d499fc71a00dc8b",
@@ -21356,8 +21364,8 @@
     "contentChangedAt": "2026-12-09T14:36:22Z"
   },
   "/pkg/agent-browser/": {
-    "contentHash": "sha256:c5cddd5c98c0e83b9196b57236cd2df8fc3f0e4c696abd0d06dcc225bbb39d8f",
-    "contentChangedAt": "2026-12-02T07:07:12Z"
+    "contentHash": "sha256:f557d475f77547a371bec4a78981524f109880528931fd2b9c068c93df933964",
+    "contentChangedAt": "2026-12-11T12:03:18Z"
   },
   "/pkg/agg/": {
     "contentHash": "sha256:394b753776fb088a8e31a94d965de42493ed8745066328d8f7b76beda1532f72",
@@ -21552,8 +21560,8 @@
     "contentChangedAt": "2026-12-09T14:36:22Z"
   },
   "/pkg/bun/": {
-    "contentHash": "sha256:eb62db85ecd5143561650c376d2342f79aaec083eacdd5541d045b1bc06b2bc1",
-    "contentChangedAt": "2026-12-02T07:07:12Z"
+    "contentHash": "sha256:6026e09ef320c414e0c0ffa0158e8e7cd131f08960d4e1d69a682e0bc191faa6",
+    "contentChangedAt": "2026-12-11T12:03:18Z"
   },
   "/pkg/bun/1min/": {
     "contentHash": "sha256:daa82e82e510ca7caa9e64377025d62551636f38362984e65943455885778901",
@@ -21568,8 +21576,8 @@
     "contentChangedAt": "2026-11-05T09:23:58Z"
   },
   "/pkg/bwrap/": {
-    "contentHash": "sha256:c503b0cbb4195abc76266924425ea4b5307d6c447b2701f4a4e9f2d295d735b3",
-    "contentChangedAt": "2026-12-02T07:07:12Z"
+    "contentHash": "sha256:a3c5e068976dec2d9fddbc995f25bd3c7ea200bf797d686383107c9c6cf052dd",
+    "contentChangedAt": "2026-12-11T12:03:18Z"
   },
   "/pkg/caddy/": {
     "contentHash": "sha256:5668840cd889c03a6a914897f8f217eba6809c32a91e655f09fc472dc6590995",
@@ -21616,8 +21624,8 @@
     "contentChangedAt": "2026-12-09T14:36:22Z"
   },
   "/pkg/claude-code/": {
-    "contentHash": "sha256:db666879eb23d5a6f166f9847decbaa1bf5b2a45d111d8f32f2b9977f353c4cd",
-    "contentChangedAt": "2026-12-02T07:07:12Z"
+    "contentHash": "sha256:7e88a3a59a086dc486bb62a8b565f20622c786e796f18fd0759db7b8f6abf9ad",
+    "contentChangedAt": "2026-12-11T12:03:18Z"
   },
   "/pkg/cloudlist/": {
     "contentHash": "sha256:016b61d24d8cb9a31ff5e1424097c29eb1a6dbb911cb6924d000e87764e7e0fd",
@@ -21632,8 +21640,8 @@
     "contentChangedAt": "2026-12-09T14:36:22Z"
   },
   "/pkg/codex/": {
-    "contentHash": "sha256:3537b562d1a274616518f048b4f2cae129366ee02f7837ba6871d0353ca1ba42",
-    "contentChangedAt": "2026-12-02T07:07:12Z"
+    "contentHash": "sha256:b7fee5b752ff8edb3abf1b7a109b665c35a2f29c2dfcfa1a575ffc59e2607149",
+    "contentChangedAt": "2026-12-11T12:03:18Z"
   },
   "/pkg/comrak/": {
     "contentHash": "sha256:eb3126df528374f2115240eeb016b89e3b173114839ab12e352fcb985409ce19",
@@ -21896,8 +21904,8 @@
     "contentChangedAt": "2026-12-09T14:36:22Z"
   },
   "/pkg/dyff/": {
-    "contentHash": "sha256:05f23055574e09bc2c609ee1e169896ad47eed938a29ee5209c9dcd09a750f13",
-    "contentChangedAt": "2026-12-02T07:07:12Z"
+    "contentHash": "sha256:9b5ad58b2e54750fc93698dc394dcd026f4f3378ab741f10d0437b57a58fd008",
+    "contentChangedAt": "2026-12-11T12:03:18Z"
   },
   "/pkg/easy-sharing/": {
     "contentHash": "sha256:4966fc8e32efff994ced4a5f9fcb92158ed84fa0b9a759a0e44a28073a093925",
@@ -21936,8 +21944,8 @@
     "contentChangedAt": "2026-11-05T09:23:58Z"
   },
   "/pkg/eza/": {
-    "contentHash": "sha256:887f3bb896534da176d5748bd16035ad9b2314157045dd6c9b1a2464cd9facd9",
-    "contentChangedAt": "2026-12-02T07:07:12Z"
+    "contentHash": "sha256:381bd853085d01ca21fdeade0e32fbec1334eb12192f4dae33fa2d94d5bedd4e",
+    "contentChangedAt": "2026-12-11T12:03:18Z"
   },
   "/pkg/eza/1min/": {
     "contentHash": "sha256:bd9e29181cef04208efd0953d863f45d4a8295be83d33a0a22980f533063ae65",
@@ -21968,8 +21976,8 @@
     "contentChangedAt": "2026-11-05T09:23:58Z"
   },
   "/pkg/fastfetch/": {
-    "contentHash": "sha256:d3ffad18342888dfd90a59ecc261a2df7495974dfe34c07d11a0c2d4bb989077",
-    "contentChangedAt": "2026-12-02T07:07:12Z"
+    "contentHash": "sha256:7562d816a94f9a927d30305dff355eba790bc72599d02d80e03b1377577b52e2",
+    "contentChangedAt": "2026-12-11T12:03:18Z"
   },
   "/pkg/fastly/": {
     "contentHash": "sha256:336ea5bde7a942bc96b50e916f6aa39b6c95f6dd1d57d669bd8059fc8e4e9ffa",
@@ -21996,8 +22004,8 @@
     "contentChangedAt": "2026-02-05T11:29:24Z"
   },
   "/pkg/ffmpeg/": {
-    "contentHash": "sha256:ea554d41f508fe5158e10aea6660f72a7fd6afe9d490849b8b06da5b2516be6b",
-    "contentChangedAt": "2026-12-02T07:07:12Z"
+    "contentHash": "sha256:c29f5e5e324008d55731bc0ae165fa30fe7c2194044e7e8f1ff8571bcf55bbe7",
+    "contentChangedAt": "2026-12-11T12:03:18Z"
   },
   "/pkg/ffmpeg/1min/": {
     "contentHash": "sha256:dc25f9b191a22e09614fc866d8983d46990ea28399914af65fc2c604d1e48e9c",
@@ -22108,20 +22116,20 @@
     "contentChangedAt": "2026-12-09T14:36:22Z"
   },
   "/pkg/gemini-cli/": {
-    "contentHash": "sha256:15f5be79f264b6abc03c0d78c2d4cb6a6720bc98ec45c4eb52de61c022cd06a0",
-    "contentChangedAt": "2026-12-02T07:07:12Z"
+    "contentHash": "sha256:64e4b00b17e06c9e9c1d70336bf0bb3947bcb1e5e7256ff8e31ac8a095bb5883",
+    "contentChangedAt": "2026-12-11T12:03:18Z"
   },
   "/pkg/genact/": {
-    "contentHash": "sha256:3cd152df12f10cb6125e0a48e4896b47413aed627d67aa1904bee21d55b96fb6",
-    "contentChangedAt": "2026-12-02T07:07:12Z"
+    "contentHash": "sha256:6bd6b548b8beb3dac0475559a14e4dc2f3bb8d6ff970c42a714f01f903748aac",
+    "contentChangedAt": "2026-12-11T12:03:18Z"
   },
   "/pkg/get-started/": {
     "contentHash": "sha256:0a9c9d8ae5d7d6762c2a32aa97053848a1f0f95f49db6e77e00bc61e9ce617a6",
     "contentChangedAt": "2026-06-26T07:35:47Z"
   },
   "/pkg/gh/": {
-    "contentHash": "sha256:456bf784242ccab8f98c9259b1646a63bbf4de7081427ead5ff838495406616e",
-    "contentChangedAt": "2026-12-02T07:07:12Z"
+    "contentHash": "sha256:bf4660028d691c93e027d7dbcc12a99d557707f5e5cc11e4156873d20ffe6646",
+    "contentChangedAt": "2026-12-11T12:03:18Z"
   },
   "/pkg/gh/1min/": {
     "contentHash": "sha256:e8260b120de33fc059676da118c6b588962abdeaa3eee528bb31f4116894e385",
@@ -22156,8 +22164,8 @@
     "contentChangedAt": "2026-11-05T09:23:58Z"
   },
   "/pkg/glab/": {
-    "contentHash": "sha256:8af7badf6ecd9018f3f9d4669c8f4a27514bfe92561026ff7a14cb00dd2c1177",
-    "contentChangedAt": "2026-12-02T07:07:12Z"
+    "contentHash": "sha256:d34f26f9e4fbe8dcafbf0c4df8a92120696a839da7b3f91125b2471d7ef7c4f3",
+    "contentChangedAt": "2026-12-11T12:03:18Z"
   },
   "/pkg/glances/": {
     "contentHash": "sha256:438797399e1aae13e7f26d8b2a084565ef1057182058a662935dd5b12e754ca5",
@@ -22168,8 +22176,8 @@
     "contentChangedAt": "2026-12-09T14:36:22Z"
   },
   "/pkg/glow/": {
-    "contentHash": "sha256:8855f73227beb35e092b6e47e02baa50ccd862690ad61ade529e98ed447850c2",
-    "contentChangedAt": "2026-12-02T07:07:12Z"
+    "contentHash": "sha256:47822ce09e8d74aa04db68debf71727df11a4560efad3330493c28d6ea278258",
+    "contentChangedAt": "2026-12-11T12:03:18Z"
   },
   "/pkg/glow/1min/": {
     "contentHash": "sha256:dd8d2692c94ef2e49d51a87df2f5a8caa78c7d4ff1151b9edae0627cc2bf9949",
@@ -22232,8 +22240,8 @@
     "contentChangedAt": "2026-12-09T14:36:22Z"
   },
   "/pkg/gost/": {
-    "contentHash": "sha256:d60dc489054cde91e23137a3b18ea90d46dca2d136dd5fd5489cb349278cb943",
-    "contentChangedAt": "2026-12-02T07:07:12Z"
+    "contentHash": "sha256:9c6d08299acfa975133226c2334b10f79cd9bf664b670ea3e8388abf00248ceb",
+    "contentChangedAt": "2026-12-11T12:03:18Z"
   },
   "/pkg/gost/1min/": {
     "contentHash": "sha256:40ee0f6898988f3a01c06cac52fe3a38019cc12f0e4de656701c85bd360ad5bc",
@@ -22300,8 +22308,8 @@
     "contentChangedAt": "2026-12-09T14:36:22Z"
   },
   "/pkg/grpcurl/": {
-    "contentHash": "sha256:0406e812903e61e09d382d8a5951874bf2656e2379aa31cc432c873643f4ef1e",
-    "contentChangedAt": "2026-12-02T07:07:12Z"
+    "contentHash": "sha256:888791fce361f3c3bb0082a60f5279e7f8159196aade983c8d8ed64165996ad7",
+    "contentChangedAt": "2026-12-11T12:03:18Z"
   },
   "/pkg/grype/": {
     "contentHash": "sha256:3a1e0a121c371fb752ae052192c7af76ca96667dd51cce85d5fb1c168c046c00",
@@ -22412,8 +22420,8 @@
     "contentChangedAt": "2026-11-05T09:23:58Z"
   },
   "/pkg/huggingface/": {
-    "contentHash": "sha256:0b9be9a16ceabb837ca8b8ce5c3819664d4ed8f606c1f14a16479dc6c08b77d6",
-    "contentChangedAt": "2026-12-02T07:07:12Z"
+    "contentHash": "sha256:0e3d195c42559402573f8fdfb37543afc9a7014c2c4c231351f72706c89e4230",
+    "contentChangedAt": "2026-12-11T12:03:18Z"
   },
   "/pkg/hugo/": {
     "contentHash": "sha256:5e2ed6a6ae161de4f9827f9fb4fea181b591d29ea23d67337df29d508e0dd1d6",
@@ -22468,8 +22476,8 @@
     "contentChangedAt": "2026-12-09T14:36:22Z"
   },
   "/pkg/ipatool/": {
-    "contentHash": "sha256:9ef1b0ef6bdee399033ba237f099073ec9bd37d82b0465881a9ef8fc09e0f7f9",
-    "contentChangedAt": "2026-12-09T14:36:22Z"
+    "contentHash": "sha256:95a01ce3068c6bbab4bc2ccf7fdb9b1e39d1e7b1891dbf8acdd7e72272941c4d",
+    "contentChangedAt": "2026-12-11T12:03:18Z"
   },
   "/pkg/ismc/": {
     "contentHash": "sha256:e8c1267d067deb79f6b270605d41331c84ea987a0a842d35d64084edda9d24f6",
@@ -22528,8 +22536,8 @@
     "contentChangedAt": "2026-12-09T14:36:22Z"
   },
   "/pkg/jq/": {
-    "contentHash": "sha256:7a49a411c476d9cd5b0b1ad05df9b077ad9e307aec0baedfaef587c9ac539c78",
-    "contentChangedAt": "2026-12-02T07:07:12Z"
+    "contentHash": "sha256:2fbf34290d86464eb5955ced6432e15bfece4a5c7a7c68bfc38d3ecb58b34b8b",
+    "contentChangedAt": "2026-12-11T12:03:18Z"
   },
   "/pkg/jq/1min/": {
     "contentHash": "sha256:ebbcb1fef4a01c70c6f0ce496b1383b000018154cde2c98a08b694c14cb2026b",
@@ -22636,8 +22644,8 @@
     "contentChangedAt": "2026-11-05T09:23:58Z"
   },
   "/pkg/kubectx/": {
-    "contentHash": "sha256:ec576d530af5dddc99c39890660031386ad88d834713157152a3d4f4f29f2ada",
-    "contentChangedAt": "2026-12-02T07:07:12Z"
+    "contentHash": "sha256:62e0812be70be1e047d9d185f84e61fb3e38c6616e520222684ea1da66db1e82",
+    "contentChangedAt": "2026-12-11T12:03:18Z"
   },
   "/pkg/kubectx/1min/": {
     "contentHash": "sha256:d2d79f823b07348988f956d27b44c3d631cd0be5c3b34e1eb7ac33a286d831b2",
@@ -22656,8 +22664,8 @@
     "contentChangedAt": "2026-12-09T14:36:22Z"
   },
   "/pkg/lazydocker/": {
-    "contentHash": "sha256:773fe6b9937d13fe49ac8df1e4f0231e549c101926d34e437d79fff5977279cd",
-    "contentChangedAt": "2026-12-02T07:07:12Z"
+    "contentHash": "sha256:1a4afac7038e78122b603936ddfb456ee1e3389150e0896bbead3674466ac94c",
+    "contentChangedAt": "2026-12-11T12:03:18Z"
   },
   "/pkg/lazygit/": {
     "contentHash": "sha256:0f20c7b070027bd97132d7e9c1d5c4cc9b74bd12c4d51c84a3a909de19570e8a",
@@ -22668,8 +22676,8 @@
     "contentChangedAt": "2026-11-05T09:23:58Z"
   },
   "/pkg/lazysql/": {
-    "contentHash": "sha256:449f6433d1b4dc7341dbd008fbf02ba6ee6577477c2c390bb9afc0727dcaa4f6",
-    "contentChangedAt": "2026-12-02T07:07:12Z"
+    "contentHash": "sha256:4de516127520b7beee0d8900e1706d66723a25ec51136fd16974da7babe1850d",
+    "contentChangedAt": "2026-12-11T12:03:18Z"
   },
   "/pkg/lefthook/": {
     "contentHash": "sha256:5adc746b9dfb179f57ae1f671c498607021fc903100d6a808374148d548edd24",
@@ -22932,8 +22940,8 @@
     "contentChangedAt": "2026-12-09T14:36:22Z"
   },
   "/pkg/nexttrace/": {
-    "contentHash": "sha256:6171a1eafa804982f9337d8eb871d193e23f2638127504862e81c25d1371c0e6",
-    "contentChangedAt": "2026-12-02T07:07:12Z"
+    "contentHash": "sha256:50719f3c0cb4d2e5625a7ef18e8ab412964117051f44e0ad9138e7e31990bc2a",
+    "contentChangedAt": "2026-12-11T12:03:18Z"
   },
   "/pkg/nfpm/": {
     "contentHash": "sha256:de2a7370cec9f98830912f3634f658b8ceeb09b94261cd659d3c197924220ca1",
@@ -22984,8 +22992,8 @@
     "contentChangedAt": "2026-12-09T14:36:22Z"
   },
   "/pkg/nvim/": {
-    "contentHash": "sha256:72141a3a51e29d86d3b25ec04215bdceeb8557323d611017a0f9c4d06100bee9",
-    "contentChangedAt": "2026-12-02T07:07:12Z"
+    "contentHash": "sha256:21de9f61f23e15525cd73865cb0794c87758b6350f22cfc9f0c224e7e794bc2c",
+    "contentChangedAt": "2026-12-11T12:03:18Z"
   },
   "/pkg/nvim/1min/": {
     "contentHash": "sha256:6c5ab5781b276683f55635f835e19ce7a4a065cf9785023515172b51ca924b01",
@@ -23016,8 +23024,8 @@
     "contentChangedAt": "2026-12-09T14:36:22Z"
   },
   "/pkg/opencode/": {
-    "contentHash": "sha256:d79a19173ec39e4964755ae8cd534c0c684a6a0397fa850c0f01aae9304cfb94",
-    "contentChangedAt": "2026-12-02T07:07:12Z"
+    "contentHash": "sha256:24d2dd980e5392147f9fdd4108bc754d0bc2693c35ea9725953b572660a8a44e",
+    "contentChangedAt": "2026-12-11T12:03:18Z"
   },
   "/pkg/openssl/": {
     "contentHash": "sha256:e78ad563810acf5fcf61bd27cc572f879b320d6d2345ef93a159916246df4f30",
@@ -23184,8 +23192,8 @@
     "contentChangedAt": "2026-12-09T14:36:22Z"
   },
   "/pkg/pywal/": {
-    "contentHash": "sha256:abe7484d4b68fffa128d6d6e00369ac26f87fe2e8526bd624ab5532fce7df7bf",
-    "contentChangedAt": "2026-12-02T07:07:12Z"
+    "contentHash": "sha256:c99f8743df90fcdb4caa62e831971cba8eb8affe1bd092bf5daa94eb5a25d68b",
+    "contentChangedAt": "2026-12-11T12:03:18Z"
   },
   "/pkg/pywal/1min/": {
     "contentHash": "sha256:13e1356a90bd9ef2fcbcddee02bfd7227b96652ba92447f6b14fda7edb559468",
@@ -23248,16 +23256,16 @@
     "contentChangedAt": "2026-12-09T14:36:22Z"
   },
   "/pkg/rg/": {
-    "contentHash": "sha256:c43617adc08204435cd88b33798ee1b13829d5130d6c9a0bc5bba88ed6c1dc49",
-    "contentChangedAt": "2026-12-02T07:07:12Z"
+    "contentHash": "sha256:29f3afe6cd91b4b4908e7fef258a2f4240d9908b02d2a9062ebd654f87f3acee",
+    "contentChangedAt": "2026-12-11T12:03:18Z"
   },
   "/pkg/rg/1min/": {
     "contentHash": "sha256:d041a4fb979ebf97f0a892202d7a4563cb53fb442f05b628e9df56bb800d8c33",
     "contentChangedAt": "2026-11-05T09:23:58Z"
   },
   "/pkg/ruff/": {
-    "contentHash": "sha256:6b238c95bb187d0365f9efa18ee24588b9e6e8d2833da61d62153d8fa872dd9f",
-    "contentChangedAt": "2026-12-02T07:07:12Z"
+    "contentHash": "sha256:d667b2ed7f709d01cf31a42c57fa831cee3c0b10fdb6e549b36d5dfe64ca426b",
+    "contentChangedAt": "2026-12-11T12:03:18Z"
   },
   "/pkg/rumdl/": {
     "contentHash": "sha256:eb074609ef2d9092ce5a0bfd238d23b24dddae7d3d9923786a4995cd7ffbdc0e",
@@ -23408,8 +23416,8 @@
     "contentChangedAt": "2026-12-09T14:36:22Z"
   },
   "/pkg/speedtest-cli/": {
-    "contentHash": "sha256:c7b3fd30099b28c9f3ab991719071680cf1a21ba6c9b6459dbfee3d6a26361f4",
-    "contentChangedAt": "2026-12-02T07:07:12Z"
+    "contentHash": "sha256:931ffdcd1b94ec7b8559aba7196118d0bd75d37c460b006a343281bc34c71d6f",
+    "contentChangedAt": "2026-12-11T12:03:18Z"
   },
   "/pkg/speedtest-cli/1min/": {
     "contentHash": "sha256:9cac7471251ab05b501b10055119dbab77ca29fd6f662607e321e74825bc1040",
@@ -23448,8 +23456,8 @@
     "contentChangedAt": "2026-12-09T14:36:22Z"
   },
   "/pkg/starship/": {
-    "contentHash": "sha256:c2b90ed4bc62ada32a82c95c9900d72a705d8124fe18d5143e11357bd9cd397e",
-    "contentChangedAt": "2026-12-02T07:07:12Z"
+    "contentHash": "sha256:9072ba5afc61ae13b3b0f416f038f7bf9da733047ae0dc017ff17d21d0ae5480",
+    "contentChangedAt": "2026-12-11T12:03:18Z"
   },
   "/pkg/stegcloak/": {
     "contentHash": "sha256:014cb90ecff2d2e2af7d5d7c687d2c2bb3f025563ef0e59c632069826597b9ea",
@@ -23460,16 +23468,16 @@
     "contentChangedAt": "2026-05-26T10:14:22Z"
   },
   "/pkg/superfile/": {
-    "contentHash": "sha256:a63ec6473d7cb4172e503cf65d1dc024c9054bd8374ca5a9dca71a1f100e0e8a",
-    "contentChangedAt": "2026-12-02T07:07:12Z"
+    "contentHash": "sha256:aa151247e95df554d16430ec9df2322c4158210caac09c2219df0a24c1dea0e3",
+    "contentChangedAt": "2026-12-11T12:03:18Z"
   },
   "/pkg/superfile/1min/": {
     "contentHash": "sha256:c1566d15036d26f19dee7542f94cd085b7c746834025d06d86f9e2b16d7b0afb",
     "contentChangedAt": "2026-11-05T09:23:58Z"
   },
   "/pkg/syft/": {
-    "contentHash": "sha256:a7f3fb72c3e41059fbc3833ef4a79454c9f83344c8f3212453935600eda8a9a5",
-    "contentChangedAt": "2026-12-02T07:07:12Z"
+    "contentHash": "sha256:2274be4bd435f861a787bff6b58f45f914285ed3921fd10cc885a1a06ab4542b",
+    "contentChangedAt": "2026-12-11T12:03:18Z"
   },
   "/pkg/t-get/": {
     "contentHash": "sha256:5759a7b16a133251cc73aca30b18c9292acee447e77140a6ee61c1bdeebfffb8",
@@ -23604,8 +23612,8 @@
     "contentChangedAt": "2026-12-09T14:36:22Z"
   },
   "/pkg/trivy/": {
-    "contentHash": "sha256:04373c6988e503546cf6fc865a4daf1c524702f296f60115c40995fd5f41b69a",
-    "contentChangedAt": "2026-12-02T07:07:12Z"
+    "contentHash": "sha256:d837c5027aca8463faff7e989fe54b8d5990737b90724f89b6cd5a3a3aad6eee",
+    "contentChangedAt": "2026-12-11T12:03:18Z"
   },
   "/pkg/ts-node/": {
     "contentHash": "sha256:9e0475f1bda2cb830c30a1ab8556d673dc41fb81e7d28370832394924cec4ebb",
@@ -23648,8 +23656,8 @@
     "contentChangedAt": "2026-12-09T14:36:22Z"
   },
   "/pkg/upx/": {
-    "contentHash": "sha256:88f16e349fc22f47da2786f51bc54ede2c636d95e7d2e9bbb5e60873cbb878b6",
-    "contentChangedAt": "2026-12-09T07:42:26Z"
+    "contentHash": "sha256:9df9064091586f773c0409b32ed04591198a62529ce0e41068b7ebb61ca26029",
+    "contentChangedAt": "2026-12-11T12:03:18Z"
   },
   "/pkg/upx/1min/": {
     "contentHash": "sha256:9f664c98209c8cef66900042d54fdf21dfd96eff408ce6934f04dedc75a7b31f",
@@ -23664,8 +23672,8 @@
     "contentChangedAt": "2026-11-05T09:23:58Z"
   },
   "/pkg/uv/": {
-    "contentHash": "sha256:6784dfd98892d821223250f3d9bf0057b782dd6c3a360dc0e3538378435112f2",
-    "contentChangedAt": "2026-12-02T07:07:12Z"
+    "contentHash": "sha256:e12d0f338036a2380c1ff4de9d199de3a70b5e4f220055f0649dece068c79945",
+    "contentChangedAt": "2026-12-11T12:03:18Z"
   },
   "/pkg/vhs/": {
     "contentHash": "sha256:4ae23613ca9f922033211b8d81b14fe286574b53450545be54ff148277bc7803",
@@ -23732,12 +23740,12 @@
     "contentChangedAt": "2026-12-09T14:36:22Z"
   },
   "/pkg/wetty/": {
-    "contentHash": "sha256:bccadb7660f0afd34aab39576a735084392e3426ee1c4b5fa8ac9704c0bb8847",
-    "contentChangedAt": "2026-12-02T07:07:12Z"
+    "contentHash": "sha256:9429d07690d57c73925550ccc309626bc538be59b652d081d78a7e61dcc423f1",
+    "contentChangedAt": "2026-12-11T12:03:18Z"
   },
   "/pkg/whispercpp/": {
-    "contentHash": "sha256:35ac1d2b1346473267715c58bc2155d6157a637572c5e51d76f2b976c55ab8bf",
-    "contentChangedAt": "2026-12-02T07:07:12Z"
+    "contentHash": "sha256:499f34d0743a9a90d59b09f131982f061d86ca5fa8c17f2c32841afd0e3ccfb8",
+    "contentChangedAt": "2026-12-11T12:03:18Z"
   },
   "/pkg/wrangler/": {
     "contentHash": "sha256:ec20391ccd49bd9ed95934fba6dc65ceed1e4595ab4ea09c7bfca20c03b056b3",
@@ -23804,8 +23812,8 @@
     "contentChangedAt": "2026-12-09T14:36:22Z"
   },
   "/pkg/yazi/": {
-    "contentHash": "sha256:5b3edd378c4d9fe01dcd2aa61343842907972bd3c2da3a0157c0b871ed01827c",
-    "contentChangedAt": "2026-12-04T11:17:48Z"
+    "contentHash": "sha256:82216cccdf9f95196eee09aaed71305960c80aa61fac703bb0086362242d4bf2",
+    "contentChangedAt": "2026-12-11T12:03:18Z"
   },
   "/pkg/yazi/1min/": {
     "contentHash": "sha256:149e43f3adf58e8eb6bc948374ee3b11f5f739bf1776c27cb7f9490a7745070b",
@@ -23824,8 +23832,8 @@
     "contentChangedAt": "2026-06-22T15:50:39Z"
   },
   "/pkg/yq/": {
-    "contentHash": "sha256:7a3f4bf759647894b5b3a78590acceaa342a02b0953a06d0492565f61f86244a",
-    "contentChangedAt": "2026-12-02T07:07:12Z"
+    "contentHash": "sha256:c8195db0f4151dc40b553afa152cfdce4ab8b191c1314aed40392e29b627e497",
+    "contentChangedAt": "2026-12-11T12:03:18Z"
   },
   "/pkg/yq/1min/": {
     "contentHash": "sha256:53f8019d4f9c5cc8e126c50a74f720e197bfe0b528ff409ead539545e34e12c2",
@@ -23844,8 +23852,8 @@
     "contentChangedAt": "2026-12-09T14:36:22Z"
   },
   "/pkg/zellij/": {
-    "contentHash": "sha256:fba93e3003a901b09828b385ff949f350d916c61f9a319cb745896f23dcc2d26",
-    "contentChangedAt": "2026-12-04T11:17:48Z"
+    "contentHash": "sha256:36cebc42e19ebfeb34b1983a3ea3dcb5592317f2195fd73898e147fc55f919ec",
+    "contentChangedAt": "2026-12-11T12:03:18Z"
   },
   "/pkg/zellij/1min/": {
     "contentHash": "sha256:7063a7d13868b9f2a0ef5eeeea6f50271a202d7e7ffa65c23a271d4df3f95dc5",
@@ -23868,20 +23876,20 @@
     "contentChangedAt": "2026-12-09T14:36:22Z"
   },
   "/pkg/zoomeye/": {
-    "contentHash": "sha256:b7dd5d4ed7e3e42632abd07a5ba583378117df593d2389ee007410caa412355f",
-    "contentChangedAt": "2026-12-02T07:07:12Z"
+    "contentHash": "sha256:837d872beb1b1265bdd1d4b7d10abb8ee9680b9ac1d3f104c2f5f44f9fdbd7f5",
+    "contentChangedAt": "2026-12-11T12:03:18Z"
   },
   "/pkg/zoxide/": {
-    "contentHash": "sha256:506a1bc9228ad49a3d6da4cfbf4d21c503aab2a83b74179415ea9f3a45096f97",
-    "contentChangedAt": "2026-12-02T07:07:12Z"
+    "contentHash": "sha256:553d45c17db7c18a49a6f2783aeb3120af56d1fe621d063ab82944de5764d399",
+    "contentChangedAt": "2026-12-11T12:03:18Z"
   },
   "/pkg/zsh/": {
-    "contentHash": "sha256:dd88edf24ac08fe0b3cdcf39c265ad27fc552ade38ce17f6482c398a3693f34c",
-    "contentChangedAt": "2026-12-02T07:07:12Z"
+    "contentHash": "sha256:9a04f2be2f5b1dfd5ebb749e3359f7600ae4265006c532647cd16f6c0925b015",
+    "contentChangedAt": "2026-12-11T12:03:18Z"
   },
   "/pkg/zstd/": {
-    "contentHash": "sha256:748320e7647e03770bc7dfae62b06c6fdb6df53301444e37d7f27e5effe74532",
-    "contentChangedAt": "2026-12-02T07:07:12Z"
+    "contentHash": "sha256:b220092191e5dfae11c00c2662cce3be0bdda373adf7b59f61d4f9af4b5bd8c7",
+    "contentChangedAt": "2026-12-11T12:03:18Z"
   },
   "/pkg/zstd/1min/": {
     "contentHash": "sha256:1affc39a0e35048c85feec41b76784e70a179d90495eaebd77a90cc0a7151921",
