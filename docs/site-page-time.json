@@ -68,8 +68,8 @@
     "contentChangedAt": "2026-10-31T10:51:50Z"
   },
   "/blog/": {
-    "contentHash": "sha256:5de786ae37941e65062eaec096295b514742b2fb9885bf4edf7c1560d3be8d37",
-    "contentChangedAt": "2026-12-10T11:19:10Z"
+    "contentHash": "sha256:d4c9ed59203b7f396fdc622a189d4023728cb9244cb0be4f6adb7aa40eadd7ea",
+    "contentChangedAt": "2026-12-11T04:06:17Z"
   },
   "/blog/240503/": {
     "contentHash": "sha256:38a8a2d4d0f759edd7d89864ab90b4f4d06d323699a14e5488caf8b3fd6d404c",
@@ -3244,24 +3244,24 @@
     "contentChangedAt": "2026-12-09T13:45:27Z"
   },
   "/blog/261210-ai-coding-work-time/": {
-    "contentHash": "sha256:b48a53073c5eb0ae723489a2e61b685cf90aab29f007655ece54c91291112b0a",
-    "contentChangedAt": "2026-12-09T13:45:27Z"
+    "contentHash": "sha256:375c6bb25040d13925e5e4f320b63f43c96211be27304f1ed6a417d86b902057",
+    "contentChangedAt": "2026-12-11T04:06:17Z"
   },
   "/blog/261210-ai-taking-over-jobs/": {
-    "contentHash": "sha256:d02e5fbe2de56c3e3e28422f863f8141e9a4eb28b7876b9c6afbc89f4a79a533",
-    "contentChangedAt": "2026-12-10T08:43:40Z"
+    "contentHash": "sha256:92a84bdec65cf69563958c4cadb7f80095b0206859db966dce25b1b4d45d3e52",
+    "contentChangedAt": "2026-12-11T04:06:17Z"
   },
   "/blog/261210-air-city-rhythm/": {
     "contentHash": "sha256:b5dde46d233f26b78b27e4b0e6f408e1dbe387c0c486a1c425f139d0f3f5a306",
     "contentChangedAt": "2026-12-09T13:45:27Z"
   },
   "/blog/261210-china-extreme-hdi/": {
-    "contentHash": "sha256:cceecf1796181d1808a67c3d0d927d9a6f4384da00e48d4fb2059b309c518364",
-    "contentChangedAt": "2026-12-09T13:45:27Z"
+    "contentHash": "sha256:75673fa3c8c7cfe1da081b9d2577cf5bb2f87f0dad3907b18bc5d373c1ed1b0c",
+    "contentChangedAt": "2026-12-11T04:06:17Z"
   },
   "/blog/261210-daily-walk-vs-weekend-workout/": {
-    "contentHash": "sha256:57835e610e45d9e2ee2d36cfe4fcf7e3f1ce38075d336359249a63016ae499b6",
-    "contentChangedAt": "2026-12-09T13:45:27Z"
+    "contentHash": "sha256:5b0e3549f480161bc67356f2a97338a56bee0a1c684a0bb6780342702b0bb67c",
+    "contentChangedAt": "2026-12-11T04:06:17Z"
   },
   "/blog/261210-database-ladder/": {
     "contentHash": "sha256:c54deceb282d994b119637106278df142a15594e9a95a0babe4855127962e146",
@@ -3276,32 +3276,32 @@
     "contentChangedAt": "2026-12-09T13:45:27Z"
   },
   "/blog/261210-el-nino-commodities/": {
-    "contentHash": "sha256:1fa877cb27f530de0d11dc526b843dadf1b760cd63d269d1e501876c686704ef",
-    "contentChangedAt": "2026-12-10T08:43:40Z"
+    "contentHash": "sha256:97319191e0349190e090b1b5c60bc2189b7ca34aedc959c06d9c234798e6344d",
+    "contentChangedAt": "2026-12-11T04:06:17Z"
   },
   "/blog/261210-eol-software-support/": {
-    "contentHash": "sha256:7e7bfa1cee271481118b0cab690f7e34d50bd8c5ab2e763b77f6063981c1b9f1",
-    "contentChangedAt": "2026-12-10T08:43:40Z"
+    "contentHash": "sha256:5c61d5e80f838755bc18102e866cda671354cbac28b94abaab02f105747559f0",
+    "contentChangedAt": "2026-12-11T04:06:17Z"
   },
   "/blog/261210-exercise-calorie-efficiency/": {
     "contentHash": "sha256:0770d0ac48c84fa3aa3852cab39d4b903c7565a55768d40e6297b9ac5e5b643f",
     "contentChangedAt": "2026-12-10T08:43:40Z"
   },
   "/blog/261210-github-project-fame-fade/": {
-    "contentHash": "sha256:963a23cbcecb3eceb31d78f6c6cdee996c0986c41afb830c2b24e2de6ac322af",
-    "contentChangedAt": "2026-12-09T13:45:27Z"
+    "contentHash": "sha256:51c4606cfcd577220ee7a73570fe7273207375a244f513ba24b60032da5bc098",
+    "contentChangedAt": "2026-12-11T04:06:17Z"
   },
   "/blog/261210-hiring-industry-profit/": {
     "contentHash": "sha256:3d7e30cc3f5e4d93460e444861b985eb7d408dc0ce69c8f44dc504742fedca7c",
     "contentChangedAt": "2026-12-10T08:43:40Z"
   },
   "/blog/261210-hn-hiring-trends/": {
-    "contentHash": "sha256:47445a0357056b2b2bb942e76313cac0bd9d61249664d7a1bb5c1db184bfb0b0",
-    "contentChangedAt": "2026-12-10T08:43:40Z"
+    "contentHash": "sha256:e00bfa2498815506fd3c1fc3b35fe12cc261299e2bcc6cfb4e61f58414b66288",
+    "contentChangedAt": "2026-12-11T04:06:17Z"
   },
   "/blog/261210-jensen-huang-resignation/": {
-    "contentHash": "sha256:5a93a597f206e56599c4fc9d6facde95502cfd8c9414ffb0071a618f5be0c890",
-    "contentChangedAt": "2026-12-09T13:45:27Z"
+    "contentHash": "sha256:73a13b8ce398997f366d74e277fbc96e5669802e5ee3e8024174900c2adb2c1c",
+    "contentChangedAt": "2026-12-11T04:06:17Z"
   },
   "/blog/261210-language-weekend-commits/": {
     "contentHash": "sha256:99a6020049624006f025ba33112513563fceec1f50a4003846a1fa89183011c0",
@@ -3316,8 +3316,8 @@
     "contentChangedAt": "2026-12-09T13:45:27Z"
   },
   "/blog/261210-mature-tech-discussion/": {
-    "contentHash": "sha256:8616c0799aca8458a1e4afeaa4da95cf4f9a0e17d8450925bd867bcb3be39be4",
-    "contentChangedAt": "2026-12-10T11:19:10Z"
+    "contentHash": "sha256:946d163cba833b0be02dabd3be788ab3a05e03e75b0f297837ef153e89c2079c",
+    "contentChangedAt": "2026-12-11T04:06:17Z"
   },
   "/blog/261210-niche-language-salary/": {
     "contentHash": "sha256:9f19272504a3e3151646e61afb937fb68759bcaf538a636e9f90934d476c27d7",
@@ -3328,32 +3328,32 @@
     "contentChangedAt": "2026-12-09T13:45:27Z"
   },
   "/blog/261210-openai-loss-capex/": {
-    "contentHash": "sha256:c6386137032f39486101438a517ff06a54fee094833e80f15fa3b79bc0c8679f",
-    "contentChangedAt": "2026-12-10T08:43:40Z"
+    "contentHash": "sha256:9d87cf979fe485b292b48db2240f32ad1fcf8b4532d4db9f4de435b2499c73b4",
+    "contentChangedAt": "2026-12-11T04:06:17Z"
   },
   "/blog/261210-personal-ai-agent-landscape/": {
-    "contentHash": "sha256:1c21faf85cc9aec66c0e17e3b48086a896cf79c33a7552c7155b9ba060a2420c",
-    "contentChangedAt": "2026-12-10T08:43:40Z"
+    "contentHash": "sha256:300c2dcb406f8cf79cf60088c49bda7cb1c9afe6f02c9500ed2c1e96dda330e8",
+    "contentChangedAt": "2026-12-11T04:06:17Z"
   },
   "/blog/261210-quantum-cryptography-timeline/": {
     "contentHash": "sha256:9dc6d8add71939cb016414cdc84b49cf735809f9babccbab4f06a1e1b42d3c1d",
     "contentChangedAt": "2026-12-09T13:45:27Z"
   },
   "/blog/261210-seo-aeo-traffic/": {
-    "contentHash": "sha256:9a0cb0e3534f59109d7e983a4077f03af9a895d41118f0bdc5765e7c5ff79f48",
-    "contentChangedAt": "2026-12-09T13:45:27Z"
+    "contentHash": "sha256:d28e54ff8954d03316b44ecca088391a413a272c97c6d1c84cf3ddbb62516bca",
+    "contentChangedAt": "2026-12-11T04:06:17Z"
   },
   "/blog/261210-site-traffic-seo-audit/": {
     "contentHash": "sha256:dca3576f3f1368048734ade65406f6a6f06620f1f8ac304f04ee3a8b52f57f5d",
     "contentChangedAt": "2026-12-09T13:45:27Z"
   },
   "/blog/261210-submarine-cable-retirement/": {
-    "contentHash": "sha256:2a71e316096818c143f1e3ac8998bee5d04afba3ad97ac778c62681453704250",
-    "contentChangedAt": "2026-12-10T11:19:10Z"
+    "contentHash": "sha256:d7007e01b329d77a22bcb495c9bff10c8bb59c35f990655f588f50741e5a78dc",
+    "contentChangedAt": "2026-12-11T04:06:17Z"
   },
   "/blog/261210-terminal-for-ai-builders/": {
-    "contentHash": "sha256:b00cddcb4614221794da0cc1fcf6627055fc5253a77ced4cbc123a39e55f5dfc",
-    "contentChangedAt": "2026-12-09T13:45:27Z"
+    "contentHash": "sha256:03d7dabc5d970f9d8328a55131ab3a2581d7a75658eb05994a8e61a680f3da88",
+    "contentChangedAt": "2026-12-11T04:06:17Z"
   },
   "/blog/261210/": {
     "contentHash": "sha256:f3820cc6e279d5496622b17d9f467b3532dd81181b272f62414ceae1a13cd4c7",
