@@ -68,8 +68,8 @@
     "contentChangedAt": "2026-10-31T10:51:50Z"
   },
   "/blog/": {
-    "contentHash": "sha256:d4c9ed59203b7f396fdc622a189d4023728cb9244cb0be4f6adb7aa40eadd7ea",
-    "contentChangedAt": "2026-12-11T04:06:17Z"
+    "contentHash": "sha256:dff995fc3043e0743838613e7eea0c8d87db7457d566423d324169d25f511787",
+    "contentChangedAt": "2026-12-11T09:54:52Z"
   },
   "/blog/240503/": {
     "contentHash": "sha256:38a8a2d4d0f759edd7d89864ab90b4f4d06d323699a14e5488caf8b3fd6d404c",
@@ -3272,28 +3272,28 @@
     "contentChangedAt": "2026-12-09T13:45:27Z"
   },
   "/blog/261210-duck-curve-negative-price/": {
-    "contentHash": "sha256:6caf0087d6b2e74277d56e9d92d3863c001e56f52f72771dd2607c8d90929194",
-    "contentChangedAt": "2026-12-09T13:45:27Z"
+    "contentHash": "sha256:37e49eae1ea09fc785a5a67062a47ce0bd667a996669ca9426e1880420f4c413",
+    "contentChangedAt": "2026-12-11T09:54:52Z"
   },
   "/blog/261210-el-nino-commodities/": {
     "contentHash": "sha256:97319191e0349190e090b1b5c60bc2189b7ca34aedc959c06d9c234798e6344d",
     "contentChangedAt": "2026-12-11T04:06:17Z"
   },
   "/blog/261210-eol-software-support/": {
-    "contentHash": "sha256:5c61d5e80f838755bc18102e866cda671354cbac28b94abaab02f105747559f0",
-    "contentChangedAt": "2026-12-11T04:06:17Z"
+    "contentHash": "sha256:1dee8fb759e65b1b5d99714451758f5d80fa35b0c8c5f108030b69922f225e14",
+    "contentChangedAt": "2026-12-11T09:54:52Z"
   },
   "/blog/261210-exercise-calorie-efficiency/": {
-    "contentHash": "sha256:0770d0ac48c84fa3aa3852cab39d4b903c7565a55768d40e6297b9ac5e5b643f",
-    "contentChangedAt": "2026-12-10T08:43:40Z"
+    "contentHash": "sha256:c238ff2ace71c8edcade4ea148e51d9626de579762b435811e167201bed870df",
+    "contentChangedAt": "2026-12-11T09:54:52Z"
   },
   "/blog/261210-github-project-fame-fade/": {
     "contentHash": "sha256:51c4606cfcd577220ee7a73570fe7273207375a244f513ba24b60032da5bc098",
     "contentChangedAt": "2026-12-11T04:06:17Z"
   },
   "/blog/261210-hiring-industry-profit/": {
-    "contentHash": "sha256:3d7e30cc3f5e4d93460e444861b985eb7d408dc0ce69c8f44dc504742fedca7c",
-    "contentChangedAt": "2026-12-10T08:43:40Z"
+    "contentHash": "sha256:9c113e2e47b2194165bda117c1d9bd82892940d4007d8f5d52f1af6f2220ec67",
+    "contentChangedAt": "2026-12-11T09:54:52Z"
   },
   "/blog/261210-hn-hiring-trends/": {
     "contentHash": "sha256:e00bfa2498815506fd3c1fc3b35fe12cc261299e2bcc6cfb4e61f58414b66288",
@@ -3312,8 +3312,8 @@
     "contentChangedAt": "2026-12-09T13:45:27Z"
   },
   "/blog/261210-llm-inference-price-latency/": {
-    "contentHash": "sha256:0e19c6d4f7391712fc5f0da3a33d429146032dc10d2fa27a69ada328021e1d9f",
-    "contentChangedAt": "2026-12-09T13:45:27Z"
+    "contentHash": "sha256:e090728dd72cc010fce35388a5c93eb249da03e1116d1ad7af9a1bf978db856d",
+    "contentChangedAt": "2026-12-11T09:54:52Z"
   },
   "/blog/261210-mature-tech-discussion/": {
     "contentHash": "sha256:946d163cba833b0be02dabd3be788ab3a05e03e75b0f297837ef153e89c2079c",
@@ -3352,12 +3352,16 @@
     "contentChangedAt": "2026-12-11T04:06:17Z"
   },
   "/blog/261210-terminal-for-ai-builders/": {
-    "contentHash": "sha256:03d7dabc5d970f9d8328a55131ab3a2581d7a75658eb05994a8e61a680f3da88",
-    "contentChangedAt": "2026-12-11T04:06:17Z"
+    "contentHash": "sha256:92e39f9fe48448b9d830aa3fc1ac6fbb657e700621e2cf16d03cad0a1f33bc60",
+    "contentChangedAt": "2026-12-11T09:54:52Z"
   },
   "/blog/261210/": {
     "contentHash": "sha256:f3820cc6e279d5496622b17d9f467b3532dd81181b272f62414ceae1a13cd4c7",
     "contentChangedAt": "2026-12-10T11:19:10Z"
+  },
+  "/blog/261211-google-quantum-bitcoin/": {
+    "contentHash": "sha256:0e2ca288c575b90f1095841179e3bb57ba0ac552d40a983a3228d1b56d2837d9",
+    "contentChangedAt": "2026-12-11T09:54:52Z"
   },
   "/contact/": {
     "contentHash": "sha256:01badff0ed2a5b13744a644f14bba55e414b9d16e983d71b663bf05253b87d1c",

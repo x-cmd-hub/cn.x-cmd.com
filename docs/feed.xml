@@ -4,7 +4,7 @@
         <title>X-CMD Blog</title>
         <link>https://cn.x-cmd.com/blog/</link>
         <description>X-CMD 官方博客，分享命令行工具、开发技巧与技术洞察。</description>
-        <lastBuildDate>Fri, 11 Dec 2026 04:07:10 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 11 Dec 2026 09:55:31 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <image>
@@ -14,6 +14,16 @@
         </image>
         <copyright>CC BY-NC-ND 4.0 2024 © 李均豪(Li Junhao)</copyright>
         <atom:link href="https://cn.x-cmd.com/feed.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[谷歌算出 21 秒破解比特币私钥，冷钱包也不安全了]]></title>
+            <link>https://cn.x-cmd.com/blog/261211-google-quantum-bitcoin/</link>
+            <guid isPermaLink="false">https://cn.x-cmd.com/blog/261211-google-quantum-bitcoin/</guid>
+            <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[只存不转，今天还安全：论文要 13 台联网的量子计算机，每台不到 50 万个物理比特，这样的机器今天一台都没有；一转账就不安全：转账时公钥要公开约 10 分钟等确认，论文算出 13 台量子计算机 21 秒就能算出私钥，抢先转走的成…（2026-12-11 · X-CMD Blog）]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>只存不转，今天还安全</strong>：论文要 13 台联网的量子计算机，每台不到 50 万个物理比特，这样的机器今天一台都没有。</li><li><strong>一转账就不安全</strong>：转账时公钥要公开约 10 分钟等确认，论文算出 13 台量子计算机 21 秒就能算出私钥，抢先转走的成功率 96.6%。</li><li><strong>三分之一的币不用等转账就能偷</strong>：约 690 万枚比特币的公钥已经公开在链上，机器一造出来就能直接算；其中中本聪时代的老币约 170 万枚，主人不会出来升级。</li><li><strong>升级还在写提案</strong>：9 位比特币核心开发者的目标是 2027 年 1 月底拿出抗量子签名提案，之后激活、迁移还要好几年。</li></ul><p><a href="https://cn.x-cmd.com/blog/261211-google-quantum-bitcoin/">阅读原文<a/></p>]]></content:encoded>
+            <author>official@x-cmd.com (X-CMD Blog)</author>
+            <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
+        </item>
         <item>
             <title><![CDATA[广告收入怎么少了？下一笔预算该投给谁？]]></title>
             <link>https://cn.x-cmd.com/blog/261210-ad-revenue-budget/</link>
@@ -95,12 +105,12 @@
             <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[电网的"鸭子曲线"：为什么中午的电价会变成负数]]></title>
+            <title><![CDATA[中午用电还能赚钱？看懂电网的鸭子曲线]]></title>
             <link>https://cn.x-cmd.com/blog/261210-duck-curve-negative-price/</link>
             <guid isPermaLink="false">https://cn.x-cmd.com/blog/261210-duck-curve-negative-price/</guid>
             <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[规模：2025 年全国 23 个省级现货市场出现零电价或负电价，5 个省全年时长超过 2000 小时；形状：零负电价集中在午间光伏大发、夜间负荷低谷、节假日需求骤降三个时段，单次最长连续 48 小时；根源与传导：风光装机首次超过火…（2026-12-10 · X-CMD Blog）]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>规模</strong>：2025 年全国 23 个省级现货市场出现零电价或负电价，5 个省全年时长超过 2000 小时。</li><li><strong>形状</strong>：零负电价集中在午间光伏大发、夜间负荷低谷、节假日需求骤降三个时段，单次最长连续 48 小时。</li><li><strong>根源与传导</strong>：风光装机首次超过火电，错配发生在时间上；居民执行目录电价，负价损失由工商业分摊。</li></ul><p><a href="https://cn.x-cmd.com/blog/261210-duck-curve-negative-price/">阅读原文<a/></p>]]></content:encoded>
+            <description><![CDATA[规模：2025 年全国 23 个省级现货市场出现零电价或负电价，5 个省全年时长超过 2000 小时；集中在中午：低价时段主要集中在中午，光伏大量发电，用电需求却没有同步增长；根源在时间错配：2025 年底风电和太阳能装机占全国总…（2026-12-10 · X-CMD Blog）]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>规模</strong>：2025 年全国 23 个省级现货市场出现零电价或负电价，5 个省全年时长超过 2000 小时。</li><li><strong>集中在中午</strong>：低价时段主要集中在中午，光伏大量发电，用电需求却没有同步增长。</li><li><strong>根源在时间错配</strong>：2025 年底风电和太阳能装机占全国总装机 47.3%，发电量却只占 21.7%。</li><li><strong>错峰引导</strong>：工商业分时电价按供需设档，把一部分用电从傍晚挪到中午，既提高新能源消纳，也缓解晚高峰。</li></ul><p><a href="https://cn.x-cmd.com/blog/261210-duck-curve-negative-price/">阅读原文<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
@@ -115,7 +125,7 @@
             <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[你的服务器有安全隐患吗？近九成版本已经过期]]></title>
+            <title><![CDATA[你的服务器安全隐患！近九成版本已经过期]]></title>
             <link>https://cn.x-cmd.com/blog/261210-eol-software-support/</link>
             <guid isPermaLink="false">https://cn.x-cmd.com/blog/261210-eol-software-support/</guid>
             <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
@@ -125,12 +135,12 @@
             <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[想减肥别挑最累的练！34 项运动实测：这几种省力又掉秤]]></title>
+            <title><![CDATA[哪些运动轻松又燃脂？34 项常见运动数据对比]]></title>
             <link>https://cn.x-cmd.com/blog/261210-exercise-calorie-efficiency/</link>
             <guid isPermaLink="false">https://cn.x-cmd.com/blog/261210-exercise-calorie-efficiency/</guid>
             <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[累 ≠ 掉秤：34 项运动的疲劳评分与单次训练净消耗，相关系数只有 -0.07，几乎没有关联；强度才是分水岭：游泳从休闲蛙泳的 371 千卡/小时到蝶泳的 966，跳绳从慢速 581 到快速 861；半小时慢跑 263 千卡：一杯…（2026-12-10 · X-CMD Blog）]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>累 ≠ 掉秤</strong>：34 项运动的疲劳评分与单次训练净消耗，相关系数只有 -0.07，几乎没有关联。</li><li><strong>强度才是分水岭</strong>：游泳从休闲蛙泳的 371 千卡/小时到蝶泳的 966，跳绳从慢速 581 到快速 861。</li><li><strong>半小时慢跑 263 千卡</strong>：一杯全糖奶茶 450、一份汉堡快餐套餐 750，都得靠更长的运动时间才能抵消。</li><li><strong>最累的项目最不划算</strong>：波比 HIIT 疲劳评分 9 分，单次净消耗只有 154 千卡；爬楼梯·快 8 分，净消耗 86.8 千卡。</li><li><strong>能坚持的才是好运动</strong>：长期维持适合自己的中等强度，比偶尔一次拼到力竭更容易形成热量缺口。</li></ul><p><a href="https://cn.x-cmd.com/blog/261210-exercise-calorie-efficiency/">阅读原文<a/></p>]]></content:encoded>
+            <description><![CDATA[累 ≠ 掉秤：34 项运动的疲劳程度与热量消耗几乎没有关联；强度才是分水岭：同一种运动调整强度后，每小时消耗可能相差两三倍；一顿快餐抵掉一小时运动：日常饮食的热量，往往比想象中更难通过运动消耗；最累的项目未必最划算：快速跳绳、波比…（2026-12-10 · X-CMD Blog）]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>累 ≠ 掉秤</strong>：34 项运动的疲劳程度与热量消耗几乎没有关联。</li><li><strong>强度才是分水岭</strong>：同一种运动调整强度后，每小时消耗可能相差两三倍。</li><li><strong>一顿快餐抵掉一小时运动</strong>：日常饮食的热量，往往比想象中更难通过运动消耗。</li><li><strong>最累的项目未必最划算</strong>：快速跳绳、波比 HIIT 等高疲劳运动，单次消耗反而没有明显优势。</li><li><strong>能坚持的才是好运动</strong>：控制饮食、选择能长期坚持的运动，才更容易把锻炼融入日常生活。</li></ul><p><a href="https://cn.x-cmd.com/blog/261210-exercise-calorie-efficiency/">阅读原文<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
@@ -145,12 +155,12 @@
             <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[哪些行业正在招人，却越来越不赚钱？]]></title>
+            <title><![CDATA[哪些行业公司正在扩招，打工人的实际收入却在缩水]]></title>
             <link>https://cn.x-cmd.com/blog/261210-hiring-industry-profit/</link>
             <guid isPermaLink="false">https://cn.x-cmd.com/blog/261210-hiring-industry-profit/</guid>
             <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
             <description><![CDATA[一边扩招一边降薪：19 个行业里 13 个在扩招，行政与支持服务就业 +2.9%，实际收入却 -4.0%；实际收入分化明显：扣除 CPI 后，水务与废物管理 +11.4% 排第一，农林渔业 -4.7%、行政与支持服务 -4.0%…（2026-12-10 · X-CMD Blog）]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>一边扩招一边降薪</strong>：19 个行业里 13 个在扩招，行政与支持服务就业 +2.9%，实际收入却 -4.0%。</li><li><strong>实际收入分化明显</strong>：扣除 CPI 后，水务与废物管理 +11.4% 排第一，农林渔业 -4.7%、行政与支持服务 -4.0% 垫底。</li><li><strong>跌幅不只出现在低门槛行业</strong>：房地产实际收入 -3.4%，住宿与餐饮 -2.8%，运输与仓储 -0.4%。</li><li><strong>增速回落是普遍现象</strong>：行政与支持服务收入增速从 2024 年的 +12.6% 转为 2025 年的 -1.4%，房地产从 +19.4% 降到 -0.8%。</li><li><strong>缩编最狠的行业反而收入还在涨</strong>：采矿业就业 -7.2%，实际收入仍有 +1.3%。</li></ul><p><a href="https://cn.x-cmd.com/blog/261210-hiring-industry-profit/">阅读原文<a/></p>]]></content:encoded>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>一边扩招一边降薪</strong>：19 个行业里 13 个在扩招，行政与支持服务就业 +2.9%，实际收入却 -4.0%。</li><li><strong>实际收入分化明显</strong>：扣除 CPI 后，水务与废物管理 +11.4% 排第一，农林渔业 -4.7%、行政与支持服务 -4.0% 垫底。</li><li><strong>跌幅不只出现在低门槛行业</strong>：房地产实际收入 -3.4%，住宿与餐饮 -2.8%，运输与仓储 -0.4%。</li><li><strong>增速回落是普遍现象</strong>：行政与支持服务收入增速从 2024 年的 +12.6% 转为 2025 年的 -1.4%，房地产从 +19.4% 降到 -0.8%。</li><li><strong>过去增长快的行业也可能转负</strong>：行业收入走势明显分化，岗位在增加不等于收入在涨。</li></ul><p><a href="https://cn.x-cmd.com/blog/261210-hiring-industry-profit/">阅读原文<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
@@ -195,12 +205,12 @@
             <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[花 80 倍的钱，只买到 1.8 倍的能力：你还在无脑用旗舰大模型吗？]]></title>
+            <title><![CDATA[AI 厂商的旗舰溢价：80 倍价格，却只有 1.8 倍能力]]></title>
             <link>https://cn.x-cmd.com/blog/261210-llm-inference-price-latency/</link>
             <guid isPermaLink="false">https://cn.x-cmd.com/blog/261210-llm-inference-price-latency/</guid>
             <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[价差悬殊：旗舰模型单次调用价可达入门模型的 80 倍，综合智能指数只高出约 1.8 倍；降价错位：过去两年降价集中在入门档，OpenAI 旗舰输出单价从 $10 涨到 $40，Gemini Pro 从 $10 涨到 $15；等待被…（2026-12-10 · X-CMD Blog）]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>价差悬殊</strong>：旗舰模型单次调用价可达入门模型的 80 倍，综合智能指数只高出约 1.8 倍。</li><li><strong>降价错位</strong>：过去两年降价集中在入门档，OpenAI 旗舰输出单价从 $10 涨到 $40，Gemini Pro 从 $10 涨到 $15。</li><li><strong>等待被拉长</strong>：Qwen3.8 27B 的 Xhigh 档首答案等 109.5 秒，Claude Opus 5.5 的 Max 档等 368 秒。</li><li><strong>输出端更贵</strong>：主流模型输出单价通常是输入的 3～5 倍，GPT-5.1 到了 8 倍。</li><li><strong>成本随任务变</strong>：短问答和批量分类旗舰比入门贵 80 倍，代码库分析缩到 40 倍。</li></ul><p><a href="https://cn.x-cmd.com/blog/261210-llm-inference-price-latency/">阅读原文<a/></p>]]></content:encoded>
+            <description><![CDATA[价差悬殊：旗舰模型单次调用价可达入门模型的 80 倍，综合智能指数只高出约 1.8 倍；降价错位：过去两年降价集中在入门档，旗舰模型价格不降反升，高端与低端的价差越来越大；等待被拉长：Qwen3.8 27B 的 Xhigh 档首答…（2026-12-10 · X-CMD Blog）]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>价差悬殊</strong>：旗舰模型单次调用价可达入门模型的 80 倍，综合智能指数只高出约 1.8 倍。</li><li><strong>降价错位</strong>：过去两年降价集中在入门档，旗舰模型价格不降反升，高端与低端的价差越来越大。</li><li><strong>等待被拉长</strong>：Qwen3.8 27B 的 Xhigh 档首答案等 109.5 秒，Claude Opus 5.5 的 Max 档等 368 秒。</li><li><strong>输出端更贵</strong>：主流模型输出单价通常是输入的 3～5 倍，长文档下输出不多也可能带来不小的费用。</li><li><strong>成本随任务变</strong>：短问答、长文档摘要和批量分类中旗舰比入门贵 80 倍，代码库分析这类任务差距会缩小。</li></ul><p><a href="https://cn.x-cmd.com/blog/261210-llm-inference-price-latency/">阅读原文<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
@@ -2999,16 +3009,6 @@
             <pubDate>Sun, 12 Oct 2025 00:00:00 GMT</pubDate>
             <description><![CDATA[OCaml 语言迎来了 5.4.0 版本发布，带来了多项重要更新，包括引入了标签化元组、不可变数组字面量语法、原子化记录字段等新语言特性，并扩展了标准库，优化了运行时系统和代码生成，修复了大量 Bug。此次更新旨在提升语言的表达能…（2025-10-12 · X-CMD Blog）]]></description>
             <content:encoded><![CDATA[<p><b>TLDR</b></p><p>OCaml 语言迎来了 5.4.0 版本发布，带来了多项重要更新，包括引入了标签化元组、不可变数组字面量语法、原子化记录字段等新语言特性，并扩展了标准库，优化了运行时系统和代码生成，修复了大量 Bug。此次更新旨在提升语言的表达能力、安全性和性能。</p><p><a href="https://cn.x-cmd.com/blog/251012/">阅读原文<a/></p>]]></content:encoded>
-            <author>official@x-cmd.com (X-CMD Blog)</author>
-            <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[Julia 1.12 正式发布：性能、并发与开发体验全面升级！]]></title>
-            <link>https://cn.x-cmd.com/blog/251011/</link>
-            <guid isPermaLink="false">https://cn.x-cmd.com/blog/251011/</guid>
-            <pubDate>Sat, 11 Oct 2025 00:00:00 GMT</pubDate>
-            <description><![CDATA[Julia 1.12 版本重磅发布，带来了多项关键改进，包括更快的编译速度（--trim 功能）、更灵活的常量与结构体重定义、增强的并发与多线程支持（默认交互式线程、CPU 亲和性）、优化的构建流程（BOLT）、更强大的原子操作…（2025-10-11 · X-CMD Blog）]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><p>Julia 1.12 版本重磅发布，带来了多项关键改进，包括更快的编译速度（<code>--trim</code> 功能）、更灵活的常量与结构体重定义、增强的并发与多线程支持（默认交互式线程、CPU 亲和性）、优化的构建流程（BOLT）、更强大的原子操作、改进的包管理（Workspace、Apps）、以及更易于调试的测试环境。这些更新旨在提升开发效率、性能和用户体验。</p><p><a href="https://cn.x-cmd.com/blog/251011/">阅读原文<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
