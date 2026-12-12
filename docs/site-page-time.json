@@ -3828,8 +3828,8 @@
     "contentChangedAt": "2026-12-10T11:19:10Z"
   },
   "/install/0xproto-nerd-font/": {
-    "contentHash": "sha256:e789107a9432b75492be8a33f9c2d5841f11ea40957ade7ebb14e5fe81d00c0f",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:af5101ffddae61f7814aa05d0708fb2ba5be10818b441551e92466513071e365",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/1j01-textual-paint/": {
     "contentHash": "sha256:15b63925d57ae29cf3aa7697cf1170ec49f9315934dc50ac13edbe271178ed92",
@@ -3876,8 +3876,8 @@
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/abtop/": {
-    "contentHash": "sha256:4331dcff5e53a59a3369d22f635fff3f4bba984ba4f6b79277968744890bdf0e",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:20155e50445012cedfba789d16a948412ba3908830e18ac7eede82652888790d",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/ack/": {
     "contentHash": "sha256:78ca29122f341b09a596a291f3106cb7b965085dff90e12918c5b9397033cc3c",
@@ -3940,8 +3940,8 @@
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/age/": {
-    "contentHash": "sha256:04a13c4fea69938fd839acda7e0fe97aadb3e2fc0e1afdd20a5ebb9e30b896a7",
-    "contentChangedAt": "2026-12-09T14:36:22Z"
+    "contentHash": "sha256:83a42a3a4b04aad95ee9732ad2806c8c7472615ab5c0b5b12e0521c41a4e0f7a",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/agent-browser/": {
     "contentHash": "sha256:d7f23810d2440bcdd80c3411734d87d238b55628736ea9aeab8375930ff152a0",
@@ -4004,8 +4004,8 @@
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/aionui/": {
-    "contentHash": "sha256:fe2c42d738b8c6677396ee85888bb14a6cdd287b3129b121807ffce5bdbe6d47",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:e12cfe2593a19291bcfe3651d35618b8112b6232d9059ce424c455665c2abafe",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/airecon/": {
     "contentHash": "sha256:c72a62118386b3277c6e528471389cb01661d3955d7021695a1b9fde90b582bb",
@@ -4020,8 +4020,8 @@
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/alacritty/": {
-    "contentHash": "sha256:2f996d6016e51b1e6c7a91a965d67abb8971cce129761f0daf9cf0676138185b",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:57fd79206daa2f32c60e2c5e77555fbea070eb33f4814b0ce99fdb1e56f1268d",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/alex/": {
     "contentHash": "sha256:f7538faa743d2c9b0a488cf48243012b492ce7310ad54cd29b611e356d563244",
@@ -4096,8 +4096,8 @@
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/anthropic-cli/": {
-    "contentHash": "sha256:80089aa71095e1c6ab096417d61fad3a9918a7df81aea38a4ff0f6f14c4657b0",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:ddaa6b9ded687561cec83e9ac7e8abd31ed8de0c2da09240754507cce1f72b6e",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/anthropic-cybersecurity-skills/": {
     "contentHash": "sha256:3f7e2359d5d4e01085d45c903e47ce0311b8cd0eace5fd036234e5b8a20abcfe",
@@ -4220,8 +4220,8 @@
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/ascii-image-converter/": {
-    "contentHash": "sha256:597d7d0a55e98462733e55e0abb9c9203b6aaaa82be9b2bcd3a39efd70169e3c",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:cb39bb6789c29308e0ddf015942d536849777788881fe9657383720732a12198",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/asciidoctor/": {
     "contentHash": "sha256:ca529e0f107e81b24a894f6f94463b999998f76967381fbd8889bc6d2da5882b",
@@ -4240,8 +4240,8 @@
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/asdf/": {
-    "contentHash": "sha256:106299b1424b1c8e21a256be0f50ab2df4dbdb71e52de02366cce6dc2a78d567",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:1d9719bf9555aea7c3ce2ff2f5dab9ce4fc83fbb5c87a461515db33e004494c8",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/ash/": {
     "contentHash": "sha256:5ad279022156d7b1a4a631dc82a13029cf465b2b91f4730d3ed9212aa4e59986",
@@ -4264,8 +4264,8 @@
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/assimp/": {
-    "contentHash": "sha256:333eaaeae82df22d53f9e9fe0d1c89dc5dc536c25e432618623e3b164187935f",
-    "contentChangedAt": "2026-12-02T07:07:12Z"
+    "contentHash": "sha256:461fac8d5b3892f8592b3b31a40f41219ab0898266ab34a7b6c4e6db7620e643",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/ast-grep/": {
     "contentHash": "sha256:a0ba3d048942a8b751924e8326d6fb97ccea6266c15124fa1f69757d5e6d6227",
@@ -4312,8 +4312,8 @@
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/atuin/": {
-    "contentHash": "sha256:4fac130ba0c4b2ae9082ec86210200275f6a3fef291b535e93ab1691f3052817",
-    "contentChangedAt": "2026-12-09T14:36:22Z"
+    "contentHash": "sha256:6a45fba69428fe9f68662d6b5581331851bc9765a9c703c96f0aecd313a95b45",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/augeas/": {
     "contentHash": "sha256:a729586c153c8fa2b42bc828d9604845f8fcf34c032271a2534008f868fbfaec",
@@ -4384,8 +4384,8 @@
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/baidunetdisk/": {
-    "contentHash": "sha256:55034cb822a922d74ad0ab575d397defa0f0831aab5fc215d2503bb1a2b8a07f",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:1e4f8a193d44586b1ea35829228469ed588c68a43a7b9e5abe2cdb285631e4b0",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/ballerina/": {
     "contentHash": "sha256:1a1368c850f07cbfd24ed90fd22a4f18c4a3e403f105233426269e4e5748a591",
@@ -4404,8 +4404,8 @@
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/basalt/": {
-    "contentHash": "sha256:438117421214010268f39fdde104054780e99656a7eebbed69866f2ae8dfd200",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:a60a6b34cb0f2d631dff32661432fdb0195830f386efa696e92ba18e24292c16",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/bash-completion/": {
     "contentHash": "sha256:5d51d264e61653b9e659ff23c55c8c8f0f195deca99dda3e4be7da60605fd546",
@@ -4436,8 +4436,8 @@
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/bbdown/": {
-    "contentHash": "sha256:4cf80fd5a8c9a0606ae30b9706ffd0c240da5ca01c4b8518d80bf800700404e9",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:3460c1e8d9ab15a55fb5095b55617063944551a83a77afce5ddb3ede2fa83ef0",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/bbrew/": {
     "contentHash": "sha256:9cb4c61449e3144e870cda8dbfb525a1767a014af300744367528a4ef4c2f085",
@@ -4572,8 +4572,8 @@
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/bluetui/": {
-    "contentHash": "sha256:b6af2f3da019ceb830c5b4c7340743aaefced949aa9e06c140e5bfc37d3e2405",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:a8d279846e96de43a3663046dd6b0f5b7141888e56fe9165bd0e8e85952ab17d",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/bluetuith/": {
     "contentHash": "sha256:97558a135366423c232c9c846fc64810a7f6170d484fa69d8f6b8fc746016d37",
@@ -4664,12 +4664,12 @@
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/brook/": {
-    "contentHash": "sha256:f8b62d59765567836d3b48104532a663a188276c17db09f1d9b2ee97729afb94",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:805b3b429fb7136b69a01fbe55e452a82eaaf04f7e11c7d6b2cf24f01291b4d4",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/broot/": {
-    "contentHash": "sha256:3a40bcd182a6765108a5d3400b63312dc973ffbcd88b4be7c972c9b4af5dd8f1",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:90f460bcbf078178d488279f86f81a54554307ed8ef9d443f1bc68f1885a3a1e",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/brows/": {
     "contentHash": "sha256:15a617df67b6f85b161b5dc1a85941f9e8ae63b9ecce545a49b3291c224ad591",
@@ -4684,8 +4684,8 @@
     "contentChangedAt": "2026-10-28T12:48:11Z"
   },
   "/install/browser-use/": {
-    "contentHash": "sha256:94f2a918854043756dcb52643ea7e3ea1f968c67614e408e7bcc0fc5e94df359",
-    "contentChangedAt": "2026-12-02T07:07:12Z"
+    "contentHash": "sha256:ca2bc977373cfc8754c090159258e0ac925e029ab78f49b36231f00f25384b08",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/browsh/": {
     "contentHash": "sha256:b62470da789202bd7623b1259a37ac8a790560eb0e2465bad4eda37e046099aa",
@@ -4728,8 +4728,8 @@
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/busybox/": {
-    "contentHash": "sha256:7d68790a7dc8f9bec1ace8f03bfc92e80e4ffb2c35ec21a797a6b71f0cb79e62",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:5e2382e3da62ffb353ae57471c44ef98b88b1f6194d95cae7edc0575aff98e6c",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/bwrap/": {
     "contentHash": "sha256:fbf1bdea267407b3e4fd6087ff2b35abf0093d2d2a6849294661fdc03977e140",
@@ -4788,8 +4788,8 @@
     "contentChangedAt": "2026-12-09T07:42:26Z"
   },
   "/install/capcut/": {
-    "contentHash": "sha256:039e216080761c4e37397dc9965d865fc132ee926b4d0399a3d7bbe26b6946dd",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:f8bfa4ab99bb3929f69a2181f99d0302359e773291f15aa439c9c9a7236c3468",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/caps-log/": {
     "contentHash": "sha256:d74d1041ade38a0b921ddada9617556237424b5a8d4be07a3339555d12e82bdd",
@@ -4804,8 +4804,8 @@
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/carapace-bin/": {
-    "contentHash": "sha256:92d6a60608b9b10df3ed75677c5d462ec3b35ef9dad3260d14ca35d0b4033528",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:a8cccc5e131cfb45fedc0f8fde0906284de8e35f6c9cf10284b68ef8882f1791",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/carbon-now-cli/": {
     "contentHash": "sha256:7c2ea381bdb5d38f912799b1afb42155e9a23da9b3fe946aa137816e9bf26d54",
@@ -4840,8 +4840,8 @@
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/cascadiacode-nerd-font/": {
-    "contentHash": "sha256:9441a86713313863acb222e1f4a2e60581c65773572b0bdae23c032bac42c418",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:27f4a58c15a2864e32e99ddc3f96e806afae949ee2319465208c5b9d928ead51",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/cascadiamono-nerd-font/": {
     "contentHash": "sha256:97052aab6292ff5f7653f0704a137896f32f15a886be597008dd9d863acb97ac",
@@ -4864,12 +4864,12 @@
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/cava/": {
-    "contentHash": "sha256:72533134b79a7e8d561c7802598c1b97edd4e1750fd83cebc41aa548a55e930c",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:915cd37fb5a100fef73ddd20da4ac8f3683027d52b7cb181dba7168a26302796",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/caveman/": {
-    "contentHash": "sha256:d9aca26b0de7ecdc3bc7d81162797f974ca2acaeda5710244f62700a2b3c4e8b",
-    "contentChangedAt": "2026-12-09T07:42:26Z"
+    "contentHash": "sha256:ce6bf2de666236588170175c59c371eb6bff6492f552e0885f41185172dc809b",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/cavif/": {
     "contentHash": "sha256:e1a0916a48cb61081a0d4a0b7ee9340e3341c7e08ab2f761a35ff4f0cc864453",
@@ -4912,12 +4912,12 @@
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/certbot/": {
-    "contentHash": "sha256:c6822969d8ed1d35a3763fb35477e96bc401d3a30bbf1524ed26cf8724bb9663",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:0018e6d306d638b2f565cd7a8566ae69844f4144beee30b8517fa8cd3a8b66d4",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/cf-cli/": {
-    "contentHash": "sha256:ea9bb46e894830d65d5187b50e8b1cf26f7d811f38297ef2bc9c387fa9915862",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:65a081d516cb561629aca338a0b5417a2f26e09f7b4c497840f6ea942b78dc79",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/cfdisk/": {
     "contentHash": "sha256:879c87cee9b3431eb4832a238a159d43bb5205b63ebdde5e2264b566748591a5",
@@ -4944,8 +4944,8 @@
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/chafa/": {
-    "contentHash": "sha256:1d19a91bb2c361b52d66ad8f956bd8914030ac4b03dfbe02021de9df964dbe72",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:536098bb2c1e82eba256ba430e5dac898f1fb7326bbc2c6300a058822f05b00c",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/changesets/": {
     "contentHash": "sha256:c89ea9c78c72ca4ffb237332c2a877f7ba16989f62ac55d961d992b781e18b22",
@@ -5012,8 +5012,8 @@
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/chisel/": {
-    "contentHash": "sha256:424acccacca4183b878766d95445f7b356495f6f2c889aec271945580877775f",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:c8520daa27b0fc192e176e842542f485c9dbf5cf3a84a1866866747b55c3846e",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/chmod-cli/": {
     "contentHash": "sha256:11cdfd3a1721130a348d2ecc5c78c211a16353feb5e7240e14913054b0492b5d",
@@ -5176,8 +5176,8 @@
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/cliproxyapi/": {
-    "contentHash": "sha256:73e5ad711b75ef38cc765485cdd7c9ac47debeaae76e8516f5a2d9031d7c358d",
-    "contentChangedAt": "2026-12-02T07:07:12Z"
+    "contentHash": "sha256:12028498c5a868ac05e0d26315beb5fa994fe979da4e42f8b6b1120b7d555658",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/clipse/": {
     "contentHash": "sha256:ee946586cf425acfcb9883a82f90351008ef20ed8cce2543aa8fe6108817e439",
@@ -5192,8 +5192,8 @@
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/cloc/": {
-    "contentHash": "sha256:e61c0181a0a7470e0c5f6eccb2c269c9645b47f3c74cd035694ef267ee65f1de",
-    "contentChangedAt": "2026-12-02T07:07:12Z"
+    "contentHash": "sha256:51598663137f27db55693a13f0b6e4939d383232f2f19d703dc1f5bc27a03e8e",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/clog-cli/": {
     "contentHash": "sha256:6e77aec5daf8a0344773888b4696d37612ccfd307c3cb5499ccdaf9aad3f4fce",
@@ -5268,8 +5268,8 @@
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/code2flow/": {
-    "contentHash": "sha256:a8e921e3ea85ea27c60910e1e942f8768fd006d33da37d398ce61524e2821a23",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:376f7e81c452de5e4f3af5063d90e76a16b0c8127524fed9956baad1d3505c61",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/code2prompt/": {
     "contentHash": "sha256:aeab2c8393046ca1af1346e1afc0973287b38356c595bda0c6a75b136a28898c",
@@ -5288,8 +5288,8 @@
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/codewhale/": {
-    "contentHash": "sha256:ed9783432dc41c527f2932f47656b8386db664f73a07f7b209b3ccee99dec76a",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:478616b3e203c8da61373000d11a9fb4398458e5a83cf382d46d6befd8f84009",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/codex/": {
     "contentHash": "sha256:757672333e1dad45802bf6cf7a95383ff4b108bcbbed967f2045e208b6da94f3",
@@ -5336,8 +5336,8 @@
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/concord/": {
-    "contentHash": "sha256:7ac6e85811a3b013f5593de3c47393c87a23a7423a1d2bd051588c040d5fa50b",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:bbd2989d63aa01787b8f75b5da90f0018f8d3b28727a77f5f1bf8416e8335ca6",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/concurnas/": {
     "contentHash": "sha256:77cbf20b05501e93c486f848c005bee27a291c991cfae7d92b9709b922c0b77b",
@@ -5348,8 +5348,8 @@
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/conda/": {
-    "contentHash": "sha256:c0c98603e9ae0d9928b876098ed78f6226a71a75cfa08134e687b011bd1dd66e",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:7c97ba88a24b4463930169cae16fa34b395e48cf57541a22a491245c0471b922",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/conductor/": {
     "contentHash": "sha256:64224ba367512035ec699edfdef2a0f09637f4417f5df33140877ab18c1a3070",
@@ -5428,12 +5428,12 @@
     "contentChangedAt": "2026-10-28T12:48:11Z"
   },
   "/install/coreutils/": {
-    "contentHash": "sha256:c1ed04106e4751c1b569a69a69c16c8262a8a321fbeb0048a8c9f436bdc0cedf",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:18b8ee6b0b4718aef3b762b299d0bd45ae63c3b8be2f3c7ed48b477817550c08",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/cosign/": {
-    "contentHash": "sha256:b4d52c976cdff8dd680e9af93497aeae21b348da6f23959731f7cc4a1fda9313",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:09f2a33286564d71b9a0906ab129f4585b9b3d144fe1622bd3733a2b7b8d4b34",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/cosmopolitan/": {
     "contentHash": "sha256:a919f532bcf35d84a5afc02b5d6ae03c3e54a43768fb0221042a54b8cab75d49",
@@ -5476,8 +5476,8 @@
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/cpu-x/": {
-    "contentHash": "sha256:b8a3d8da697e6dc1885b500663de2b5754fa4449870a08b5296234f823fbd363",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:4379ce7e9adc8e20c7c735cda92e5077b7a13a3784086c07dd96a12b915d71a4",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/cpufetch/": {
     "contentHash": "sha256:3237c322623734334de784da47f26f5af1c62b1a45e6e434d1dd5dbb5b9aa4e3",
@@ -5532,12 +5532,12 @@
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/cruft/": {
-    "contentHash": "sha256:aa88a80bde1aeb1212e748165aa340ea9635e136d3cd9eff4b14faa185f485a8",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:29a92bfe7f6e0345badaec813c623fb26f124b77dc392fdc0aac523a5b9f8b2f",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/crush/": {
-    "contentHash": "sha256:86120106255ff8ab70fbdef55c8d51100260a0580f4f46b5d3b82e5457edd7a0",
-    "contentChangedAt": "2026-12-09T07:42:26Z"
+    "contentHash": "sha256:76721e5c2d5738a38ca0b1566787f43279309742ed750fd7f254e0fe21f30cbd",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/crystal/": {
     "contentHash": "sha256:68d3acb7a82b933d6486c69e8583fe94256d967d7ceb8feb69c6c48269c3c868",
@@ -5572,8 +5572,8 @@
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/ctop/": {
-    "contentHash": "sha256:57c5479d750624c1c13262eb12b6a9e63a2e05593ea058cafd1212b6c7843ced",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:3a5e5134e0fdbfebe8aa0e9c1ca6b24e6506a555872bb3c007616569a13dd81a",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/ctx/": {
     "contentHash": "sha256:38bceeaa3f5683f67baa22fb2517ae5e713583587f973faf07360e5ca88271d9",
@@ -5604,8 +5604,8 @@
     "contentChangedAt": "2026-12-09T07:42:26Z"
   },
   "/install/cwebp/": {
-    "contentHash": "sha256:ec9ba6df779a50beb6c416ed9f1632c32653028451e5f45cc8409554ce732775",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:7d3d8e7c3aa994000859d06f5024bf8e7babd52c48eb9141a485838a5f1a4bb0",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/cxf/": {
     "contentHash": "sha256:def14c649af27c15492364f2b842aa41b4550c7ab35d043a296308238477f5f3",
@@ -5652,8 +5652,8 @@
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/darktable/": {
-    "contentHash": "sha256:749ad9b43db30e5f8a9961e6c2f8b4ace4d87e39413fce585d0df50341356494",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:8e749cf4f31cc32ff98d98fac96498fd74883339a6cebfc5ed5e04497fbb2070",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/dart-sass/": {
     "contentHash": "sha256:56ffd47a6391d17ff8f4b6b3ca81fb72309367c1e6aad25850f5e81dda1e45e5",
@@ -5716,8 +5716,8 @@
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/dbx/": {
-    "contentHash": "sha256:a5ed1692ecce2605ad0ed2263c54390d5ced1a59673020c7d06844ee1df85a6a",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:c1764c8e9d6b647975391279b66ce8fd0744ab084dbbbc332f6115ef9df9c7f4",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/dcv/": {
     "contentHash": "sha256:a9be2dc3364c0daab7fe84e1f395301e5d4df15cf967448f65d1437ced7ba8ee",
@@ -5728,8 +5728,8 @@
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/ddgr/": {
-    "contentHash": "sha256:b12cd59381b2e7d4e341b7c6808026e5aa30286f20e51397face5bfc8a5f481a",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:966dbc0937b407fee0e9f684b669d3c22e871083b4c9d8f53eced73828691410",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/ddh/": {
     "contentHash": "sha256:f9b295fc3968616af2018ca6051e22edcbea96d58873de942fcfe2b32db5d552",
@@ -5776,8 +5776,8 @@
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/delta/": {
-    "contentHash": "sha256:4d2f0e50f097d3a5bc9e786126afce18927404025f6044a036e6667bc9593df3",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:e5be5aeb968d5efb5cc3682dda01ecf52bb789fa5e0b8f90b16c086092b0e4ba",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/deno/": {
     "contentHash": "sha256:3721f801991957ab1e218a980f0736334adad0743d3f10be86a97975b0ffcdb0",
@@ -5820,8 +5820,8 @@
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/diagon/": {
-    "contentHash": "sha256:9d66a2edb322defac65a8c6d0ff93d7661525875b66a3ec9efe6c14554d00dbf",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:494d61e170a9e41be99e150fc9811fb4aa7ed82190b8c5ae858c2b4d065a43c8",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/didyoumean/": {
     "contentHash": "sha256:0a51516085c8edd1b87ef7c24970ddee1617a250113b24dc18c6d98c88450f52",
@@ -5836,12 +5836,12 @@
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/diffoscope/": {
-    "contentHash": "sha256:ceb3058c93c48e3007c2e23f7ff7ab703b6e00ea9ea214dc56f1b54c61728b05",
-    "contentChangedAt": "2026-12-09T07:42:26Z"
+    "contentHash": "sha256:973b8f2daed3da94835fc1328a8efbf3a709c86d1fb689510d934d8f0a33de36",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/difft/": {
-    "contentHash": "sha256:1fc55c15311f63c90071c40b62436941837679b22d66539be3bf47c6af04899f",
-    "contentChangedAt": "2026-12-09T07:42:26Z"
+    "contentHash": "sha256:bc4c83d0edae1369cd9845aa01e06779fa25f7a248f9027041c9359a49f5c940",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/difftastic/": {
     "contentHash": "sha256:58def399aaa5d4f168b1b5c3af1ff12e91b52a8aa44606ec11a2ad93c9482dd8",
@@ -5892,8 +5892,8 @@
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/diskusage/": {
-    "contentHash": "sha256:d08a798dea3cdbce074fc7872f5cf0ad4cb4cfc844136c0c5665364d008b7fba",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:bcecb65cfe45eeda8e240705fa698a98b984c9d8210d658a44657fc170ae995e",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/diskwatch/": {
     "contentHash": "sha256:4e51c6b6d6814ecf612f73c86fa4f51dd539c8aadf072948303aa7db66d428ab",
@@ -5924,8 +5924,8 @@
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/dnstwist/": {
-    "contentHash": "sha256:9a9de7fcf5ef4726b3aa346802538a52b6d6c63240080d398262ed028504cd10",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:e7b6e336aa341f23000ab92ab041424652a7f5a1d395ac7696338f95fad03508",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/doas/": {
     "contentHash": "sha256:2fdf67a70fe621913a8145843dd0f5b0076350c9821dd3a10d92313a8b6cf17a",
@@ -6120,8 +6120,8 @@
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/dua/": {
-    "contentHash": "sha256:7af68d99be37858389dc5b5a397b7f24fe18ddeeccc83d073773f74d5aa409fe",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:26302381f6c2951fadbff195d41566ea699a663916c85b2d13f2a9e3df69d300",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/duc/": {
     "contentHash": "sha256:96531cd4a618bca92f91c7c0be2c47967f36ef1dfb5e702e971af6c5e5a031a8",
@@ -6152,8 +6152,8 @@
     "contentChangedAt": "2026-12-02T07:07:12Z"
   },
   "/install/dufs/": {
-    "contentHash": "sha256:9d46dbac5eb86042df1b728a051e80bc4f29ee20f475352933afb4cd3ef7bbe9",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:73a99b60651f3850d341ca1c7f79e1ace77ea79154626fab272e79c615c48aa1",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/dug/": {
     "contentHash": "sha256:792d14af1f48c4a8b062a371051d1d2fbf20a8468c4cf99a88f686978b502d5e",
@@ -6260,8 +6260,8 @@
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/editly/": {
-    "contentHash": "sha256:1b355cade80239e60a8bbed8750b6e3914fe1f5e4af468182115d657acbfa215",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:89ffcb2f721273bb563ee911aa789617ee0127cadbbeb7b2106dd8dc6c754b70",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/eg/": {
     "contentHash": "sha256:2d3625f2373f341bbc140ad68f1d2eb827ffb2be5658f014a1d66868966ff7d5",
@@ -6468,8 +6468,8 @@
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/fast-cli/": {
-    "contentHash": "sha256:40920a516ff43dc25caabb3d14deebf67266f71051e4218d75a843e731d444d6",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:a555ec92ee2aa7cb97cde32c58e773a5cd03ec4cf9e06e9751346c5f0f951917",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/fastfetch/": {
     "contentHash": "sha256:e4d23540a551b14b4d5ddecd71753ba3c29c8ff4fe34af321b0db859496d8cd7",
@@ -6496,8 +6496,8 @@
     "contentChangedAt": "2026-12-09T14:36:22Z"
   },
   "/install/fclones/": {
-    "contentHash": "sha256:688389f5a9692501a3e363428293f3cd2095378d85720ed6652a8675ae59d161",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:1ac5d48c1e150a190c0557e31c6ee05080ca576007ee8e15870899f07e032d33",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/fd/": {
     "contentHash": "sha256:f604a01063626dfaf88e27b1f004edc16e54b0b5f3bcf52ff41ac8c810a34cf2",
@@ -6556,8 +6556,8 @@
     "contentChangedAt": "2026-12-02T07:07:12Z"
   },
   "/install/firacode-nerd-font/": {
-    "contentHash": "sha256:0ccedd6bccca4c519b048724a94c09ddd8bcbd1e849eab5e3a53da99cf36f59d",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:18f411944d80104e8f137794e119ff75c636b7772fd2e8e064e75ed1c1414b60",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/firamono-nerd-font/": {
     "contentHash": "sha256:8b98701ce038f9b4ff2a5c97093e40b829a6c4b83fe099c299788831beed24c0",
@@ -6720,8 +6720,8 @@
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/fontconfig/": {
-    "contentHash": "sha256:d9220197d31ed0610e6b7c74abe050906ac5d0537ce4c4854a4b27eff515dbe9",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:91920e03a116ea90aa3ef7ced32406293c1068268987461ccc67a1847526d799",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/fonttools/": {
     "contentHash": "sha256:edf5c80474aff1b8b7256f8807d99fb0f275f889fbf247796d6360a30efd6427",
@@ -6756,12 +6756,12 @@
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/freqtrade/": {
-    "contentHash": "sha256:815e459053ab9f9b42e1c64d96ab099532a021f71dff07b8562f3576bf581da0",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:f43f1463335d0a38ab18849e187565fe35c487cba54502a5ce7919b9cee64314",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/fresh/": {
-    "contentHash": "sha256:5c4233495cc50a0b0549958158ef374a5f3085c0670cc54d8d343b0fffbe7143",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:d8dd5a35a4ecd372525588471d8d73834644952988b9aae55705d30606337caa",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/froggit/": {
     "contentHash": "sha256:303d0c032ba0fe6cc4018cf9f850fafc64dead51bc1d24408f5cd8b67b68ed67",
@@ -6776,8 +6776,8 @@
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/frp/": {
-    "contentHash": "sha256:17708af91e77c0327687b1a1d23ff97a51ec56c1d2b9e31510f3d4017f658b28",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:cd0db80167079dcc28ed2cec33816e3f65823d4ecbe3ad8234009b9656fafe3b",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/fselect/": {
     "contentHash": "sha256:bb12c3401683237d36627a2ad03036012a7c66281b0b80c716b68443a73ebf10",
@@ -6800,8 +6800,8 @@
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/fx/": {
-    "contentHash": "sha256:10260cfb0cacfd68a19aad87c81cf29206867fe89f3686d67507a3df09a53752",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:0345cd2bb4d8525fc517261c9bcb6adb2fa9e8040ab87ad0c786ca58a5322bb2",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/fzf/": {
     "contentHash": "sha256:b14c49cc535a1a2138b7c5f70e1a976a591d8b36391e7641d41110593c18d57a",
@@ -6872,8 +6872,8 @@
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/geistmono-nerd-font/": {
-    "contentHash": "sha256:7917cfbb9bbb414371b467c0e722a8a48359c78603ca94b1538019337068b4f2",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:61faddb7bbe81ea38edb1cfdad6e45304babe160a973c86c82203e8f0563db93",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/gem-book/": {
     "contentHash": "sha256:54c451b60484ac9d17b5859a03039a649651279730a4296ee3161dcb7605b4df",
@@ -6888,8 +6888,8 @@
     "contentChangedAt": "2026-12-09T07:42:26Z"
   },
   "/install/gemini-web2api/": {
-    "contentHash": "sha256:a51465d1a250579f0de8a78b9306edbf958b304acf10ede0582a14f76867c487",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:d29ccf1fd5243489b10abfa8f348fd7e0341a61c05ba8ae0af0f784f45fd4260",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/genact/": {
     "contentHash": "sha256:2c9b4862a932aa2803bf55d8b0d91f7d18d3e5eae69f9e734c92f0cd9add04de",
@@ -6948,8 +6948,8 @@
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/gifski/": {
-    "contentHash": "sha256:54c42b5e4e7b4117ea4a0b33a01e80559e4ddf7db430708b6e55007bf3e175b2",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:a86eb0a30c8ee5460d7b0eb7c1e90f2db98a744e4dc2b65c5257f974063722c8",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/gistui/": {
     "contentHash": "sha256:b8de303f6116574433a9d57b41723ce44121efb4f49493038b541e5c38768b73",
@@ -6972,8 +6972,8 @@
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/git-chglog/": {
-    "contentHash": "sha256:f85f8cf6adc7b83ec87364baa426d86e0480c18c6d45d29171de6f7998f9d8b4",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:6f5d04d77dd87b2835d327f244425cbc3cf4aaef3051f26bd0e1ed4442e193a6",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/git-cinnabar/": {
     "contentHash": "sha256:4c4508b1ca3904630ee81100b503648ec22228612132489d75c5ef54c0ac270c",
@@ -7036,8 +7036,8 @@
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/github-desktop/": {
-    "contentHash": "sha256:db1ae46d786ed25bbbc4fa182c654be053fc9bd479971f5e0d3be8ec6b53a7ac",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:45a557714eea9495b3f05f42dc38b37d437e9c3a911c8755e9bcad92c54e9b32",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/github-mcp-server/": {
     "contentHash": "sha256:0f6ab5aab6837ef05f66b2510d65701e3ee291817481b7c05f3238a35df472b0",
@@ -7096,8 +7096,8 @@
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/gitui/": {
-    "contentHash": "sha256:9104c558a90e03e8c670a332ecff10593d209edffdd11dee30241e152b1f6d74",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:7a959d38152b22c84a97c38986b8f5322f84c139cdc8aece7bc6d5be61291278",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/gitv/": {
     "contentHash": "sha256:9cfb413b35a83edc30c0988b26f0b66f03c4223dc798020c63a63002952c97b4",
@@ -7148,8 +7148,8 @@
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/go-mono-nerd-font/": {
-    "contentHash": "sha256:f3d081963402ed224729f22a63112d13e95d64ea7c18b84256a2f19d0a4b0804",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:4b8e3a43504c3f29522c74a9d456200aa0cebd5df2de0b2e30334e277335100f",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/go/": {
     "contentHash": "sha256:7392717797086ffbcce7994f4e7f21726fbc3f8aa2c1a0bf7f216fa11a8fc89b",
@@ -7196,8 +7196,8 @@
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/gojq/": {
-    "contentHash": "sha256:f182c5bc5c759fdb5cf43afe4696b2a6364fd77525d9399a226cd532c60a9e76",
-    "contentChangedAt": "2026-12-09T14:36:22Z"
+    "contentHash": "sha256:9b1474991962f05f3c9b7ff8f3f5744400519b6941126c16a5a495292dc85774",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/golangci-lint/": {
     "contentHash": "sha256:83a2dcef6bc43553876593eeef5ef1d67b5cc57e2e07acf933c0807d842a609f",
@@ -7232,8 +7232,8 @@
     "contentChangedAt": "2026-10-28T12:48:11Z"
   },
   "/install/google-hosts/": {
-    "contentHash": "sha256:b12edc29a2bf915e5b9c5e7d942206257ec5fb62d40dcfef1a84f66769e45835",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:5f788aff5c676a4c78f8c529b0e6cb613803ad0948ca6da7687882fe7095ae4d",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/google-indexing-script/": {
     "contentHash": "sha256:71166728784a7946ed7409824c8da2cd06cc201d4e3fe06ccb4ba8f0e2a6b7f4",
@@ -7264,8 +7264,8 @@
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/goreleaser/": {
-    "contentHash": "sha256:62d8e6968742e168fd2da1765f7ef997a83efa6dfa1bbf055c46c04f57b6ec71",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:a49f48842be9fa0aa46f81b3127ab69a9415f8c238955938772034818bd2a1a1",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/gosip/": {
     "contentHash": "sha256:91c80ab3a6d925c9321bb283ca383020a9a5c6be7be0e021a2437db00acad1ea",
@@ -7292,8 +7292,8 @@
     "contentChangedAt": "2026-12-02T07:07:12Z"
   },
   "/install/gotop/": {
-    "contentHash": "sha256:89e4066bcef45f6edaad18115ef274dfc0386aabc186e27be0ddbe307cc53b6d",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:df8b170190e834a7129c8f2f18774d58c6efeb6cd714c0738c0c9db3641b7865",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/gotty/": {
     "contentHash": "sha256:08580d6b8469345af8a5ea98357150cec942d3558cad166899bcfde0bebffdb6",
@@ -7312,8 +7312,8 @@
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/gping/": {
-    "contentHash": "sha256:aa8d1db2868996ca3a92cac1b5209edb88c36b02402a1e046bd335fb8f456ced",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:c0fa321863b29e1aa0cf2d8ebf423ccd622f1bf24ddb9ac711c4066961a91ef5",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/gpt_academic/": {
     "contentHash": "sha256:bdc161a307e8e748fabfa7ad96ffc4d3259e515e8b081f903ea22c106451697c",
@@ -7384,8 +7384,8 @@
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/groovy/": {
-    "contentHash": "sha256:fee6afefb30be7ebe15dbc46c09fc7ae1ae873276c5b1a880f53a7c1fc82313f",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:3d9ef016ca8f217bd2f1c56cf5febf8f2c5be3a33be7f9cddcdf18d4c6ad0eef",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/groovyserv/": {
     "contentHash": "sha256:8a87f83eeb8d6a10826c4a9eb054905f9589efdda9be0732282e34cd7a6ac311",
@@ -7448,8 +7448,8 @@
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/hack-nerd-font/": {
-    "contentHash": "sha256:e2796600c0a08c708bd4fe4996cdd55c94b95579507a25a96f6f590d66b1d727",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:261255cd4be738be7948606c1a58fc8fc2a38300828e2afb10bc5b963214749e",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/hackernews-tui/": {
     "contentHash": "sha256:c1da4793a8ad9ec83bf2bb622b70507d1285223d8c5fce1c8a29eff2e603e487",
@@ -7492,8 +7492,8 @@
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/harbor/": {
-    "contentHash": "sha256:cdca4d3bfa11cc99385ffd007c7fb7223dc644b289f4b0981bc2f554c8032bb3",
-    "contentChangedAt": "2026-12-09T07:42:26Z"
+    "contentHash": "sha256:2711ccaa7886f3c68feb4cd66d76b4f8221f2aae1067042027e9933cd2f4363b",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/harlequin/": {
     "contentHash": "sha256:a40ed3c862feb3ab67ab004e37c47831bd449803f535c6f9a788e9506e942756",
@@ -7564,8 +7564,8 @@
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/helix/": {
-    "contentHash": "sha256:ed82cbcbd201d8956629b1e474eda1dc7618db6f1252f56901f7445538b83e97",
-    "contentChangedAt": "2026-12-09T14:36:22Z"
+    "contentHash": "sha256:ec5426fd20d2de6be1d0af082c4edd6f06b0f25069c11cbb0ca86917ab258254",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/helm/": {
     "contentHash": "sha256:4a4dc3f5a0bb2c5e76ed88c5756b0c2ab59a744df1fbb2abea28c7060f21b651",
@@ -7588,8 +7588,8 @@
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/hermes-web-ui/": {
-    "contentHash": "sha256:deea9f36c4e1339f181343e727508a84461b2312f9c8cc8eb17b30f878f88080",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:c0cd85e6f9eef331d1c8d57f962f610c020a7fff6c22df311198abf5cbc4b0dc",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/hermes-webui/": {
     "contentHash": "sha256:c5ff8712abecbbedd50f0f21dfb9124c32e689d9e1559c4619fc2c3038708530",
@@ -7632,8 +7632,8 @@
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/hexyl/": {
-    "contentHash": "sha256:cd3be175e4f4be4f7963bca5fbf765ffd5ec0bfd4b64e0cd180cd770c12b0f18",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:5d08d9022eafc0df8c498fbb3445483dc9ca3f4e5b98989463f342818b23ea6d",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/hey/": {
     "contentHash": "sha256:c3deba7cb8767ee4330d627ee3e51d8dd1a0beb4e72eefb0db9042d66410b0bc",
@@ -7656,8 +7656,8 @@
     "contentChangedAt": "2026-12-09T14:36:22Z"
   },
   "/install/hindsight/": {
-    "contentHash": "sha256:1f8001074790bbf0d8274b4e6e72ef2a5885c502dfd0faeb1678a959c9890788",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:985768489ca9ed32de62f7e2e537dc86c99fb497dae2104476f2fe48a036865f",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/hint/": {
     "contentHash": "sha256:2d92eca2775e2ba50149f5712fd6231edc65704b1e50ec19de0f11c2f3ab7c24",
@@ -7700,8 +7700,8 @@
     "contentChangedAt": "2026-12-02T07:07:12Z"
   },
   "/install/homebrew-cask-fonts/": {
-    "contentHash": "sha256:02db441e4916bed255aa562edba9c944350fb08880464f457d44f8a4c271ae2b",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:3d9c7f9ae2d65f04a896b773f8704f8128cfdf7d5eb280df4f1fc6904dccc55a",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/horcrux/": {
     "contentHash": "sha256:38cc38530be0cf4f32f3043ac2c42d1c4ea53e0f5d207ce11bb3906d36160ee6",
@@ -7772,8 +7772,8 @@
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/httpx/": {
-    "contentHash": "sha256:b97c74db33bd21c55d7359139baa04c3a2f99dacc122c041ad1ec7d1333262f2",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:86ca953a4d6cc8ddcb9455514f2dc210032df1a732e04cc2ece9d05054d75959",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/httpyac/": {
     "contentHash": "sha256:74c46306a922a4226e77c178f14687f78d32d13ee9bfea1147db41dff5e40b86",
@@ -7828,12 +7828,12 @@
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/hyperfine/": {
-    "contentHash": "sha256:9ab708b95000f48c1a222c364ffe3883c264c5101a77cea87605f1b6e112397a",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:eba67af3ab05d538773654cbdd21a80a01db169c76cc8ae3ffe9b922ef18b008",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/hyperframes/": {
-    "contentHash": "sha256:18fcc294074258360f9c0fad968a983fa44d61d9275229d560b3b0567bc93bae",
-    "contentChangedAt": "2026-12-09T07:42:26Z"
+    "contentHash": "sha256:abc1030e4395af8e231da69df964e0981b43908a87374305216794a0260c2994",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/hzfind/": {
     "contentHash": "sha256:949ebb588fc029f3937e3c29559623d9856eda5549a67b3e73f6f48de2b7d003",
@@ -7852,8 +7852,8 @@
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/ibmcloud/": {
-    "contentHash": "sha256:76b1369dce1df9e8d2b607de23b8f4d1b61b01902237b4c6773c7181f675fa99",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:24e1bd73606309838562e89c6d567f40b1967fbf922a3b4853c41e93bae22382",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/ibmplexmono-nerd-font/": {
     "contentHash": "sha256:011780a7fb404d66ce124350ef992dfe376dea3a4de9caa6db3e99e8457f2c87",
@@ -7864,8 +7864,8 @@
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/icloudpd/": {
-    "contentHash": "sha256:e1f7c83124cb10a2fe453235af1476340e105cb943fba758aa966d41c0585236",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:cc50f8509d76377288c4efc2ec7a6234cc1ab280ee00b4f1e3a5fdecce438aba",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/iconv/": {
     "contentHash": "sha256:025e489bf8368749748a173e909a74fd5e1af753eff40c2d4bb78de585bd6231",
@@ -7888,8 +7888,8 @@
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/imgcat/": {
-    "contentHash": "sha256:841b1dffcc336452ba4f3d8810e05a1414d37dd6c6bfd1337d7f18410e3cf486",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:960b40aa632eb5afd437c36ba0664fc4f3699aa508ed248b05cf9ac6bc422ff3",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/imgp/": {
     "contentHash": "sha256:f739a062a65b67f33bc019042333cc67d847ce9833c3cf4964ed3b9f432e7c31",
@@ -7900,8 +7900,8 @@
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/impala/": {
-    "contentHash": "sha256:6b6361537e299f50885df38d348eabd575d60255a6fc10559a296075fc295e56",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:f3d11faf78f8445633fbbd4e16c8ed5c027c63b2d86d92019e19aefdc042b6bf",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/inconsolata-nerd-font/": {
     "contentHash": "sha256:accf762d17ee98101fe4c061b08b79cb6f243bd08d2a4ff3ce0f1f6f04d970c5",
@@ -7964,8 +7964,8 @@
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/iosevka-nerd-font/": {
-    "contentHash": "sha256:03e120a641dc43aa270c09f33506c26d2ef21d6a86758e61d0043da79e060569",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:862e9491a839d7dd9d95a88735c1b5b20ff8f5b303fb91fe0dfa9228fc52d1fa",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/iosevkaterm-nerd-font/": {
     "contentHash": "sha256:462160b2cfe0ddb04b0087feb41695a00871c128bcb9cfa9518d3023402a78e3",
@@ -7980,8 +7980,8 @@
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/iperf3/": {
-    "contentHash": "sha256:13970334401c5a973c47b4172a5d93712adfebfda1f5b84dcf787ede1b01b29c",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:172cbe97b93f7507383d009b7bf764f4a9eae196b2f5f1b4ac3b86707cd43412",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/ipfs/": {
     "contentHash": "sha256:af84c1903ea4c6f0813ad93e8054df15be0ff99607bac41214284c1cd03b0342",
@@ -8028,8 +8028,8 @@
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/iterm2/": {
-    "contentHash": "sha256:32572b7ef9044b2c1bf866de489a218bbef18b2da82d1aa50d7ea19726026ec3",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:f89868f32b819a36595ff222ed647029e2f29d1990b4bf0f3955dfc8d0761ea8",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/jake/": {
     "contentHash": "sha256:3238d616fae712f033b556e6cf667d87e7e7b2b61ea5885ddd9e0ffd42957478",
@@ -8084,12 +8084,12 @@
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/jenv/": {
-    "contentHash": "sha256:3cc4a0b0f87d0a1353aadaadb3795a8bee80eddc06e8257ebae355800110bfd1",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:ecc4570faea0619a9dfacbe82ecdaf0e63cae05481b4873704458e4206f17d96",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/jetbrainsmono-nerd-font/": {
-    "contentHash": "sha256:ec85b36c1dd5110f604a439801bd5108b5f08ed43a4db5de8883158da18109a4",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:37238014dcc33858cabb3963b9fea7c3a814b20deb86666d337adad8b9ea1813",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/jfrog/": {
     "contentHash": "sha256:10d6693db30d6fa3cc361b5c04031472615d86967aeb9aaaec93de0e322f0d19",
@@ -8128,8 +8128,8 @@
     "contentChangedAt": "2026-12-02T07:07:12Z"
   },
   "/install/jless/": {
-    "contentHash": "sha256:c00a2f1ae7dc2e42b097858fa5cdbba592ccc83e3624eb60722e2868e6f032f4",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:6e852e686a79fa79b4178ae3468ea97dd4597db97d45bd3b45440827370ea4a6",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/jlink/": {
     "contentHash": "sha256:48c5b87fb79de986d756bcc0ff18928c44627b76010576b52d025f25b25bae15",
@@ -8168,8 +8168,8 @@
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/jqp/": {
-    "contentHash": "sha256:dd59b5a4f8828371782927d9181983c3c5694ff2a5de1782c9d9181de8298eb6",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:d7f50b29fbacb9e99906c4d706cf6232920df299cc0b5d8b31bc9d9ca6ce12e6",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/jreleaser/": {
     "contentHash": "sha256:4fa1812016b0c7d27f3eac2ef78e99f8b454bab9b2d1f18985d7026f60d10916",
@@ -8208,8 +8208,8 @@
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/junie/": {
-    "contentHash": "sha256:95196efbfff9b24a1f78bcfcea9cef3e29efc589f252e5151350e26fa0f822e3",
-    "contentChangedAt": "2026-12-02T07:07:12Z"
+    "contentHash": "sha256:c9427e611ea26adbaa108dfaca7696440da1a78296f518516827ffd9570589f6",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/jupyterlab/": {
     "contentHash": "sha256:9ae21d13d82733161d5526e06e93faac34f83ba77ff3e37e1964f260f8b09e23",
@@ -8324,8 +8324,8 @@
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/kconf/": {
-    "contentHash": "sha256:5fc4f5b9fdfd596167a975cffc2f9b78b045dbdb01ecfc5574bdccf0e3f872f6",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:bccca64921c8b72d200e2a470d19143b1549b3945edef2432f9eb8a01dc07234",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/kctx/": {
     "contentHash": "sha256:8de54a799f9277926c660375b6c144997221463fcb07914b85e1d3e3de1ae482",
@@ -8372,8 +8372,8 @@
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/killport/": {
-    "contentHash": "sha256:a566e0cc77d711f3234a62b2126e802f9e39f6c153c4c77f8d1cca21df92f4d0",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:1100e39501eb3c799a87ef28683eba81466a409f2f80745b93979e04a5653602",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/kimi-cli/": {
     "contentHash": "sha256:ec99b05a24c2577d7fcb8086d829a52e91d8b525763dee9010991f8e1c590f50",
@@ -8444,8 +8444,8 @@
     "contentChangedAt": "2026-10-28T12:48:11Z"
   },
   "/install/koocli/": {
-    "contentHash": "sha256:349b65675d5aadbbc8adbe17ecb6d560738d350d3b9cad9ffb62bdee8c7a51fb",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:ba00cd577e7f71aeb5b312a1af8abb3e4665aab90fdeda13f685d55b6ac803fa",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/kopia/": {
     "contentHash": "sha256:ce13b11ea21e3c428ce991804216de988f5408797c5b41b8275845c5788296a2",
@@ -8548,8 +8548,8 @@
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/kubeconform/": {
-    "contentHash": "sha256:b6273eb8126f5d92938fb321fab8c1d25e4a05ddc6ee1cd46bb23b62d653c83c",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:b2eacadc9a66e9872f4e8bae29a1a41e7edf4ea126d1d3e82ed0c0872f7aee5f",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/kubectl-ai/": {
     "contentHash": "sha256:9258aad74a1a0004d96d9a2b8baf305cf7cd225be863da0acdd567b37e2236a7",
@@ -8640,8 +8640,8 @@
     "contentChangedAt": "2026-12-02T07:07:12Z"
   },
   "/install/kustomize/": {
-    "contentHash": "sha256:b600b7ee222f39278efab313e2d8cc3e8e7be67c04e0c43947e6aafb01ca8a31",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:56be1173ba38161561ea12ee6c0e054ca65d2b5b1ea736ee54560a9044313a4c",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/kuttl/": {
     "contentHash": "sha256:8477f8258276f3e653da89e6a33a1570d945d37619d519a4353a13af3cb5305d",
@@ -8736,8 +8736,8 @@
     "contentChangedAt": "2026-12-09T07:42:26Z"
   },
   "/install/lazyjournal/": {
-    "contentHash": "sha256:c9bce746b10ddd69d9fb259c5799f21348788cef1ab365ad29e2ba0ab30c7b33",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:c3431b411ae4c7f8c2c06b2c8a69ff07d8e80670c9228e5cf617e9f43c56b6dd",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/lazykiq/": {
     "contentHash": "sha256:baa80525d8fa61afb8434f25d80c9db9f04952e51aa0e6c5f46f23d70178ba3f",
@@ -8880,16 +8880,16 @@
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/lightweight-charts/": {
-    "contentHash": "sha256:7204da7d3e4b8cc837ac110d697e310928fb4c48e3493b4482f34337be01232a",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:f2d08dc8bf28282287ec4002a786c7e0572aad28342fd8a90f1f91ba31b665a0",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/lilex-nerd-font/": {
     "contentHash": "sha256:598bd813a429d5cb085c17f786f19536ae31a836f1e070f5a682d81174229861",
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/lima/": {
-    "contentHash": "sha256:d75ff31687d4d5ec69ec0bdcf2513afda53d5bb7c505d4cb8ca88bc4f3baf1ae",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:8a9577afa97ec4723325a2f45efa5fb78b144c8183ded447213c20489737da8d",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/linglong-pica/": {
     "contentHash": "sha256:997e1760e873c08245b2eb68b82dccba2be11f7fed96bbc42ffb8bed7c2e548e",
@@ -8988,8 +8988,8 @@
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/llm/": {
-    "contentHash": "sha256:e43b00fada8ac01fe947db3e2bebdedd40a224b350a9f7e73b311ce6dc58b036",
-    "contentChangedAt": "2026-12-09T07:42:26Z"
+    "contentHash": "sha256:b31c03b48f33515a3211c61960f2f867f100954de7681b17567d393c16895f06",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/llm2clip/": {
     "contentHash": "sha256:2ef68f3851f71b3792f7d99096366ae2b0b44c09d83418ad20a40b434e9da982",
@@ -9020,8 +9020,8 @@
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/localai/": {
-    "contentHash": "sha256:eb0e835bc2a09056974a23628b2202d94b7032dfbf49169d5fb2d5cb8d114a63",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:cc7a1de1743832e93fabc92b0f3a868da3ae3667e462f68111b4831f159f8de7",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/localtunnel/": {
     "contentHash": "sha256:c3bb18e8184bbc988007b0d2fc48112024df71a445d22419db1d4d2f8c81b45d",
@@ -9084,8 +9084,8 @@
     "contentChangedAt": "2026-12-09T14:36:22Z"
   },
   "/install/luarocks/": {
-    "contentHash": "sha256:fc74c0b8cf2ab61f4f4cf03889a599d31a1a4326bd5c30bc57588ae1566c3268",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:6dca7f4ebf883165a13d6c6598a6711bb1159f91123b91481ca327f032f5a6d3",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/lue/": {
     "contentHash": "sha256:ffc257cecae3636990e402c6782067c5370f48b1317f0fe5dabad3976810f99f",
@@ -9096,16 +9096,16 @@
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/lutris/": {
-    "contentHash": "sha256:ff81d87532fd4d43c5306cffdd94df8cfcaec9dde7b48e1b1326dd9b4c3f3f64",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:5cca6883f7a117daa1a5a51b813e395f2881cd364e11ab75e5639996b43da489",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/lychee/": {
     "contentHash": "sha256:06167a0dddc3800a86e7cb689525252d09fe4493549f47ab2a1dc3f291995056",
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/lynis/": {
-    "contentHash": "sha256:df4a561de63973a7a2d420144d54f82d8e3ab62a76605f2c48a6867bf3453a1a",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:bd847404c40665f52e530ad90f5b5edcf34526864581f11ad0689b270da76ad3",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/lynx-cli/": {
     "contentHash": "sha256:186058a5c1fff1b764c2d097897582b3e682dcaae5af9a22b213dfebb0b1f443",
@@ -9148,8 +9148,8 @@
     "contentChangedAt": "2026-12-09T14:36:22Z"
   },
   "/install/macports/": {
-    "contentHash": "sha256:6a6b5b40dfed5712f3f8d4b0cb6d62fee90a5f5627059dfa5688c893235bb2c4",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:749f86229d685473d536941d477107f76ed9c7d81273409426ecc53502d7a8f5",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/macvision/": {
     "contentHash": "sha256:16afc3ea39d90f893d02b161ce7b637bdac5da635e3124a7d68ff3d0d95ef21f",
@@ -9164,8 +9164,8 @@
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/magick/": {
-    "contentHash": "sha256:0befad8e79388cae0c1d54041e0cd92a3ed5e6b5a07760ecda9dcc900068d87b",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:cb331ea6a5295e86691405f6a2b439d38e15a0b8ca4db7af7ada2b2cfb1dede5",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/magika/": {
     "contentHash": "sha256:65fbe9f4f4c99d9a7e6d5307d80277d2188eeeb539ab6a768dccb88e2149c1a6",
@@ -9188,16 +9188,16 @@
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/manly/": {
-    "contentHash": "sha256:c429208bf6d33d16c545656d420e747f0377a48d6ae489a3c8bebb86f1c35f7d",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:c1986ab5376aa555008cf7c75d86e42055fa7d72c29129281a4dc928060d6fda",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/many-ai-cli/": {
     "contentHash": "sha256:db6bdd4e7c0c7974c43d6a250b1e70f8d3142b8094357dd03a0bfff1a3a6a38f",
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/mapscii/": {
-    "contentHash": "sha256:5a2ed43b8b621a55c629c2adf464d6438f7b6e1bec8fb9586a23f6ed874fedb1",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:9b30af92ad655e59af725ae1eca0f2a8a748d0bb6e987419c8440d57c10b9f0d",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/marchat/": {
     "contentHash": "sha256:34dc9f03b057167974b4585a9618525025f19a724d3e7689fb9439737872a540",
@@ -9236,8 +9236,8 @@
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/marp-cli/": {
-    "contentHash": "sha256:db65454e999693ba8893b5794beaca2ce8ab755fb52788fb08acc669f2d209e1",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:26269bfd39d333a71a2c1c4b1dcaf1fd56faf4d6810afa2b91a1a8060955905d",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/martianmono-nerd-font/": {
     "contentHash": "sha256:dd5bb744a1f873b80e0a683e9b61ad308c3cc328fc35ac9e171470032ec674bf",
@@ -9288,8 +9288,8 @@
     "contentChangedAt": "2026-12-09T07:42:26Z"
   },
   "/install/mcp-cli/": {
-    "contentHash": "sha256:a3760f671f8c3bb3eab2dd720a0d85916c122413c85905a0879a346dd7b6ee04",
-    "contentChangedAt": "2026-12-09T07:42:26Z"
+    "contentHash": "sha256:73dbc6489ab883fff59438d18fa36f58b754b0f6cf8a8e4b01670f0dd252926c",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/mcp-client-cli/": {
     "contentHash": "sha256:817b9734a0d6e41e8905dcee5124de6ed25e44127cde275fb34eaba967776d3a",
@@ -9396,8 +9396,8 @@
     "contentChangedAt": "2026-12-09T07:42:26Z"
   },
   "/install/meslo-nerd-font/": {
-    "contentHash": "sha256:691c22d78749cbe844f4f10b2f695ed37eec5c2d872f0432efa562e4f0542c57",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:d16d39e57b2f9e36a31efdc290489c8170df78b192b9db73f30fb4b53042b652",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/meson/": {
     "contentHash": "sha256:81524eb0c010bde6b9d3b2a377aaaa0f3ab40ff5b8ef9f851d65a39780ead6ee",
@@ -9436,8 +9436,8 @@
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/midnight-commander/": {
-    "contentHash": "sha256:96d6f4cc759651b27a5e42b099583f1f504ee9f5858c2d1eea09d2155a0a07b5",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:e16aaf765a24900bdf0bfcf49072dc00087def1703e0c0a96420cac0285c08a6",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/migrate/": {
     "contentHash": "sha256:f7970480ad44841724d22f243f63c51001f29103ce21ce7312e3703a4909c827",
@@ -9464,8 +9464,8 @@
     "contentChangedAt": "2026-12-09T14:36:22Z"
   },
   "/install/miniflux/": {
-    "contentHash": "sha256:81488d950372efb3c5757302c028d6217cb84ba656745e167d00ad66eb69d220",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:a53d3ff0fd0c7d1523fd5c5d367142cd57f675fc1ef3ceb873a792f85d167d73",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/minify/": {
     "contentHash": "sha256:45ba8efd8e55e885277fd8aaf2a4c77a5f54ca64f21076fc4f4e4dc537c7bd2d",
@@ -9500,12 +9500,12 @@
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/mitmproxy/": {
-    "contentHash": "sha256:f00f0a5f8c43b48de771f6f812309ba7808a48d3d512860b4e729c03fe1a3f94",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:346445f1a4db43d23716876c7c55ad024abe9252e4512ef25ae143d290411c9e",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/mkcert/": {
-    "contentHash": "sha256:d00a3e3c2576f90a0436f634d90c8cdaa69497e5b86d60239263abcf3e1961be",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:39bc1e61e83895e9974f8645267dc58e5112f65bb4fc85cb6bcb221ad1db375b",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/mkdocs/": {
     "contentHash": "sha256:26293c1fdf5e817c5977b1c11382aed4387e26b2c28d0fff7eec39e78c30bc16",
@@ -9540,16 +9540,16 @@
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/mole/": {
-    "contentHash": "sha256:d54444d5efc68cee2df7e9dad0024de499577d16ef24561e17b743ddb816c815",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:5ec5797df26a89f072d7f1d4bd61deafc72cabc5ca01d92f8ec3883b10bd2faf",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/moltbot/": {
     "contentHash": "sha256:fb694e49852d122dd524b64a78402f2bf327ab0d1def079f96eca9b2e8217889",
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/monaspace-nerd-font/": {
-    "contentHash": "sha256:1ce0602443c2058641a61b90b5761ed0fc6eddcaf5154e348e0ce1cab50a7cbf",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:ca2d675a209ba0f32bd7cb485d7b242ff42e47e5c34dd6fc89af0a77eb301088",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/moneyprinterturbo/": {
     "contentHash": "sha256:eead60de1ef900532f14be81a01b99b6c663db809d85bd12329142319e96a04a",
@@ -9576,8 +9576,8 @@
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/monocraft-nerd-font/": {
-    "contentHash": "sha256:177a31f449953ed273aa5d64cb1086c154f51c36cb58bde50ae88bf9a8b1acd2",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:fc3e7c2388e258b53d72633add4267dcdd8142244a7c8eaa2caf2a4ac5094055",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/monofur-nerd-font/": {
     "contentHash": "sha256:89241f52d2a7cc8916ed3c176b42578e425dc70369153aa1842872f6e5886df6",
@@ -9656,8 +9656,8 @@
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/mssql-cli/": {
-    "contentHash": "sha256:2b1ba76c1dcc56cf4918d1e6b3563c97463ef7f6729e64c0a463b984e58f9de1",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:c0b927eac7f72536e9825b37326ca9215ebbb461c3e84732da25ec11b854cb75",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/msys2/": {
     "contentHash": "sha256:62afc29965689c02743239444f97520725e97ce7c4deed2344bab52960840fb4",
@@ -9820,8 +9820,8 @@
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/nerdfontssymbolsonly-nerd-font/": {
-    "contentHash": "sha256:abf48be0fbd02e98a98ae0c8b1a702e340033d39fdea3366bfa89a7bcf58e8f2",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:f6122f5ee9e754d99a2a50d4e3cb7bf2c6d514c3cbfa32f616ea6dcb84527d7d",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/nerdlog/": {
     "contentHash": "sha256:e990043d6452c9ce49f88d5899be41f9af6740c124b63e70907bdfbe4eea05ca",
@@ -9896,8 +9896,8 @@
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/ngrok/": {
-    "contentHash": "sha256:aedbe5dc3aff54b8aa7baa39324baefe6b771f4d0af9e3928a5adfbf8426b35d",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:338ef92a9f54c9a2daaba1069adf972bfb97003a076fd571c143409f700e1b75",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/ngxtop/": {
     "contentHash": "sha256:e0f1f55fd684fe3208053b3487deae202d7265b7af336d5390170612a46bacc1",
@@ -9976,8 +9976,8 @@
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/nono/": {
-    "contentHash": "sha256:4bf21871272a0b0e4beb17d52ca51ca261f5fadc76760285688fa3cf5983e04e",
-    "contentChangedAt": "2026-12-09T07:42:26Z"
+    "contentHash": "sha256:fa04d2c63a0ef72749ae9389d62887873787fa1ca13afd492663c76f1fa454e3",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/norwegianblue/": {
     "contentHash": "sha256:0a644fd146bbb2692593bf9e9fd85d9767eb3dd2fdb9116bd26c9d57849a7544",
@@ -10016,16 +10016,16 @@
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/nushell/": {
-    "contentHash": "sha256:a568f4da09689a6a6f5e21a86c3e14fe6249e647293927a6c04d0db90daac021",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:f09a63673b1ee20411823659ea8570e994b3f9d9a8315ad55b2ad410785bc279",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/nv-monitor/": {
     "contentHash": "sha256:1e937c805c9e53fa6945d0f2de7d9daffa62af4c1e70fd7f641bb8810a5f106e",
     "contentChangedAt": "2026-10-28T12:48:11Z"
   },
   "/install/nvidia-container-toolkit/": {
-    "contentHash": "sha256:619be2ebbae28b08b4cd1f299b3f412f41dc5f2d54d9a74c980d9713db016787",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:0f1ebb70e88631ad9875a3efa6a4514d30560a2de1b2315367d22ca779ad0633",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/nvim/": {
     "contentHash": "sha256:7b27e3cc4a22fc7c316edf210ecabb0fed365b4985a77c3c1c50c0f45274b8bd",
@@ -10060,8 +10060,8 @@
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/obsidian-cli/": {
-    "contentHash": "sha256:f247728d7eff20cc474808787502e5ef1f081b2b1f50f81a90ff2def90e05702",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:5a6a480e03429b985c299469052a307f7d6256bea1cc68bb963d995c22f900b8",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/obsidian-mind/": {
     "contentHash": "sha256:d9731f0cd2ede4154161281a55112a7756cfe65945ea971403f105401aa779f1",
@@ -10080,8 +10080,8 @@
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/ocrmypdf/": {
-    "contentHash": "sha256:2577311e3942ca81610c0f00d608afd6d340eb1f42e3f6c100d80fea040eddf7",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:5f65c1f1fe6c6010d2660ea2670b46e3e21b655fe1ead97f05fb5dfb616daa34",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/octocov/": {
     "contentHash": "sha256:d55ac0cc15ed7173f1445fb66cae87572f75a04f52a921f7d46e71006d4d3337",
@@ -10112,24 +10112,24 @@
     "contentChangedAt": "2026-12-09T07:42:26Z"
   },
   "/install/oh-my-fish/": {
-    "contentHash": "sha256:bf8c476896b7d2e30d1c6000124ca3d9dfe67801837c8e8e72576221c7e34672",
-    "contentChangedAt": "2026-12-09T07:42:26Z"
+    "contentHash": "sha256:3b60c51c268330877615712a725e918fcf50e977a3b7a19e15c8a466b9ab2de2",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/oh-my-openagent/": {
     "contentHash": "sha256:c5d40fbf56d475d5f9c79f63ec8f41825f4b15473f97caa583810f25137f5065",
     "contentChangedAt": "2026-10-28T12:48:11Z"
   },
   "/install/oh-my-pi/": {
-    "contentHash": "sha256:b2cbb636b6f79c36db573516813548f7d2c60538d7f72584aa443e921ecfb2cc",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:f5262aa69d844d7411e4b99febabfeca5344de05056d4cd13e2db980af6deef5",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/oh-my-posh/": {
-    "contentHash": "sha256:2e1402bfc90e67b190a7d25722bd9fc38b7bf8b58d7b39a99c092c3d441ccb3e",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:9f4d0f866cb1901a691d14e99f531e38d19d004cddc9a5dbd97bc191249eacdf",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/oh-my-zsh/": {
-    "contentHash": "sha256:65c64f004077f52bbed3a6d4321ce001c114e86be62796aad102f3b3493937b9",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:a1a3e1440faff9eb07aac6b257a0b089cab44aed118a42838bc27e1e08b1a4af",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/oha/": {
     "contentHash": "sha256:11eff86f3bd91c6dcfcb13d6319afd215b81d92f2a34f2a558e8d293ab1dd27d",
@@ -10168,8 +10168,8 @@
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/onedrive-cli/": {
-    "contentHash": "sha256:9ad927a67e80c72e5198b48281209de97a69516f1a0484d1241375414dba5d98",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:1835a480385e19e306c4e09379de492cd180c16eb2ea260efafb4e97bcbce472",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/onefetch/": {
     "contentHash": "sha256:2fc7c64e79a801ebffab49c440fbdc382532e8bb136bd11373da39d0aaad529b",
@@ -10184,16 +10184,16 @@
     "contentChangedAt": "2026-10-28T12:48:11Z"
   },
   "/install/open-design/": {
-    "contentHash": "sha256:b985ae4dc0aebe6702ba066aef510d736335b010e3b3d847a69d90cb42b78714",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:a96de8ef7a0534f78d2e4fef5a6a0fba1036723981e8cbb865ba05868ec2159e",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/open-interpreter/": {
     "contentHash": "sha256:526007d6742bfa2aea2de47e05b4ec39c70ece272b1237d463c280b36f6052d0",
     "contentChangedAt": "2026-12-09T07:42:26Z"
   },
   "/install/open-notebook/": {
-    "contentHash": "sha256:3dc3a944481af26c0c43afe115414922de846fc4246c4c7e3dc28dc4fda48fbc",
-    "contentChangedAt": "2026-12-02T07:07:12Z"
+    "contentHash": "sha256:8ae23f25aaf230d632558bb02cafccff9531349393b13c1b27494aed383aa322",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/open-webui/": {
     "contentHash": "sha256:07833760af6be57c6c1a58226d407ad5f60cf0ff57d3ff7b554eeadb5385dded",
@@ -10236,8 +10236,8 @@
     "contentChangedAt": "2026-10-28T12:48:11Z"
   },
   "/install/opencli/": {
-    "contentHash": "sha256:492e17635a0c260494e87118b1908a40d1c4cfc3d0c25bd2abd35805b4248fa0",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:d1532837a1566fec4f7f0b2f2c9dfecbcbbca84e2e38be85fbc3820ff5eee133",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/opencode-anthropic-login-via-cli/": {
     "contentHash": "sha256:b5449a9b9252f72fa9d3a502f7c48fd9bb618192f32058982fb40f3c9a8c08c1",
@@ -10296,8 +10296,8 @@
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/opera/": {
-    "contentHash": "sha256:8cc3ead1c904280fb7bc97d875821085789f4aa43a8a47b4b455e17e4d350b3b",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:e7f4e72c15f31a2fe55dcb2e2e39b6688e89b57e00f74a1889d09d9b04a3c2e7",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/operator-sdk/": {
     "contentHash": "sha256:640f629294ed799619c332deda3837db8f38b0726302d44c455f78e69166537a",
@@ -10312,8 +10312,8 @@
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/orbstack/": {
-    "contentHash": "sha256:eb8f9f344c19a173ff11cb93e1cbba670b36dfb148003f234ab175ca503e0683",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:4a4f0bf8c28ae10eee8d45ae28a7c321475cda4e7ecad17f585f3ecf07fb0631",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/orca/": {
     "contentHash": "sha256:1f011b1f3027b7ef9d16e039f8e228e36baa952c1558ddd75e578498e4da00a7",
@@ -10376,16 +10376,16 @@
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/ovhcli/": {
-    "contentHash": "sha256:fa48b5aec4e459bed407d875bea8e0dea4e4a7c454894a37e7219c02fd5de9a0",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:8f2e47868f00f0b53903f96c27cd159286c4a4c38dde4d89a32fa9b87591e486",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/ox/": {
     "contentHash": "sha256:83831a52cd9cd8e7e720a7ce54aa157ff35c4297eb19dd0af0d0ac5d1160aefa",
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/oxigraph/": {
-    "contentHash": "sha256:f82dc7486e5bed391e13bef18a753fc34f3c870832b9a5041a392d32318c6a3e",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:be87940527837284f3afa1caace83d326bcf75e04afb9dbf97f415633cca4ac6",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/oxker/": {
     "contentHash": "sha256:b59d8073c06f0b1c32a29b28d2def230b6f734fbd28fe626da94cc9d0a643121",
@@ -10416,8 +10416,8 @@
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/pacman/": {
-    "contentHash": "sha256:83e92d0ec46e77de0ae1ea7eeead9f87e5a4d9a920df5a89164f33f1aa6246e0",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:e9a49cecbd52c8a40d4f60a448351be4b2cf6dd13a1c1df256d91fa94484f08b",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/pacsea/": {
     "contentHash": "sha256:e8cae0292e82ff0642a61179a173b94cba0e4f0cb9599d0bca9e593201328996",
@@ -10508,8 +10508,8 @@
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/pdfcpu/": {
-    "contentHash": "sha256:9b47df3ed6f8b3a0c86979e4417e63a0a008d8bf809c8d34cc320f6f25f61981",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:b31e34e024c9a966664c6b92edfde87dea0dc9bbacce5f546d98d3a7a8a26309",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/pdfmathtranslate/": {
     "contentHash": "sha256:6e6ef485e85db2c8d6332e389563c031260fa7cd6b06371094b464df989a3807",
@@ -10620,8 +10620,8 @@
     "contentChangedAt": "2026-10-28T12:48:11Z"
   },
   "/install/pipx/": {
-    "contentHash": "sha256:2be1d63cfdb586e7789801352b7ee1bc2311c70272a95249381288255a9844bf",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:3bab6cece65cc03334f4d04a459fb166be86d132270ef08ae97df0c7962ddbda",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/pixel2motion/": {
     "contentHash": "sha256:38e6e23c3f100fe4c24b534d7ac36bfaa898d49ba3f9c879b04c379a2179c1b4",
@@ -10732,8 +10732,8 @@
     "contentChangedAt": "2026-10-28T12:48:11Z"
   },
   "/install/ponytail/": {
-    "contentHash": "sha256:bc1bf4ea67ff01a2baf7c43869e59c09694116720c578961d04eba6b7f9d2e9d",
-    "contentChangedAt": "2026-12-09T07:42:26Z"
+    "contentHash": "sha256:0683d7708a8c179a0a904f90af3d1766d4908c5e9b8fe7a8f51e953c391dcaa4",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/pop/": {
     "contentHash": "sha256:b0ef1095deb96a36391da0ab19343de7785fc1a1ced26b658605aa7c3016e51a",
@@ -10768,8 +10768,8 @@
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/powerline-go/": {
-    "contentHash": "sha256:168cf75538825e8cbb135cac7534c8b3773750b7cbd561f3c072d3d54f931484",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:a49cdbf6e7ad0d9b56e59ffc9a09445a55c5fdd2be59b3b8abb2032ba13379d2",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/powersession/": {
     "contentHash": "sha256:1e210008a79859280066a7d4dfc89779d4305b16f8674172cb8b6d6216d6d399",
@@ -10832,8 +10832,8 @@
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/proot/": {
-    "contentHash": "sha256:d7a388546b602af5d0640f1981ea1235c00931f88beffa8abea8e70a18993131",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:1629439f1e0e2eefe244ff88b6138199cd43d6392d41e1be9c4f74caac121483",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/prospector/": {
     "contentHash": "sha256:6df436cf0aaccae986cd38d9c554b0f4f6ba4725444e4081f883c3cf4343ffdc",
@@ -10872,8 +10872,8 @@
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/pueue/": {
-    "contentHash": "sha256:fd7150fd3e4b9b7d4cd4216e05022771918e7286734ac3c10ecb2f356e0b5cd8",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:2b46306db7162a64b286136bb3d49c6e2407b4b7ac2f00817392704c7cce8c13",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/puffin/": {
     "contentHash": "sha256:92f5bbfdbac6954f41e38e45e2fc97a7c08b20c436a6b134ca7efa2d8768a557",
@@ -10912,24 +10912,24 @@
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/py-spy/": {
-    "contentHash": "sha256:11b1d0177690fbbedbe4fd1880e9b5616631108686084deffd65f27daf32b172",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:078f63a0ffc4e60af81e38ff1bc42b6196e3e61013436d78320660ac9309150e",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/pycairo/": {
-    "contentHash": "sha256:8b343eda71ea92fb9dd5cd071ed6bc6c08eb27024be18fe44adc05782402e81c",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:e2dffbb7b692fe0e85240d8ec48a9c55589b9718cb8ed36b728eb1d05e74211f",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/pyenv/": {
     "contentHash": "sha256:47257a6b51102138c4a81b01802ad333816749957805ed898fe687bf29e0a742",
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/pygments/": {
-    "contentHash": "sha256:dfcd480c314c763bd07e1f4c286b7383a8e3a5f2744ccc0aebb4d2bc4346424e",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:5cf6f8936795f4e2655a8653453431519ec0f4eb912ba44d544fa6aab68e28d1",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/pyinfra/": {
-    "contentHash": "sha256:ed41c25e5bd9c242ee1b70baacc5aecf1a1cb4ca8f5140744e5cf694ce220d4c",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:ecceeea6f3b92c8d45433e4a969ee57576539313889fd9654b6904e6f3f9a166",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/pylint/": {
     "contentHash": "sha256:306c7c45eb1e87dd4cbc03c90ee126f372b73ea4bfe9d9df8e122159e3117b50",
@@ -11092,12 +11092,12 @@
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/ranger/": {
-    "contentHash": "sha256:a816082bab496c4a651b96de257e4083292a288682770da061cc0699c1ca5dda",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:686faa56ae667022a725c36c978271cc859a0d2a2b7153f2ec94f62443bbe184",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/raspberry-pi-imager/": {
-    "contentHash": "sha256:dc79cc11d8a336519a61b314c10d76bfaa42b7f2efd56c9d014b35ec82cb6355",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:547a62bcce5c06036531bff476fe38ae21689396d437e19e97ea611f57e02ead",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/rasti/": {
     "contentHash": "sha256:6fc436b3b29ed955889876d4e6574bd5ad2f5dfed7a2ed343d991cad3fb94c2f",
@@ -11108,16 +11108,16 @@
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/rbenv/": {
-    "contentHash": "sha256:955a933f6290374cb5b834789fbaf4afca547528679ae5c5f33ff705a2f5d795",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:6bc007fae243c23cd4a821b66f273bed20afd99aeb30a3ac34937d02c2c3065d",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/rclone/": {
-    "contentHash": "sha256:5f8344499fe53770c98be1cf16c024c942a8680a6764b04f5e263ea1f2c745f1",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:ad7637eac92d4eff227b14d5f680a74f74496c095170113646a2982f4d08918c",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/rea/": {
-    "contentHash": "sha256:aa17bc1938e030fd6972b9683696a58ae4e6fd19a91f021d5a29335e52e2a8ff",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:4b38cecd2c7d89e9013dc58ff7d66c10cfdb821e19a53571b33e5f24ffd4d356",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/readability-cli/": {
     "contentHash": "sha256:a7ecc1195d294d03af13984e9185d7a51aaa12dbb9657ee5e063c617bc2b8ab9",
@@ -11148,8 +11148,8 @@
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/redis-commander/": {
-    "contentHash": "sha256:cbb648ba1b74ae3fc890ed75e9b0561048bdb6d184b0c0ae766b568db7d286d5",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:d3b236f9576c0c6973f0af4fb241d926dcad9c39591c285759c0725e37901b2f",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/redis/": {
     "contentHash": "sha256:ff94cd9aa81e5dae4484662ccd4f1b11e1926caf7c4e85518172dc55cd1de4e8",
@@ -11340,8 +11340,8 @@
     "contentChangedAt": "2026-10-28T12:48:11Z"
   },
   "/install/rustfs/": {
-    "contentHash": "sha256:003bebc497d2e9820bd5209dc964d2e3e0e2c4366a25ceb7fbc16dd63eac8877",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:e02f5075b7dbe4f8f166f47cfa889bc18c0e890f06406a73ae60ddba81adeb79",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/rusticon/": {
     "contentHash": "sha256:52b23cd854e6c5456fade729275b8a1b8aba9bced1f4189f47cddfd27f346c73",
@@ -11360,8 +11360,8 @@
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/rustscan/": {
-    "contentHash": "sha256:b1f76b81711810c32c1cbdd52cb7a26b50bceceb89b3563128a3f19f942251cc",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:8265ce0e5a87ee81f117abac7912674946963e63bf4cdde9bc8b569828da80c6",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/rustup/": {
     "contentHash": "sha256:57727e8fb3f49a6788c3eeb47884ca3611b0a7bc275953abb8390f7893dd7a17",
@@ -11432,8 +11432,8 @@
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/sc-im/": {
-    "contentHash": "sha256:b3e345cb8e3365568be765b9d1db16a080487b39dacccb27b0affbde2cf0bcf2",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:7f8c001253e2712af865570756a852038556e9740cd3dbd7cf30e83ef4389547",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/scala_cli/": {
     "contentHash": "sha256:1dc7103fbd4cfd95312fb41bf87e47a9a91cccecb02d77814e224a1f28395958",
@@ -11448,8 +11448,8 @@
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/scapy/": {
-    "contentHash": "sha256:94dad303d01b10315b0d1fc7f3f77a5a5a00aa47ae9596b935cbb6f40d7678be",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:90a30855f49fbc7b514627648586920e68068b11d4d9363c4c36f41d65da3366",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/scc/": {
     "contentHash": "sha256:3ce96a1dfcba5ba5931c4a4b8e0e01c4f2010bf8da4242897b2cdc0983ee0001",
@@ -11524,8 +11524,8 @@
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/seelen-ui/": {
-    "contentHash": "sha256:075b00e994a4a6a4d0eb49e568286267d3f138840f5f7b6cf4618954eefccba2",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:09aac83f6f81d00c0ed5cc4fa6b1aaeb979b455d896fea24760a3b51dfd2e153",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/semantic-release/": {
     "contentHash": "sha256:28cb5b2e162e715fa8d927a0b8e0430a5e177999d00c963d66e7381e2b39ad64",
@@ -11576,8 +11576,8 @@
     "contentChangedAt": "2026-12-09T07:42:26Z"
   },
   "/install/shadowsocks-rust/": {
-    "contentHash": "sha256:e569c62240953a74c7e17284bd7cbd21bec094c1cdd58a037f257b73da461641",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:8a2d5a458de1a0c6b33f962ae5f0e6e851831850acbaddd5c04627194cd144d4",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/shared-mime-info/": {
     "contentHash": "sha256:306d3a74f70fe759c7d92011effd8f50215b686705b49b65685fe3742f606329",
@@ -11620,8 +11620,8 @@
     "contentChangedAt": "2026-12-09T14:36:22Z"
   },
   "/install/shfmt/": {
-    "contentHash": "sha256:09493025454fbe0db7584bdfea08df35ba175f97be4d1862135f97138c890f28",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:75a939a4e538ca98cfec155a06a527a41e9fece912f665573cdaffd733d6af32",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/shodan/": {
     "contentHash": "sha256:02e7e62f677896fceb1fef852579337c1dafff9fdf536aeec13d16369dcdc3bf",
@@ -11712,12 +11712,12 @@
     "contentChangedAt": "2026-12-09T14:36:22Z"
   },
   "/install/skim/": {
-    "contentHash": "sha256:914817bed5ab8f1b13053ede8079b027e89707572720238608e38057c3059322",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:afbdc9c0cf66a502632e4415125a3b4a4e2e00b6a8efab4e24e48036402d707c",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/skopeo/": {
-    "contentHash": "sha256:437a6b0d2d5e022c3b7fc081f3b868784b08b8c945d4f341ed823f2cb6ff5045",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:e9072e41f4a4c66638d3de81594ae25153414b839df65d78c8c9ed19359cfcd2",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/skypilot/": {
     "contentHash": "sha256:27ee8ac90ecbb5c1a5223a67f0085caf2f9c3f711becdc699c379d1002ed6077",
@@ -11768,8 +11768,8 @@
     "contentChangedAt": "2026-12-09T14:36:22Z"
   },
   "/install/snap/": {
-    "contentHash": "sha256:cd075671db88f7f10988119c3968822ab485b40ea420408ff1b595cd5a7d2d27",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:c672f384d7eecde849216e61952f5b5a0413452a8cc4da61d02069566c5f6d1d",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/sncli/": {
     "contentHash": "sha256:39caf4201c7ddff8a742f35a4c776cd6d7d41c2c47c799c54251d723cec317f2",
@@ -11804,8 +11804,8 @@
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/socat/": {
-    "contentHash": "sha256:a5042c242ddc6527a024a46f4eb29349aef3fd4150807f7a623b02943bd74039",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:47d2bfd3ffdb641ebfbccad9309f48a0fb5c5c0cee9f4ad7c7f1634debbe2107",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/sodium/": {
     "contentHash": "sha256:797093cd73960cda8d53c0e8b5a474756f6dacd4e5cc35e43781f561fb15821a",
@@ -11936,8 +11936,8 @@
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/ssh-audit/": {
-    "contentHash": "sha256:90d9ed8a420d2f52c9fce54b369458178ef03d5c4c02725869b0881c1d12eff1",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:72934b5b842c3138f5d47040521a63dabda6ebfea14c3045fed87973512bafa4",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/ssh-list/": {
     "contentHash": "sha256:8bf276f26db5640853b711bd1c53f5bcdac490c4f45db912cd6ad8436cdc073c",
@@ -12048,8 +12048,8 @@
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/stylua/": {
-    "contentHash": "sha256:5bc4ce7f56cbc0f76acc82822b4dff79c8554e0ec2fdbc2b092c7cfe610cf63d",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:7210b19d06e3577a87dc4daef58a7f1197257362d93f9a008fe36d415826c717",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/submit/": {
     "contentHash": "sha256:e14625550b74b7e1b318835c58b15dd7365eecacc61ae76d1f88c7164770b93a",
@@ -12144,16 +12144,16 @@
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/t-get/": {
-    "contentHash": "sha256:fdfff2d7b6432fb5c019140a432d0d257cb5cae8821d50c64f77668b45afa3d3",
-    "contentChangedAt": "2026-12-02T07:07:12Z"
+    "contentHash": "sha256:01a6dfbad2bb877a73286181cab74a0e08f286a5b8086cf5bd6f5a7168bb2680",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/t-rec/": {
     "contentHash": "sha256:fe2c20b798259e897ea9254b19cf3d9220ff69a8952182181fcd5f8d51c4b00a",
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/tabby/": {
-    "contentHash": "sha256:2831810dce8f01af8ab68fa723390518481ce3596cfbda61cd6ed9e4ac4d5667",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:2a11b9bc3a6eb2b2d2cecfab69a6e432fd79cbfc7d58ef06a2ffbd3cbe4f40b4",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/tabiew/": {
     "contentHash": "sha256:04483cfcf0ebb428a93a19d72245878eef262e29ed06e9440cb183551bead48f",
@@ -12228,8 +12228,8 @@
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/tcping/": {
-    "contentHash": "sha256:3b452f8ea931e509e92e0a153754f644feff123efd1bd0943e81542798f4fa51",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:09b057373763c09b774251752fb0dbea8151ee6207f63533f66353e7dba4a4bb",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/tcpterm/": {
     "contentHash": "sha256:0f106a9b92e50ee495c8180f7d3279b55007c6797464e68a28dc2c9a9c72d9eb",
@@ -12328,12 +12328,12 @@
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/terminal-bench/": {
-    "contentHash": "sha256:314956381048a3979553c04b25e55f16cc8983643bd1e73570cdf7ffdbf2dcae",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:fa0f4ae85298f155d8e81ea79df057879e2ec6e22019daf90949991171beba4e",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/terminal-image-cli/": {
-    "contentHash": "sha256:891243360d79709a1d9c62f67bc0ac9af74a54e0737622cd1b4392fb7af43e58",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:0545b70953b7e187e3537f39cf83458716a8fc243afb4826ef06db5aea5a1648",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/terminalgpt/": {
     "contentHash": "sha256:25a053c2eef3a134c93c78abb98f33cf7053e121e203a571d786e586e9c8b7c4",
@@ -12344,8 +12344,8 @@
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/terminus-nerd-font/": {
-    "contentHash": "sha256:4c74e03c7c48ab6282feefafc5f27d8cddf68ad4290c6c495f7012cccb0814ca",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:b68430c8d826b702e0a04ffac5545a77e0ab9146187ec62665ad5dbb8d8d2f05",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/termpicker/": {
     "contentHash": "sha256:54088f1b4ee3a573a1288c3b70aa2f07caf023ea765f2ba2365963223bcb066c",
@@ -12356,8 +12356,8 @@
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/termshark/": {
-    "contentHash": "sha256:ec5a476f83d45aab10437b3a9e589b90c1a0bfd4a713523fa5b1911925f399ce",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:338b5d7ec4b6aeb64c6a632de6a112b6556f3d7fa131228d9ba73982cb5fc1b6",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/termsvg/": {
     "contentHash": "sha256:a125597bb8fafedcf7008d3a5b7496a5b637da3e11a32878a077e106cf71538a",
@@ -12400,8 +12400,8 @@
     "contentChangedAt": "2026-12-09T14:36:22Z"
   },
   "/install/tgt/": {
-    "contentHash": "sha256:7d031947e2fa24677c86b4a9b5ad291ece321f0a33d22de880e870d9699bd01f",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:a1127a46717f0df138acd4898ca963d79757bd41391568422c8adc2bd73afa9a",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/the_silver_searcher/": {
     "contentHash": "sha256:4c39b065b72cc6a16fa3fee3bd2e26398f90520b5de1de7673d87fb69c5e77e2",
@@ -12508,8 +12508,8 @@
     "contentChangedAt": "2026-12-09T14:36:22Z"
   },
   "/install/tmuxp/": {
-    "contentHash": "sha256:204d1cf7b737bc1f3908653d4d4cd67c7ce3dd5f72463f3e5715fbc0d3936190",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:1286418ce23ae65e1efdf6b36234bb6776c2b8b3820ac8873c996e343918d36d",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/tmuxwatch/": {
     "contentHash": "sha256:d66c450d9828fa6c37e992e6b52d7f37ddf1853a0867c646b6c87734ac3ba81e",
@@ -12524,8 +12524,8 @@
     "contentChangedAt": "2026-12-02T07:07:12Z"
   },
   "/install/todesk/": {
-    "contentHash": "sha256:a3a973342c048c1915e5cda0f6977bd9e4f81541c181da289cad4fbf877266cf",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:730c87ad02ce23dd00182ad8b0cecda8c38f65ee4177b5b2cfa1c49ca7339f10",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/tofuref/": {
     "contentHash": "sha256:ac1db168d762224aa7c9a5469662806905a1dff8f4f1af07e98d082da79877ae",
@@ -12624,8 +12624,8 @@
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/trash-cli/": {
-    "contentHash": "sha256:a4fcc2dbbc348501412c48ade76fdaf2c119bcedd7f6c933b349d277388a17fe",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:f23f3e2bc750566f8ff4635e8555c641310b50de1716c381bcbd7faa3add2986",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/trashy/": {
     "contentHash": "sha256:99307f65b653e941481110a6e65a22f3759ef0d0f1ccb05d7ac7c666d76e7123",
@@ -12804,8 +12804,8 @@
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/typos/": {
-    "contentHash": "sha256:be41d747ea51fb26e08148679a1148494157030fa1dfca232115fa3887c96c0f",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:daa6d45af246cf678c913994b217a87793b9de9edcc84cdd164e8de9efb10f0b",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/typst/": {
     "contentHash": "sha256:2e2d6a70c3c40fe3e18b9f08cc48e9b1c0c13add097490bca6888653c6c3f3ef",
@@ -12860,8 +12860,8 @@
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/understand-anything/": {
-    "contentHash": "sha256:8a8099956d8ad3fea04da8b10bb97385c7eae76010dee2ff54f405f06862c247",
-    "contentChangedAt": "2026-12-02T07:07:12Z"
+    "contentHash": "sha256:8f3a14f51c11835ab691e108bf3272a00d4bed6722d2399ab2cfcbbf238263bf",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/unidecode/": {
     "contentHash": "sha256:b5733183d7fa7513e39aea68179ad6405a10eccee262accace1c1a096001a828",
@@ -12880,8 +12880,8 @@
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/unzip/": {
-    "contentHash": "sha256:bd9ec204d10b6fda3961214ea85d7bef6eefacb30c8f75302ff6df3462654fb2",
-    "contentChangedAt": "2026-12-02T07:07:12Z"
+    "contentHash": "sha256:fda4c36d19cb5b04de191f1fd41df689d1ab549f7bd9617cd7cc8a45288ffef9",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/updo/": {
     "contentHash": "sha256:c6177e4321acf29874bc3567bc085ee4de57fdda9b23e51ae919b8abdabf84fb",
@@ -12904,8 +12904,8 @@
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/uxplay/": {
-    "contentHash": "sha256:a576fbab7f2d9f31294170807013fc0810ff8510d6f6c5deb601018d6282aff7",
-    "contentChangedAt": "2026-12-09T07:42:26Z"
+    "contentHash": "sha256:1221dff94c5ee601b5034d6c3c7b86cb9887074c54152a05c40985b3627750bf",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/vagrant/": {
     "contentHash": "sha256:e8bb77a37b7b78bda5d890fe86290bac939faff61cc391986066a1c45d1020a0",
@@ -12916,8 +12916,8 @@
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/vc-redist/": {
-    "contentHash": "sha256:ca1ee745888dae4366d06cfd0182261bc886b9652faa3405c9ccba47d676f274",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:a5e871f60829cc5138881061a997f1b407408cc36c64dc60a6252a250c8af2c9",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/vcli/": {
     "contentHash": "sha256:44d4641e215b36e15ec00309fa370750958bf8ae51913dba80f6a7fdaf0eea50",
@@ -12948,8 +12948,8 @@
     "contentChangedAt": "2026-10-28T12:48:11Z"
   },
   "/install/vhs/": {
-    "contentHash": "sha256:4407b9b293504cc5a292094507e4cebd391db3d0c555d30b8012121508b726c2",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:5c588f8a892288222c78402a63ee1be42dfea2a3d403a2397e8f6736794cfec3",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/vi-mongo/": {
     "contentHash": "sha256:6770ed3eaa35c10a463d67ecfced5dd85decb89a550fe27e8fccf56150ebdad8",
@@ -13000,12 +13000,12 @@
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/visual-studio-code/": {
-    "contentHash": "sha256:3fdc752194da78f5b6195ed101e49f85fa1ace4b39bb29a55039195e6cf0ad5d",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:2cb669ec0f85580eb08efc04b1e4b3a5ac094ad4fdb45d3ad04daaa7f799333f",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/visualvm/": {
-    "contentHash": "sha256:ef7e95b487d60c19f32129ca6156c250ea766500d54d0d776ec3dab44b75bc4e",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:0620c3d63f4a2a7ef26398f6c08970c1b8099db2a75bd341c776b19df2f5ff55",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/vite/": {
     "contentHash": "sha256:07c54a84a5f3eee3ac913743908d46ead2f4d32855a6a23d743fead85a1e976a",
@@ -13072,8 +13072,8 @@
     "contentChangedAt": "2026-12-09T14:36:22Z"
   },
   "/install/w3m/": {
-    "contentHash": "sha256:85c1688faa60916060626b4df42b9db8747350bf5cdf9e986cdec06d284b8585",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:72e7a819b14d7ead4ddc318f28745814e767757c2ac0d939bf467f8478bf394a",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/wabt/": {
     "contentHash": "sha256:11114b0344ef58dde677463d00243f39ac87eee945ebdc5c3ea619cb10a7c076",
@@ -13104,8 +13104,8 @@
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/warp/": {
-    "contentHash": "sha256:85acadbdc4963f00ba9b876ef590d111a09ae90b79624ffe70b946d181679ac8",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:8b552aa9a6d296c510584b70118d3480ad44d8e9097846c63c2c4dd4f8c97ca0",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/wasm-pack/": {
     "contentHash": "sha256:9994fe10c9659ac81fedce721b3680c0968ebe65b0d4857eea23141f9598adc4",
@@ -13124,8 +13124,8 @@
     "contentChangedAt": "2026-12-09T14:36:22Z"
   },
   "/install/wasmtime/": {
-    "contentHash": "sha256:90fe65a691539848cf2ce47b2b48bf19155a612d4bf24cd309b4c90f45c7012e",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:1f95bad29bd1cd66b9fece69d6be3b25aa804ece00e2e273198684f193a80533",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/watchexec/": {
     "contentHash": "sha256:ae742dd5296ff0c2c58858bc568cc2b8654ddc8a57cb3c1d188fa6b0ba200117",
@@ -13164,8 +13164,8 @@
     "contentChangedAt": "2026-12-09T14:36:22Z"
   },
   "/install/wechat-cli/": {
-    "contentHash": "sha256:2ce8176b345f94be5910a4ac6d2bc83a1df52514e36f77a73ab2d95e49f39908",
-    "contentChangedAt": "2026-12-09T07:42:26Z"
+    "contentHash": "sha256:c1948068f8382b548022925a06be2a847328b8fe180917ecad07754293c9d63d",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/wechat-work/": {
     "contentHash": "sha256:cd0016aa8989ab1346b0a2c5fc46ece4cf4abc0fb35b434ae3851698cf16552f",
@@ -13196,8 +13196,8 @@
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/wezterm/": {
-    "contentHash": "sha256:56f4578b6939ce5c4a645198d8fa8cab6775339c274540ad9e6247b2a4f0a32d",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:7bb107513d6bcb97c6f4b9e3480c21353c8672cf50fa4212efaa3a4559b35471",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/wg-cmd/": {
     "contentHash": "sha256:57e501c9609b8ba626b9f1d9cf84c3cc206b3d4455281f7207dffdd67d0e75d4",
@@ -13248,8 +13248,8 @@
     "contentChangedAt": "2026-10-28T12:48:11Z"
   },
   "/install/windows-mcp/": {
-    "contentHash": "sha256:e4d475802771474144e5ef2e35314a768ab65622f207f76a78d62b2327e2a7bb",
-    "contentChangedAt": "2026-12-09T07:42:26Z"
+    "contentHash": "sha256:2128974f92b67f7c7c57ba32aa2f7f9b4fa7b665e400dbcfb45c0ab00d6a1aed",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/wine/": {
     "contentHash": "sha256:aba919b73e12eac08bfba9115d7672a90214a6e93c1c574faf92d18a5dfdd6b1",
@@ -13316,8 +13316,8 @@
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/wtfutil/": {
-    "contentHash": "sha256:20650d979c9a5b9bfeae7c9d9cfdd0c2eaf6594bf178261a6685872cf2009154",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:f623ec766dda0d7a9d702e32d1e399ef35f7f90a147c6fbcbdffb8975a11fe38",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/wumpus/": {
     "contentHash": "sha256:4caeb9181fad164f72efb904de391405cdc09c143ed233eb2d787aa35ca6e66c",
@@ -13404,16 +13404,16 @@
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/yay/": {
-    "contentHash": "sha256:ffbb8fb3ea87d28e4f58c65ed7e11766b73b8d34ae28403ad311b0b4503d47c0",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:7fba858ede9ce251dab768f82a87fd16f7ba5b2faa2ad355aa7a9a4859723568",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/yazi/": {
     "contentHash": "sha256:8138b263c1594a3cfc0f96a1eee58da4c66d0dec2c4bcf5e89f37cc6a3d7708d",
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/yewtube/": {
-    "contentHash": "sha256:3be8b02265733608d1925111505fedd51455a917c1d146a7c8d2f1e97f95b97c",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:b29b033d23468e9a99f5a83db41885aa52acab9799db9e9ab4fafd133be24b76",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/yo/": {
     "contentHash": "sha256:b2b5a76bd28f74cb57f97ecc51f065d81bc607845bc5e1bc7c3b0eb3cc0f1147",
@@ -13468,8 +13468,8 @@
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/yubikey-manager/": {
-    "contentHash": "sha256:8cb7a8c29bed2faf13cd67e87055d863f08106b9798356dcc0f943bbb85323e7",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:a0dda9f3326692c712d05a22feca0b417ee2cb072fa6ea64153124d89ef53a43",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/zeit/": {
     "contentHash": "sha256:3c6415611be051f1326e7dc72d53f9f6e43c0028e3fd91ba21c03edaa9213c62",
@@ -13488,8 +13488,8 @@
     "contentChangedAt": "2026-12-02T07:07:12Z"
   },
   "/install/zenith/": {
-    "contentHash": "sha256:8e7e0832c495a1857ea999f746e25bce372b268c42feb0fab321097317289ca4",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:6ba22050f47cac840b6a39d3976082af7ec2f054cb0c0864dba353359b3cf1d5",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/zerobrew/": {
     "contentHash": "sha256:6ffa1c95a9a7bc84b5f93591069db9e50e46d91cad4079e9b9d44023e13391f3",
@@ -13564,8 +13564,8 @@
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/zrok/": {
-    "contentHash": "sha256:d68eabd31cac7c1728b7ce1f1514c8b3c8b8e9239d79e386dce25e5d5de9ec7d",
-    "contentChangedAt": "2026-12-09T07:42:26Z"
+    "contentHash": "sha256:523b6361475cdb1365c73eb3abbf99aabaacb849a46bb963e057885842496ff9",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/zsh/": {
     "contentHash": "sha256:5fba46ab084ab636bbbf9d4c2e52f04bfd7dca43090a65a3a281024fa8df6dca",
@@ -13584,8 +13584,8 @@
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/zypper/": {
-    "contentHash": "sha256:1317cf051f9107d49a8ae05d62008c7d9c0b99b18078554b712854b1dff6a703",
-    "contentChangedAt": "2026-12-08T23:41:25Z"
+    "contentHash": "sha256:4650dd2f56543eb21c25997b6fa98291f78c3dac5b198fae080a41b5cbe2072e",
+    "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/mcp/ahrefs/": {
     "contentHash": "sha256:3dedf3a62a487849a4d4f922fabd08bf3328d4845ec13764512d6fc135932b61",
