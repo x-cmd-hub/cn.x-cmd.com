@@ -4,7 +4,7 @@
         <title>X-CMD Blog</title>
         <link>https://cn.x-cmd.com/blog/</link>
         <description>X-CMD 官方博客，分享命令行工具、开发技巧与技术洞察。</description>
-        <lastBuildDate>Fri, 11 Dec 2026 13:30:34 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 12 Dec 2026 04:13:49 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <image>
@@ -45,12 +45,22 @@
             <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[谷歌算出 21 秒破解比特币私钥，冷钱包也不安全了]]></title>
+            <title><![CDATA[谷歌 21 秒破解比特币私钥，冷钱包也不安全了]]></title>
             <link>https://cn.x-cmd.com/blog/261211-google-quantum-bitcoin/</link>
             <guid isPermaLink="false">https://cn.x-cmd.com/blog/261211-google-quantum-bitcoin/</guid>
             <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[只存不转，今天还安全：论文要 13 台联网的量子计算机，每台不到 50 万个物理比特，这样的机器今天一台都没有；一转账就不安全：转账时公钥要公开约 10 分钟等确认，论文算出 13 台量子计算机 21 秒就能算出私钥，抢先转走的成…（2026-12-11 · X-CMD Blog）]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>只存不转，今天还安全</strong>：论文要 13 台联网的量子计算机，每台不到 50 万个物理比特，这样的机器今天一台都没有。</li><li><strong>一转账就不安全</strong>：转账时公钥要公开约 10 分钟等确认，论文算出 13 台量子计算机 21 秒就能算出私钥，抢先转走的成功率 96.6%。</li><li><strong>三分之一的币不用等转账就能偷</strong>：约 690 万枚比特币的公钥已经公开在链上，机器一造出来就能直接算；其中中本聪时代的老币约 170 万枚，主人不会出来升级。</li><li><strong>升级还在写提案</strong>：9 位比特币核心开发者的目标是 2027 年 1 月底拿出抗量子签名提案，之后激活、迁移还要好几年。</li></ul><p><a href="https://cn.x-cmd.com/blog/261211-google-quantum-bitcoin/">阅读原文<a/></p>]]></content:encoded>
+            <description><![CDATA[只存不转，今天还安全：谷歌论文要 13 台联网的量子计算机，每台不到 50 万个物理比特，这样的机器今天一台都没有；一转账就不安全：转账时公钥要公开约 10 分钟等确认，论文算出 13 台量子计算机 21 秒就能算出私钥，抢先转走…（2026-12-11 · X-CMD Blog）]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>只存不转，今天还安全</strong>：谷歌论文要 13 台联网的量子计算机，每台不到 50 万个物理比特，这样的机器今天一台都没有。</li><li><strong>一转账就不安全</strong>：转账时公钥要公开约 10 分钟等确认，论文算出 13 台量子计算机 21 秒就能算出私钥，抢先转走的成功率 96.6%。</li><li><strong>三分之一的币不用等转账就能偷</strong>：约 690 万枚比特币的公钥已经公开在链上，机器一造出来就能直接算；其中中本聪时代的老币约 170 万枚，主人不会出来升级。</li><li><strong>升级还在写提案</strong>：9 位比特币核心开发者的目标是 2027 年 1 月底拿出抗量子签名提案，之后激活、迁移还要好几年。</li></ul><p><a href="https://cn.x-cmd.com/blog/261211-google-quantum-bitcoin/">阅读原文<a/></p>]]></content:encoded>
+            <author>official@x-cmd.com (X-CMD Blog)</author>
+            <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[维基百科流量被吸干，AI 越聪明，人类的免费知识库萎缩越快]]></title>
+            <link>https://cn.x-cmd.com/blog/261211-wikipedia-traffic/</link>
+            <guid isPermaLink="false">https://cn.x-cmd.com/blog/261211-wikipedia-traffic/</guid>
+            <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[流量在持续下滑：2025 年初以来维基百科的人类访问量一路走低，2026 年 10 月只剩 125 亿次/月，比 2020 年初的 172 亿次少了近三成；机器人的份额越吃越大：机器人流量占比从 2020 年初的 23% 涨到 2…（2026-12-11 · X-CMD Blog）]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>流量在持续下滑</strong>：2025 年初以来维基百科的人类访问量一路走低，2026 年 10 月只剩 125 亿次/月，比 2020 年初的 172 亿次少了近三成。</li><li><strong>机器人的份额越吃越大</strong>：机器人流量占比从 2020 年初的 23% 涨到 2026 年 10 月的 59%，其中给大模型用的自动化抓取从零涨到 101 亿次/月。</li><li><strong>AI 摘要直接吃掉了搜索点击</strong>：Google AI Overview 默认开启的地区，英文维基百科的搜索流量下降 5.45%（arXiv:2602.18455）。</li><li><strong>养知识库的钱来自读者</strong>：现金捐赠 1.84 亿美元占基金会总收入的 88%，而面向 AI 客户的 API 收入只有 830 万美元，占 4%。</li><li><strong>靠志愿者撑着的内容正在失血</strong>：25 万志愿编辑者、每分钟 324 次编辑维护着 6600 万个条目，而维基百科每月被人类浏览约 150 亿次。</li></ul><p><a href="https://cn.x-cmd.com/blog/261211-wikipedia-traffic/">阅读原文<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
@@ -105,7 +115,7 @@
             <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[办卡健身花冤枉钱，这几种运动几分钟也能减肥]]></title>
+            <title><![CDATA[办卡健身花冤枉钱？这几种运动几分钟也能减肥]]></title>
             <link>https://cn.x-cmd.com/blog/261210-daily-walk-vs-weekend-workout/</link>
             <guid isPermaLink="false">https://cn.x-cmd.com/blog/261210-daily-walk-vs-weekend-workout/</guid>
             <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
@@ -175,7 +185,7 @@
             <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[GitHub 项目爆红之后，为什么很快就没人关注了？]]></title>
+            <title><![CDATA[GitHub 项目爆红之后，为什么有的昙花一现，有的持续走红？]]></title>
             <link>https://cn.x-cmd.com/blog/261210-github-project-fame-fade/</link>
             <guid isPermaLink="false">https://cn.x-cmd.com/blog/261210-github-project-fame-fade/</guid>
             <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
@@ -2999,16 +3009,6 @@
             <pubDate>Thu, 16 Oct 2025 00:00:00 GMT</pubDate>
             <description><![CDATA[Litestream v0.5.0-v0.5.2 系列更新：；v0.5.0: 引入 litestream-test 框架，优化日志控制，升级 AWS SDK 至 v2，并实现 CGO-free 构建；v0.5.1: 修复保留策略执…（2025-10-16 · X-CMD Blog）]]></description>
             <content:encoded><![CDATA[<p><b>TLDR</b></p><p><strong>Litestream v0.5.0-v0.5.2 系列更新：</strong></p><ul><li><strong>v0.5.0</strong>: 引入 <code>litestream-test</code> 框架，优化日志控制，升级 AWS SDK 至 v2，并实现 CGO-free 构建。</li><li><strong>v0.5.1</strong>: 修复保留策略执行问题，确保副本位置在恢复后不丢失，提升 S3 兼容性。</li><li><strong>v0.5.2</strong>: 完善副本恢复时的目录创建，优化保留策略以移除本地 LTX 文件，增强测试脚本和 MinIO S3 支持。</li></ul><p><a href="https://cn.x-cmd.com/blog/251016/">阅读原文<a/></p>]]></content:encoded>
-            <author>official@x-cmd.com (X-CMD Blog)</author>
-            <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[告别繁琐日志！claude-container 1.3.0 带来 Datasette 可视化分析，让 Claude API 调用一目了然]]></title>
-            <link>https://cn.x-cmd.com/blog/251015/</link>
-            <guid isPermaLink="false">https://cn.x-cmd.com/blog/251015/</guid>
-            <pubDate>Wed, 15 Oct 2025 00:00:00 GMT</pubDate>
-            <description><![CDATA[claude-container 项目发布 1.3.0 版本。此次更新的核心亮点是集成了 Datasette，为 Claude Code API 的请求日志提供了可视化和分析能力。用户可以通过简单的命令启动 Datasette，并…（2025-10-15 · X-CMD Blog）]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><p><code>claude-container</code> 项目发布 1.3.0 版本。此次更新的核心亮点是集成了 Datasette，为 Claude Code API 的请求日志提供了可视化和分析能力。用户可以通过简单的命令启动 Datasette，并通过 Web 界面直观地查看 API 请求数据，进行自定义查询和导出，极大地提升了日志分析的便捷性和效率。此外，新版本还优化了 Dashboard 配置和 CLI 代码补全功能。</p><p><a href="https://cn.x-cmd.com/blog/251015/">阅读原文<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
