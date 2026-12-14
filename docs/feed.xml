@@ -4,7 +4,7 @@
         <title>X-CMD Blog</title>
         <link>https://cn.x-cmd.com/blog/</link>
         <description>X-CMD 官方博客，分享命令行工具、开发技巧与技术洞察。</description>
-        <lastBuildDate>Mon, 14 Dec 2026 01:48:57 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 14 Dec 2026 10:52:20 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <image>
@@ -14,6 +14,26 @@
         </image>
         <copyright>CC BY-NC-ND 4.0 2024 © 李均豪(Li Junhao)</copyright>
         <atom:link href="https://cn.x-cmd.com/feed.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[AI 让人人都能创作，怎样做出更受欢迎的作品？]]></title>
+            <link>https://cn.x-cmd.com/blog/261214-ai-content-cooling/</link>
+            <guid isPermaLink="false">https://cn.x-cmd.com/blog/261214-ai-content-cooling/</guid>
+            <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[反感在上升：2025 年 5 月到 11 月，年轻听众对 AI 影视的净接受度从 −6% 降到 −13%，AI 音乐从 −6% 降到 −16%；越像真人越不适：AI 写歌词 29% 强烈不适，AI 创作整首原创歌 32%，AI 声…（2026-12-14 · X-CMD Blog）]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>反感在上升</strong>：2025 年 5 月到 11 月，年轻听众对 AI 影视的净接受度从 −6% 降到 −13%，AI 音乐从 −6% 降到 −16%。</li><li><strong>越像真人越不适</strong>：AI 写歌词 29% 强烈不适，AI 创作整首原创歌 32%，AI 声线演唱原创歌 34%。</li><li><strong>信任也被牵连</strong>：作品用了 AI 却不说，争议会从质量转向信任；Spotify 已推出创作者真人验证工具。</li><li><strong>效率归 AI，辨识度归你</strong>：选题、表达、审美和真人声音的使用，仍要创作者自己把关。</li></ul><p><a href="https://cn.x-cmd.com/blog/261214-ai-content-cooling/">阅读原文<a/></p>]]></content:encoded>
+            <author>official@x-cmd.com (X-CMD Blog)</author>
+            <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[AI Agent 调用成本大幅下降？GPT-6.3 Astra 任务只花四分之一]]></title>
+            <link>https://cn.x-cmd.com/blog/261214-gpt-6-3-astra-agent-cost/</link>
+            <guid isPermaLink="false">https://cn.x-cmd.com/blog/261214-gpt-6-3-astra-agent-cost/</guid>
+            <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[分数只差 1 分，成本差 4.3 倍：Astra 的 Intelligence Index 与 Fable 5.2 几乎持平，单任务成本只有四分之一，差距主要来自更少的输出；缓存读写是成本大头：占 Astra 单任务成本近七成，长…（2026-12-14 · X-CMD Blog）]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>分数只差 1 分，成本差 4.3 倍</strong>：Astra 的 Intelligence Index 与 Fable 5.2 几乎持平，单任务成本只有四分之一，差距主要来自更少的输出。</li><li><strong>缓存读写是成本大头</strong>：占 Astra 单任务成本近七成，长流程 Agent 的上下文开销会持续累积。</li><li><strong>最高档位性价比下降</strong>：从 xhigh 升到 max，成本 2.2 倍只多 2 分。</li><li><strong>幻觉率反而更高</strong>：AA-Omniscience v1.1 中 Astra 幻觉率 64%，比 GPT-6.2 Astra 和 Fable 5.2 高 5 个百分点。</li><li><strong>长上下文有价格断点</strong>：输入超过 272K Token，输入与缓存读写价格翻倍、输出 +50%，单次费用约 +93%。</li></ul><p><a href="https://cn.x-cmd.com/blog/261214-gpt-6-3-astra-agent-cost/">阅读原文<a/></p>]]></content:encoded>
+            <author>official@x-cmd.com (X-CMD Blog)</author>
+            <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
+        </item>
         <item>
             <title><![CDATA[Linux 操作效率翻倍，这些功能千万别错过]]></title>
             <link>https://cn.x-cmd.com/blog/261214/</link>
@@ -2989,26 +3009,6 @@
             <pubDate>Sun, 19 Oct 2025 00:00:00 GMT</pubDate>
             <description><![CDATA[Apache Tomcat 11.0.13 版本发布，本次更新主要涉及对加密软件出口管制政策的合规性说明，强调其符合美国商务部相关规定，并可根据 ENC TSU 例外进行出口。文章还提供了获取更多信息的链接（2025-10-19 · X-CMD Blog）]]></description>
             <content:encoded><![CDATA[<p><b>TLDR</b></p><p>Apache Tomcat 11.0.13 版本发布，本次更新主要涉及对加密软件出口管制政策的合规性说明，强调其符合美国商务部相关规定，并可根据 ENC TSU 例外进行出口。文章还提供了获取更多信息的链接。</p><p><a href="https://cn.x-cmd.com/blog/251019/">阅读原文<a/></p>]]></content:encoded>
-            <author>official@x-cmd.com (X-CMD Blog)</author>
-            <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[告别等待！Zed for Windows 正式发布，深度融合 WSL，性能与扩展性全面升级]]></title>
-            <link>https://cn.x-cmd.com/blog/251018/</link>
-            <guid isPermaLink="false">https://cn.x-cmd.com/blog/251018/</guid>
-            <pubDate>Sat, 18 Oct 2025 00:00:00 GMT</pubDate>
-            <description><![CDATA[高性能代码编辑器 Zed 正式登陆 Windows 平台，提供与 macOS 和 Linux 版本一致的开发体验。新版本深度整合 Windows Subsystem for Linux (WSL) 和 SSH 远程连接，支持所有…（2025-10-18 · X-CMD Blog）]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><p>高性能代码编辑器 Zed 正式登陆 Windows 平台，提供与 macOS 和 Linux 版本一致的开发体验。新版本深度整合 Windows Subsystem for Linux (WSL) 和 SSH 远程连接，支持所有 Zed 扩展，并全面兼容其 AI 功能，为 Windows 用户带来了强大的开发利器。</p><p><a href="https://cn.x-cmd.com/blog/251018/">阅读原文<a/></p>]]></content:encoded>
-            <author>official@x-cmd.com (X-CMD Blog)</author>
-            <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[AI 性能新标杆！Claude Haiku 4.5 登场，速度与成本的完美平衡]]></title>
-            <link>https://cn.x-cmd.com/blog/251017/</link>
-            <guid isPermaLink="false">https://cn.x-cmd.com/blog/251017/</guid>
-            <pubDate>Fri, 17 Oct 2025 00:00:00 GMT</pubDate>
-            <description><![CDATA[Anthropic 发布了其最新小型模型 Claude Haiku 4.5，该模型在保持接近前沿性能的同时，显著降低了成本并提升了速度。它在编码任务上表现出色，甚至在某些方面超越了之前的 Sonnet 4 模型，特别适合需要低延迟…（2025-10-17 · X-CMD Blog）]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><p>Anthropic 发布了其最新小型模型 Claude Haiku 4.5，该模型在保持接近前沿性能的同时，显著降低了成本并提升了速度。它在编码任务上表现出色，甚至在某些方面超越了之前的 Sonnet 4 模型，特别适合需要低延迟的应用场景，如聊天助手、客服和代码辅助。Haiku 4.5 的推出为开发者提供了更具成本效益的选择，并支持更复杂的模型协同工作模式。</p><p><a href="https://cn.x-cmd.com/blog/251017/">阅读原文<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>

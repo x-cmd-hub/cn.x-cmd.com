@@ -68,8 +68,8 @@
     "contentChangedAt": "2026-10-31T10:51:50Z"
   },
   "/blog/": {
-    "contentHash": "sha256:eaa78a251033e4ec277bba932c2d4b6d6fd30dca8ebe119ca59832a250489a85",
-    "contentChangedAt": "2026-12-14T01:48:04Z"
+    "contentHash": "sha256:6c1491c1aff4dcb3ce5ef54414430a66cc38dbae30cf30e7d17113e47b15127c",
+    "contentChangedAt": "2026-12-14T10:43:27Z"
   },
   "/blog/240503/": {
     "contentHash": "sha256:38a8a2d4d0f759edd7d89864ab90b4f4d06d323699a14e5488caf8b3fd6d404c",
@@ -3379,6 +3379,14 @@
     "contentHash": "sha256:926659f5f488b26abafd1b8d1e96f3d47fc10a5f7cc952b48a8925617d7715f7",
     "contentChangedAt": "2026-12-12T04:12:55Z"
   },
+  "/blog/261214-ai-content-cooling/": {
+    "contentHash": "sha256:595b193de72a4bbc22928f80fe94cd81d8fc00b99d1b7df17c8e4d7e75b9a0d3",
+    "contentChangedAt": "2026-12-14T10:43:27Z"
+  },
+  "/blog/261214-gpt-6-3-astra-agent-cost/": {
+    "contentHash": "sha256:d076f88d6e327777252ae06a94830423b9dd82e85324308aad9cfb002819a10d",
+    "contentChangedAt": "2026-12-14T10:43:27Z"
+  },
   "/blog/261214/": {
     "contentHash": "sha256:2e53562999d275b2bdc168304c63a30335c302297f310b3d9b3bd7bb386ef059",
     "contentChangedAt": "2026-12-14T01:48:04Z"
@@ -5828,8 +5836,8 @@
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/diagon/": {
-    "contentHash": "sha256:9d66a2edb322defac65a8c6d0ff93d7661525875b66a3ec9efe6c14554d00dbf",
-    "contentChangedAt": "2026-12-13T02:10:52Z"
+    "contentHash": "sha256:494d61e170a9e41be99e150fc9811fb4aa7ed82190b8c5ae858c2b4d065a43c8",
+    "contentChangedAt": "2026-12-14T10:43:27Z"
   },
   "/install/didyoumean/": {
     "contentHash": "sha256:0a51516085c8edd1b87ef7c24970ddee1617a250113b24dc18c6d98c88450f52",
@@ -7840,8 +7848,8 @@
     "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/hyperframes/": {
-    "contentHash": "sha256:c1cea69d284ce492f8f3719d6d10ac1893203eba45b3a2300fe09544a83f50fc",
-    "contentChangedAt": "2026-12-13T02:10:52Z"
+    "contentHash": "sha256:abc1030e4395af8e231da69df964e0981b43908a87374305216794a0260c2994",
+    "contentChangedAt": "2026-12-14T10:43:27Z"
   },
   "/install/hzfind/": {
     "contentHash": "sha256:949ebb588fc029f3937e3c29559623d9856eda5549a67b3e73f6f48de2b7d003",
@@ -8092,8 +8100,8 @@
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/jenv/": {
-    "contentHash": "sha256:3cc4a0b0f87d0a1353aadaadb3795a8bee80eddc06e8257ebae355800110bfd1",
-    "contentChangedAt": "2026-12-13T02:10:52Z"
+    "contentHash": "sha256:ecc4570faea0619a9dfacbe82ecdaf0e63cae05481b4873704458e4206f17d96",
+    "contentChangedAt": "2026-12-14T10:43:27Z"
   },
   "/install/jetbrainsmono-nerd-font/": {
     "contentHash": "sha256:37238014dcc33858cabb3963b9fea7c3a814b20deb86666d337adad8b9ea1813",
@@ -9196,8 +9204,8 @@
     "contentChangedAt": "2026-12-08T23:41:25Z"
   },
   "/install/manly/": {
-    "contentHash": "sha256:c429208bf6d33d16c545656d420e747f0377a48d6ae489a3c8bebb86f1c35f7d",
-    "contentChangedAt": "2026-12-13T02:10:52Z"
+    "contentHash": "sha256:c1986ab5376aa555008cf7c75d86e42055fa7d72c29129281a4dc928060d6fda",
+    "contentChangedAt": "2026-12-14T10:43:27Z"
   },
   "/install/many-ai-cli/": {
     "contentHash": "sha256:db6bdd4e7c0c7974c43d6a250b1e70f8d3142b8094357dd03a0bfff1a3a6a38f",
@@ -9296,8 +9304,8 @@
     "contentChangedAt": "2026-12-09T07:42:26Z"
   },
   "/install/mcp-cli/": {
-    "contentHash": "sha256:a3760f671f8c3bb3eab2dd720a0d85916c122413c85905a0879a346dd7b6ee04",
-    "contentChangedAt": "2026-12-13T02:10:52Z"
+    "contentHash": "sha256:73dbc6489ab883fff59438d18fa36f58b754b0f6cf8a8e4b01670f0dd252926c",
+    "contentChangedAt": "2026-12-14T10:43:27Z"
   },
   "/install/mcp-client-cli/": {
     "contentHash": "sha256:817b9734a0d6e41e8905dcee5124de6ed25e44127cde275fb34eaba967776d3a",
@@ -10192,8 +10200,8 @@
     "contentChangedAt": "2026-10-28T12:48:11Z"
   },
   "/install/open-design/": {
-    "contentHash": "sha256:b985ae4dc0aebe6702ba066aef510d736335b010e3b3d847a69d90cb42b78714",
-    "contentChangedAt": "2026-12-13T02:10:52Z"
+    "contentHash": "sha256:a96de8ef7a0534f78d2e4fef5a6a0fba1036723981e8cbb865ba05868ec2159e",
+    "contentChangedAt": "2026-12-14T10:43:27Z"
   },
   "/install/open-interpreter/": {
     "contentHash": "sha256:526007d6742bfa2aea2de47e05b4ec39c70ece272b1237d463c280b36f6052d0",
@@ -12408,8 +12416,8 @@
     "contentChangedAt": "2026-12-09T14:36:22Z"
   },
   "/install/tgt/": {
-    "contentHash": "sha256:3be4cdefed82fb274776e88bcf4ca65e29ef7d0f4985396e2e95e5b565761bdb",
-    "contentChangedAt": "2026-12-13T02:10:52Z"
+    "contentHash": "sha256:a1127a46717f0df138acd4898ca963d79757bd41391568422c8adc2bd73afa9a",
+    "contentChangedAt": "2026-12-14T10:43:27Z"
   },
   "/install/the_silver_searcher/": {
     "contentHash": "sha256:4c39b065b72cc6a16fa3fee3bd2e26398f90520b5de1de7673d87fb69c5e77e2",
