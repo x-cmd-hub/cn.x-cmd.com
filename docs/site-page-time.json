@@ -68,8 +68,8 @@
     "contentChangedAt": "2026-10-31T10:51:50Z"
   },
   "/blog/": {
-    "contentHash": "sha256:cdef45f0147a5b5741b97b24d3ceed8d5afcc65c4a79c3e237461620bc070b03",
-    "contentChangedAt": "2026-12-12T04:12:55Z"
+    "contentHash": "sha256:eaa78a251033e4ec277bba932c2d4b6d6fd30dca8ebe119ca59832a250489a85",
+    "contentChangedAt": "2026-12-14T01:48:04Z"
   },
   "/blog/240503/": {
     "contentHash": "sha256:38a8a2d4d0f759edd7d89864ab90b4f4d06d323699a14e5488caf8b3fd6d404c",
@@ -3378,6 +3378,10 @@
   "/blog/261211-wikipedia-traffic/": {
     "contentHash": "sha256:926659f5f488b26abafd1b8d1e96f3d47fc10a5f7cc952b48a8925617d7715f7",
     "contentChangedAt": "2026-12-12T04:12:55Z"
+  },
+  "/blog/261214/": {
+    "contentHash": "sha256:2e53562999d275b2bdc168304c63a30335c302297f310b3d9b3bd7bb386ef059",
+    "contentChangedAt": "2026-12-14T01:48:04Z"
   },
   "/contact/": {
     "contentHash": "sha256:01badff0ed2a5b13744a644f14bba55e414b9d16e983d71b663bf05253b87d1c",

@@ -4,7 +4,7 @@
         <title>X-CMD Blog</title>
         <link>https://cn.x-cmd.com/blog/</link>
         <description>X-CMD 官方博客，分享命令行工具、开发技巧与技术洞察。</description>
-        <lastBuildDate>Sun, 13 Dec 2026 10:12:13 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 14 Dec 2026 01:48:57 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <image>
@@ -14,6 +14,16 @@
         </image>
         <copyright>CC BY-NC-ND 4.0 2024 © 李均豪(Li Junhao)</copyright>
         <atom:link href="https://cn.x-cmd.com/feed.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[Linux 操作效率翻倍，这些功能千万别错过]]></title>
+            <link>https://cn.x-cmd.com/blog/261214/</link>
+            <guid isPermaLink="false">https://cn.x-cmd.com/blog/261214/</guid>
+            <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[复用历史命令：通过 history、Ctrl + R 反向搜索及 !! 快速找回并复用已执行命令，配合 fzf 或 Atuin 实现复杂长命令的模糊与多条件筛选；快速查阅手册：利用 man、--help、tldr 简明示例及 ap…（2026-12-14 · X-CMD Blog）]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>复用历史命令</strong>：通过 <code>history</code>、<code>Ctrl + R</code> 反向搜索及 <code>!!</code> 快速找回并复用已执行命令，配合 <code>fzf</code> 或 <code>Atuin</code> 实现复杂长命令的模糊与多条件筛选</li><li><strong>快速查阅手册</strong>：利用 <code>man</code>、<code>--help</code>、<code>tldr</code> 简明示例及 <code>apropos</code> 关键词反查命令，也可借助 <code>x tldr</code> 与 <code>x man</code> 获得中文支持、彩色渲染及交互式浏览</li><li><strong>高效参数补全</strong>：使用 Shell 的 Tab 自动补全减少记忆负担，搭配 x-cmd <code>advise</code> 可获取 3000+ 命令与多语言的实时参数提示</li><li><strong>自然语言生成</strong>：直接向 AI 描述需求生成对应 Shell 命令与参数解析（涉及删除、权限或磁盘等高危操作前需人工核查）</li></ul><p><a href="https://cn.x-cmd.com/blog/261214/">阅读原文<a/></p>]]></content:encoded>
+            <author>official@x-cmd.com (X-CMD Blog)</author>
+            <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
+        </item>
         <item>
             <title><![CDATA[AI Agent 哪些任务最烧钱？3 千万亿 Token、40 类任务成本实测]]></title>
             <link>https://cn.x-cmd.com/blog/261211-ai-agent-task-cost/</link>
@@ -2999,16 +3009,6 @@
             <pubDate>Fri, 17 Oct 2025 00:00:00 GMT</pubDate>
             <description><![CDATA[Anthropic 发布了其最新小型模型 Claude Haiku 4.5，该模型在保持接近前沿性能的同时，显著降低了成本并提升了速度。它在编码任务上表现出色，甚至在某些方面超越了之前的 Sonnet 4 模型，特别适合需要低延迟…（2025-10-17 · X-CMD Blog）]]></description>
             <content:encoded><![CDATA[<p><b>TLDR</b></p><p>Anthropic 发布了其最新小型模型 Claude Haiku 4.5，该模型在保持接近前沿性能的同时，显著降低了成本并提升了速度。它在编码任务上表现出色，甚至在某些方面超越了之前的 Sonnet 4 模型，特别适合需要低延迟的应用场景，如聊天助手、客服和代码辅助。Haiku 4.5 的推出为开发者提供了更具成本效益的选择，并支持更复杂的模型协同工作模式。</p><p><a href="https://cn.x-cmd.com/blog/251017/">阅读原文<a/></p>]]></content:encoded>
-            <author>official@x-cmd.com (X-CMD Blog)</author>
-            <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[Litestream v0.5.x 系列发布：增强稳定性与功能]]></title>
-            <link>https://cn.x-cmd.com/blog/251016/</link>
-            <guid isPermaLink="false">https://cn.x-cmd.com/blog/251016/</guid>
-            <pubDate>Thu, 16 Oct 2025 00:00:00 GMT</pubDate>
-            <description><![CDATA[Litestream v0.5.0-v0.5.2 系列更新：；v0.5.0: 引入 litestream-test 框架，优化日志控制，升级 AWS SDK 至 v2，并实现 CGO-free 构建；v0.5.1: 修复保留策略执…（2025-10-16 · X-CMD Blog）]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><p><strong>Litestream v0.5.0-v0.5.2 系列更新：</strong></p><ul><li><strong>v0.5.0</strong>: 引入 <code>litestream-test</code> 框架，优化日志控制，升级 AWS SDK 至 v2，并实现 CGO-free 构建。</li><li><strong>v0.5.1</strong>: 修复保留策略执行问题，确保副本位置在恢复后不丢失，提升 S3 兼容性。</li><li><strong>v0.5.2</strong>: 完善副本恢复时的目录创建，优化保留策略以移除本地 LTX 文件，增强测试脚本和 MinIO S3 支持。</li></ul><p><a href="https://cn.x-cmd.com/blog/251016/">阅读原文<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
