@@ -4,7 +4,7 @@
         <title>X-CMD Blog</title>
         <link>https://cn.x-cmd.com/blog/</link>
         <description>X-CMD 官方博客，分享命令行工具、开发技巧与技术洞察。</description>
-        <lastBuildDate>Mon, 14 Dec 2026 20:28:36 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 15 Dec 2026 12:01:41 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <image>
@@ -14,6 +14,16 @@
         </image>
         <copyright>CC BY-NC-ND 4.0 2024 © 李均豪(Li Junhao)</copyright>
         <atom:link href="https://cn.x-cmd.com/feed.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[豆包手机彻底下线，被 155 家 APP 联合封杀]]></title>
+            <link>https://cn.x-cmd.com/blog/261215-doubao-phone-agent-shutdown/</link>
+            <guid isPermaLink="false">https://cn.x-cmd.com/blog/261215-doubao-phone-agent-shutdown/</guid>
+            <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[AI 替你操作手机的功能停了：12 月 14 日 22 时，豆包手机助手下线系统级智能体，努比亚 M153 和 NaviX Ultra 不能再替你跨 App 比价、下单、订票；豆包 App 聊天和语音助手还能用；155 款 App…（2026-12-15 · X-CMD Blog）]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>AI 替你操作手机的功能停了</strong>：12 月 14 日 22 时，豆包手机助手下线系统级智能体，努比亚 M153 和 NaviX Ultra 不能再替你跨 App 比价、下单、订票；豆包 App 聊天和语音助手还能用。</li><li><strong>155 款 App 拒绝让它代操作</strong>：10 月 14 日公布的首批拒绝名单里，腾讯系 66 款、阿里系 23 款，微信、淘宝、美团、小红书都在；11 月 18 日版已经列到 175 个条目。</li><li><strong>从发布到下线 378 天</strong>：初代 2025 年 12 月 1 日发布，第二天就有用户微信被强制下线；二代 5999 元起，开卖 89 天就停了核心功能。</li></ul><p><a href="https://cn.x-cmd.com/blog/261215-doubao-phone-agent-shutdown/">阅读原文<a/></p>]]></content:encoded>
+            <author>official@x-cmd.com (X-CMD Blog)</author>
+            <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
+        </item>
         <item>
             <title><![CDATA[AI 让人人都能创作，怎样做出更受欢迎的作品？]]></title>
             <link>https://cn.x-cmd.com/blog/261214-ai-content-cooling/</link>
@@ -25,12 +35,22 @@
             <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[AI Agent 调用成本大幅下降？GPT-6.3 Astra 任务只花四分之一]]></title>
+            <title><![CDATA[黑客组织入侵法国 700 家超市冷柜，引发 15 起火灾]]></title>
+            <link>https://cn.x-cmd.com/blog/261214-french-supermarket-fridge-hack/</link>
+            <guid isPermaLink="false">https://cn.x-cmd.com/blog/261214-french-supermarket-fridge-hack/</guid>
+            <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[一夜之间，700 家超市冷柜失控：2026 年 10 月 11 日夜间，黑客远程把法国约 700 家超市的冷柜切成除霜模式，据法国媒体报道柜内升到 50°C 左右，有设备起火，一天损失数千万欧元；欧盟出手制裁：欧盟统计这轮攻击连同…（2026-12-14 · X-CMD Blog）]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>一夜之间，700 家超市冷柜失控</strong>：2026 年 10 月 11 日夜间，黑客远程把法国约 700 家超市的冷柜切成除霜模式，据法国媒体报道柜内升到 50°C 左右，有设备起火，一天损失数千万欧元。</li><li><strong>欧盟出手制裁</strong>：欧盟统计这轮攻击连同小型水电站在内，引发至少 15 起火灾；12 月 14 日，欧盟制裁了伊朗革命卫队网络部队 Shahid Kaveh 和 3 名相关人员。</li><li><strong>冷柜挂在公网，使用默认密码</strong>：英国国家网络安全中心负责人这么说；攻击当天，法国在公网上能搜到的 Danfoss 冷柜控制台有 1,825 台。</li></ul><p><a href="https://cn.x-cmd.com/blog/261214-french-supermarket-fridge-hack/">阅读原文<a/></p>]]></content:encoded>
+            <author>official@x-cmd.com (X-CMD Blog)</author>
+            <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[GPT-6.3 Astra 实测：Agent 成本省四倍，代价是 64% 的幻觉率]]></title>
             <link>https://cn.x-cmd.com/blog/261214-gpt-6-3-astra-agent-cost/</link>
             <guid isPermaLink="false">https://cn.x-cmd.com/blog/261214-gpt-6-3-astra-agent-cost/</guid>
             <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[分数只差 1 分，成本差 4.3 倍：Astra 的 Intelligence Index 与 Fable 5.2 几乎持平，单任务成本只有四分之一，差距主要来自更少的输出；缓存读写是成本大头：占 Astra 单任务成本近七成，长…（2026-12-14 · X-CMD Blog）]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>分数只差 1 分，成本差 4.3 倍</strong>：Astra 的 Intelligence Index 与 Fable 5.2 几乎持平，单任务成本只有四分之一，差距主要来自更少的输出。</li><li><strong>缓存读写是成本大头</strong>：占 Astra 单任务成本近七成，长流程 Agent 的上下文开销会持续累积。</li><li><strong>最高档位性价比下降</strong>：从 xhigh 升到 max，成本 2.2 倍只多 2 分。</li><li><strong>幻觉率反而更高</strong>：AA-Omniscience v1.1 中 Astra 幻觉率 64%，比 GPT-6.2 Astra 和 Fable 5.2 高 5 个百分点。</li><li><strong>长上下文有价格断点</strong>：输入超过 272K Token，输入与缓存读写价格翻倍、输出 +50%，单次费用约 +93%。</li></ul><p><a href="https://cn.x-cmd.com/blog/261214-gpt-6-3-astra-agent-cost/">阅读原文<a/></p>]]></content:encoded>
+            <description><![CDATA[成本省四倍：完成同类任务，Astra 单次成本只有 Claude Fable 5.2 的四分之一，综合成绩只差 1 分；差距来自输出量：Fable 的输出量是 Astra 的 6 倍，最终成绩却只多了 1 分；缓存读写是成本大头…（2026-12-14 · X-CMD Blog）]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>成本省四倍</strong>：完成同类任务，Astra 单次成本只有 Claude Fable 5.2 的四分之一，综合成绩只差 1 分。</li><li><strong>差距来自输出量</strong>：Fable 的输出量是 Astra 的 6 倍，最终成绩却只多了 1 分。</li><li><strong>缓存读写是成本大头</strong>：在 Astra 的单任务成本里占近七成，多轮 Agent 尤其要控制上下文长度。</li><li><strong>最高档位性价比低</strong>：从 xhigh 升到 max，成本 2.2 倍只多 2 分，耗时增加一倍以上。</li><li><strong>幻觉率 64%</strong>：高于 GPT-6.2 Astra 和 Fable 5.2，涉及事实准确性的工作需要额外校验。</li></ul><p><a href="https://cn.x-cmd.com/blog/261214-gpt-6-3-astra-agent-cost/">阅读原文<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
@@ -145,12 +165,12 @@
             <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[办卡健身花冤枉钱？这几种运动几分钟也能减肥]]></title>
+            <title><![CDATA[每天爬楼快走 3-5 分钟，死亡风险降低 44%]]></title>
             <link>https://cn.x-cmd.com/blog/261210-daily-walk-vs-weekend-workout/</link>
             <guid isPermaLink="false">https://cn.x-cmd.com/blog/261210-daily-walk-vs-weekend-workout/</guid>
             <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[风险降幅：每天 3～5 分钟剧烈活动，全因死亡风险可能降低 44%，主要心血管事件可能降低 38%；时长越多降幅越大：每天累计 1～3 分钟对应风险降低 34%，达到 5～10 分钟时降幅可能达 52%；强度门槛：快速爬楼梯约 8…（2026-12-10 · X-CMD Blog）]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>风险降幅</strong>：每天 3～5 分钟剧烈活动，全因死亡风险可能降低 44%，主要心血管事件可能降低 38%。</li><li><strong>时长越多降幅越大</strong>：每天累计 1～3 分钟对应风险降低 34%，达到 5～10 分钟时降幅可能达 52%。</li><li><strong>强度门槛</strong>：快速爬楼梯约 8.8 MET、跑步约 8.3 MET，普通通勤快走约 4.3 MET 通常还不够。</li><li><strong>口径提醒</strong>：研究针对平时不做休闲锻炼的人群，观察到的是关联而非因果；癌症数据来自另一项研究。</li><li><strong>从零开始也行</strong>：几分钟日常活动不能替代规律锻炼，但对平时很少运动的人，每天先增加几分钟就是不错的起点。</li></ul><p><a href="https://cn.x-cmd.com/blog/261210-daily-walk-vs-weekend-workout/">阅读原文<a/></p>]]></content:encoded>
+            <description><![CDATA[44% 的降幅：每次持续 3～5 分钟剧烈活动的人，全因死亡风险低 44%，主要心血管事件风险低 38%；累计越多降得越多：每次 1～3 分钟对应风险低 34%，每天累计 5～10 分钟降幅达到 52%；强度看 MET：快速爬楼梯…（2026-12-10 · X-CMD Blog）]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>44% 的降幅</strong>：每次持续 3～5 分钟剧烈活动的人，全因死亡风险低 44%，主要心血管事件风险低 38%。</li><li><strong>累计越多降得越多</strong>：每次 1～3 分钟对应风险低 34%，每天累计 5～10 分钟降幅达到 52%。</li><li><strong>强度看 MET</strong>：快速爬楼梯约 8.8 MET、跑步约 8.3 MET 属剧烈活动，普通通勤快走约 4.3 MET 是中等强度。</li><li><strong>不必专门去锻炼</strong>：通勤、午休、上下楼都能凑出几分钟高强度活动，关键是累计时间。</li><li><strong>口径</strong>：研究针对平时没有休闲锻炼习惯的人群；癌症相关数据来自另一项研究，统计口径有所不同。</li></ul><p><a href="https://cn.x-cmd.com/blog/261210-daily-walk-vs-weekend-workout/">阅读原文<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
@@ -179,8 +199,8 @@
             <link>https://cn.x-cmd.com/blog/261210-duck-curve-negative-price/</link>
             <guid isPermaLink="false">https://cn.x-cmd.com/blog/261210-duck-curve-negative-price/</guid>
             <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[规模：2025 年全国 23 个省级现货市场出现零电价或负电价，5 个省全年时长超过 2000 小时；集中在中午：低价时段主要集中在中午，光伏大量发电，用电需求却没有同步增长；根源在时间错配：2025 年底风电和太阳能装机占全国总…（2026-12-10 · X-CMD Blog）]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>规模</strong>：2025 年全国 23 个省级现货市场出现零电价或负电价，5 个省全年时长超过 2000 小时。</li><li><strong>集中在中午</strong>：低价时段主要集中在中午，光伏大量发电，用电需求却没有同步增长。</li><li><strong>根源在时间错配</strong>：2025 年底风电和太阳能装机占全国总装机 47.3%，发电量却只占 21.7%。</li><li><strong>错峰引导</strong>：工商业分时电价按供需设档，把一部分用电从傍晚挪到中午，既提高新能源消纳，也缓解晚高峰。</li></ul><p><a href="https://cn.x-cmd.com/blog/261210-duck-curve-negative-price/">阅读原文<a/></p>]]></content:encoded>
+            <description><![CDATA[负电价是什么：中午电价有时会低到负数，在电力市场上发电方甚至可能要付钱才能把电卖出去；不是个别现象：2025 年这种情况已出现在全国 23 个省级现货市场，部分省份全年零负电价超过 2000 小时，浙江低至每度 −0.2 元；根源…（2026-12-10 · X-CMD Blog）]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>负电价是什么</strong>：中午电价有时会低到负数，在电力市场上发电方甚至可能要付钱才能把电卖出去。</li><li><strong>不是个别现象</strong>：2025 年这种情况已出现在全国 23 个省级现货市场，部分省份全年零负电价超过 2000 小时，浙江低至每度 −0.2 元。</li><li><strong>根源在光伏</strong>：2025 年底风光装机占全国总装机 47.3%，发电量只占 21.7%，光伏出力集中在中午。</li><li><strong>负价集中在白天</strong>：山东负电价时段占比约 15.9%，全国弃风弃光也大多发生在白天。</li><li><strong>居民不能直接受益</strong>：现货市场的负电价不等于居民可以免费用电。</li></ul><p><a href="https://cn.x-cmd.com/blog/261210-duck-curve-negative-price/">阅读原文<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
@@ -195,12 +215,12 @@
             <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[你的服务器安全隐患！近九成版本过期]]></title>
+            <title><![CDATA[你的服务器还安全吗？近九成软件版本已经停更]]></title>
             <link>https://cn.x-cmd.com/blog/261210-eol-software-support/</link>
             <guid isPermaLink="false">https://cn.x-cmd.com/blog/261210-eol-software-support/</guid>
             <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[过期比例：截至 2026 年 11 月 30 日，17 个软件生态、400 条版本记录中，86% 的版本已停止安全更新；断供集中：2020～2024 年发布的 128 个版本里，有 105 个已经断供；通道差距：MySQL 快速迭…（2026-12-10 · X-CMD Blog）]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>过期比例</strong>：截至 2026 年 11 月 30 日，17 个软件生态、400 条版本记录中，86% 的版本已停止安全更新。</li><li><strong>断供集中</strong>：2020～2024 年发布的 128 个版本里，有 105 个已经断供。</li><li><strong>通道差距</strong>：MySQL 快速迭代版本最短支持 2.7 个月，LTS 版本最长达 96 个月，相差 35 倍。</li><li><strong>半维护状态</strong>：本次统计的 28 个在支持期内的版本中，15 个已进入仅安全补丁阶段，占比 54%。</li></ul><p><a href="https://cn.x-cmd.com/blog/261210-eol-software-support/">阅读原文<a/></p>]]></content:encoded>
+            <description><![CDATA[86% 已停更：十几个常用软件的几百条版本记录里，86% 已经停止安全更新；同软件差 35 倍：MySQL 支持较短的版本只有两三个月，LTS 版本能获得数年支持；在支持期也可能只剩补丁：28 个仍在支持期的版本里，15 个已进入…（2026-12-10 · X-CMD Blog）]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>86% 已停更</strong>：十几个常用软件的几百条版本记录里，86% 已经停止安全更新。</li><li><strong>同软件差 35 倍</strong>：MySQL 支持较短的版本只有两三个月，LTS 版本能获得数年支持。</li><li><strong>在支持期也可能只剩补丁</strong>：28 个仍在支持期的版本里，15 个已进入仅提供安全补丁阶段，Redis 当前全部如此。</li><li><strong>跨版本越多升级越贵</strong>：落后多代要面对依赖关系、配置格式和 API 的变化。</li><li><strong>提前升级</strong>：Ubuntu 22.04 将于 2027 年 6 月结束标准支持，届时可考虑 Ubuntu Pro 的扩展安全维护。</li></ul><p><a href="https://cn.x-cmd.com/blog/261210-eol-software-support/">阅读原文<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
@@ -215,12 +235,12 @@
             <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[GitHub 项目爆红之后，为什么有的昙花一现，有的持续走红？]]></title>
+            <title><![CDATA[你依赖的开源项目，早就停更了：Star 背后的真实走向]]></title>
             <link>https://cn.x-cmd.com/blog/261210-github-project-fame-fade/</link>
             <guid isPermaLink="false">https://cn.x-cmd.com/blog/261210-github-project-fame-fade/</guid>
             <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[走红速度：150 个项目里 39 个在公开后 3 个月内冲到峰值，最慢的超过 8 年；热度回落：峰值后 12 周只剩 26.6%，观察满一年的项目一年后中位数为 20%；发版效应：131 个项目中 100 个在发版周拿到高于平常的…（2026-12-10 · X-CMD Blog）]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>走红速度</strong>：150 个项目里 39 个在公开后 3 个月内冲到峰值，最慢的超过 8 年。</li><li><strong>热度回落</strong>：峰值后 12 周只剩 26.6%，观察满一年的项目一年后中位数为 20%。</li><li><strong>发版效应</strong>：131 个项目中 100 个在发版周拿到高于平常的 Star 增长，中位数高出约 18%。</li><li><strong>领域差异</strong>：一年后编程语言项目剩余热度中位数 8.1%，开发工具 33.3%，相差约四倍。</li></ul><p><a href="https://cn.x-cmd.com/blog/261210-github-project-fame-fade/">阅读原文<a/></p>]]></content:encoded>
+            <description><![CDATA[爆红快慢不代表质量：Playwright 发布当天靠 Hacker News 拿到约 1.4 万 Star，Deno 攒了两年才发 1.0，火得快更多是撞上时机；热度回落后只剩两成：观察期满一年的项目里只有 17 个还保留一半以上…（2026-12-10 · X-CMD Blog）]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>爆红快慢不代表质量</strong>：Playwright 发布当天靠 Hacker News 拿到约 1.4 万 Star，Deno 攒了两年才发 1.0，火得快更多是撞上时机。</li><li><strong>热度回落后只剩两成</strong>：观察期满一年的项目里只有 17 个还保留一半以上峰值热度，整体大约只剩峰值的 20%。</li><li><strong>发版能带 18% 的 Star</strong>：约四分之三的项目在发版那一周拿到更多 Star，但发版只是提醒，不是魔法。</li><li><strong>开发工具比编程语言稳</strong>：开发工具在高峰一年后保留的热度，大约是编程语言项目的四倍。</li><li><strong>Star 多不代表还在维护</strong>：Qwen3 每周新增约 161 个 Star，维护活跃度指数只有 33.9；whisper.cpp 每周约 96 个，指数却有 43.5。</li></ul><p><a href="https://cn.x-cmd.com/blog/261210-github-project-fame-fade/">阅读原文<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
@@ -355,7 +375,7 @@
             <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[全球近半海底光缆老化，网络延迟隐患正在变高]]></title>
+            <title><![CDATA[全球网络拉响警报：黑客之外，还有拖网渔船和老化电缆]]></title>
             <link>https://cn.x-cmd.com/blog/261210-submarine-cable-retirement/</link>
             <guid isPermaLink="false">https://cn.x-cmd.com/blog/261210-submarine-cable-retirement/</guid>
             <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
@@ -2989,26 +3009,6 @@
             <pubDate>Tue, 21 Oct 2025 00:00:00 GMT</pubDate>
             <description><![CDATA[Node.js v25.0.0 正式发布，带来了 V8 引擎升级至 14.1，显著提升了 JSON.stringify 性能，并引入了 Uint8Array 的 Base64/Hex 转换功能。新版本进一步强化了安全性和 Web…（2025-10-21 · X-CMD Blog）]]></description>
             <content:encoded><![CDATA[<p><b>TLDR</b></p><p>Node.js v25.0.0 正式发布，带来了 V8 引擎升级至 14.1，显著提升了 <code>JSON.stringify</code> 性能，并引入了 <code>Uint8Array</code> 的 Base64/Hex 转换功能。新版本进一步强化了安全性和 Web 标准支持，如新增 <code>--allow-net</code> 权限、默认启用 Web Storage，并移除了大量已弃用的 API，旨在提供更稳定、更安全的开发体验。</p><p><a href="https://cn.x-cmd.com/blog/251021/">阅读原文<a/></p>]]></content:encoded>
-            <author>official@x-cmd.com (X-CMD Blog)</author>
-            <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[PyTorch 2.9 发布：解锁多 GPU 编程新范式，性能与兼容性全面升级！]]></title>
-            <link>https://cn.x-cmd.com/blog/251020/</link>
-            <guid isPermaLink="false">https://cn.x-cmd.com/blog/251020/</guid>
-            <pubDate>Mon, 20 Oct 2025 00:00:00 GMT</pubDate>
-            <description><![CDATA[PyTorch 2.9 发布，带来了 C++/CUDA 扩展的稳定 ABI 更新、多 GPU 编程的对称内存支持、torch.compile 的图中断控制、更广泛的硬件加速支持（ROCm, XPU, CUDA 13），以及 Fle…（2025-10-20 · X-CMD Blog）]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><p>PyTorch 2.9 发布，带来了 C++/CUDA 扩展的稳定 ABI 更新、多 GPU 编程的对称内存支持、<code>torch.compile</code> 的图中断控制、更广泛的硬件加速支持（ROCm, XPU, CUDA 13），以及 FlexAttention 在 Intel GPU 和 X86 CPU 上的优化，同时增强了 Arm 平台的性能和覆盖范围。</p><p><a href="https://cn.x-cmd.com/blog/251020/">阅读原文<a/></p>]]></content:encoded>
-            <author>official@x-cmd.com (X-CMD Blog)</author>
-            <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[Tomcat 11.0.13 正式上线，关于加密软件出口的那些事儿]]></title>
-            <link>https://cn.x-cmd.com/blog/251019/</link>
-            <guid isPermaLink="false">https://cn.x-cmd.com/blog/251019/</guid>
-            <pubDate>Sun, 19 Oct 2025 00:00:00 GMT</pubDate>
-            <description><![CDATA[Apache Tomcat 11.0.13 版本发布，本次更新主要涉及对加密软件出口管制政策的合规性说明，强调其符合美国商务部相关规定，并可根据 ENC TSU 例外进行出口。文章还提供了获取更多信息的链接（2025-10-19 · X-CMD Blog）]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><p>Apache Tomcat 11.0.13 版本发布，本次更新主要涉及对加密软件出口管制政策的合规性说明，强调其符合美国商务部相关规定，并可根据 ENC TSU 例外进行出口。文章还提供了获取更多信息的链接。</p><p><a href="https://cn.x-cmd.com/blog/251019/">阅读原文<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>

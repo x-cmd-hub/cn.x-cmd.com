@@ -68,8 +68,8 @@
     "contentChangedAt": "2026-10-31T10:51:50Z"
   },
   "/blog/": {
-    "contentHash": "sha256:6c1491c1aff4dcb3ce5ef54414430a66cc38dbae30cf30e7d17113e47b15127c",
-    "contentChangedAt": "2026-12-14T10:43:27Z"
+    "contentHash": "sha256:1a831e4eeff9d47714d50c612caaea9efc942511a4105f514d3ef91671a405fa",
+    "contentChangedAt": "2026-12-15T12:00:46Z"
   },
   "/blog/240503/": {
     "contentHash": "sha256:38a8a2d4d0f759edd7d89864ab90b4f4d06d323699a14e5488caf8b3fd6d404c",
@@ -3260,8 +3260,8 @@
     "contentChangedAt": "2026-12-11T04:06:17Z"
   },
   "/blog/261210-daily-walk-vs-weekend-workout/": {
-    "contentHash": "sha256:5247c1ce433c5fc31bbcab7df495a4a01955a33ff229bb9aaf60d4063ee6877e",
-    "contentChangedAt": "2026-12-12T04:12:55Z"
+    "contentHash": "sha256:1ee6acc17cad88c13d0d9d9bcf18a99c4451bb033cbeea0d6b16c4743d50d61d",
+    "contentChangedAt": "2026-12-15T12:00:46Z"
   },
   "/blog/261210-database-ladder/": {
     "contentHash": "sha256:c54deceb282d994b119637106278df142a15594e9a95a0babe4855127962e146",
@@ -3272,24 +3272,24 @@
     "contentChangedAt": "2026-12-09T13:45:27Z"
   },
   "/blog/261210-duck-curve-negative-price/": {
-    "contentHash": "sha256:37e49eae1ea09fc785a5a67062a47ce0bd667a996669ca9426e1880420f4c413",
-    "contentChangedAt": "2026-12-11T09:54:52Z"
+    "contentHash": "sha256:98aafab72a5601bc9083d229543b944face629afc41c2a0405c2998d2273b390",
+    "contentChangedAt": "2026-12-15T12:00:46Z"
   },
   "/blog/261210-el-nino-commodities/": {
     "contentHash": "sha256:aabc2151f61544f99c9484ce4ba3527fb770440f98d7159a88a09226e608c4fb",
     "contentChangedAt": "2026-12-11T12:03:18Z"
   },
   "/blog/261210-eol-software-support/": {
-    "contentHash": "sha256:ef68b4ae30f8d581b48340a2d0ef7a162caf6ba447025147b0c96515154b9e1b",
-    "contentChangedAt": "2026-12-11T13:29:57Z"
+    "contentHash": "sha256:62c8a7d7558e3e98e328923be1fee200531437795d9b519de3e7059b5eaba8ea",
+    "contentChangedAt": "2026-12-15T12:00:46Z"
   },
   "/blog/261210-exercise-calorie-efficiency/": {
     "contentHash": "sha256:ae5d0fabd1d0efa5c149c673cd8a6792c9cb18f51f028d6bd9d626502db1d7f4",
     "contentChangedAt": "2026-12-11T12:03:18Z"
   },
   "/blog/261210-github-project-fame-fade/": {
-    "contentHash": "sha256:cd8c8944797fd9415cab30259749a9fd0ba3a2549011942a7d5cea298fa1b992",
-    "contentChangedAt": "2026-12-12T04:12:55Z"
+    "contentHash": "sha256:81abb7eb0c9661e4a337e23b04b6229b22d7eeb7dce24b13ba7e2d7adb49c468",
+    "contentChangedAt": "2026-12-15T12:00:46Z"
   },
   "/blog/261210-hiring-industry-profit/": {
     "contentHash": "sha256:bdabd5591f482efe5b39fa851508138a4265680aa6327a1f225582b839744a4e",
@@ -3348,8 +3348,8 @@
     "contentChangedAt": "2026-12-09T13:45:27Z"
   },
   "/blog/261210-submarine-cable-retirement/": {
-    "contentHash": "sha256:d7007e01b329d77a22bcb495c9bff10c8bb59c35f990655f588f50741e5a78dc",
-    "contentChangedAt": "2026-12-11T04:06:17Z"
+    "contentHash": "sha256:9c552a2a944c9a11f364465a5a842fce97c955947900d75bd5229fc8ef26661f",
+    "contentChangedAt": "2026-12-15T12:00:46Z"
   },
   "/blog/261210-terminal-for-ai-builders/": {
     "contentHash": "sha256:92e39f9fe48448b9d830aa3fc1ac6fbb657e700621e2cf16d03cad0a1f33bc60",
@@ -3368,28 +3368,36 @@
     "contentChangedAt": "2026-12-11T13:29:57Z"
   },
   "/blog/261211-global-debt-crisis/": {
-    "contentHash": "sha256:ddc38ad344c658a4d5c091e7fe65f82b792c01d8f0200c6ff809b1788bae346a",
-    "contentChangedAt": "2026-12-12T04:12:55Z"
+    "contentHash": "sha256:75f06076c56b399d12981203007494d88af91f3cf5b31400b9dc18d6c7a0d1f7",
+    "contentChangedAt": "2026-12-15T12:00:46Z"
   },
   "/blog/261211-google-quantum-bitcoin/": {
     "contentHash": "sha256:11bd3aedd9a4a44449061f000e27330111479f62cd93dca49a7027531371aba1",
     "contentChangedAt": "2026-12-12T04:12:55Z"
   },
   "/blog/261211-wikipedia-traffic/": {
-    "contentHash": "sha256:926659f5f488b26abafd1b8d1e96f3d47fc10a5f7cc952b48a8925617d7715f7",
-    "contentChangedAt": "2026-12-12T04:12:55Z"
+    "contentHash": "sha256:61f47b5ee2d0bb9826f572fb4e9cd00cee1d1b52e28ad45b4e35f77de8e86ba0",
+    "contentChangedAt": "2026-12-15T12:00:46Z"
   },
   "/blog/261214-ai-content-cooling/": {
     "contentHash": "sha256:595b193de72a4bbc22928f80fe94cd81d8fc00b99d1b7df17c8e4d7e75b9a0d3",
     "contentChangedAt": "2026-12-14T10:43:27Z"
   },
+  "/blog/261214-french-supermarket-fridge-hack/": {
+    "contentHash": "sha256:fac54ac448509df79145b7a67a9c7f1b395136e5538960d21be86ba66b2aad50",
+    "contentChangedAt": "2026-12-15T12:00:46Z"
+  },
   "/blog/261214-gpt-6-3-astra-agent-cost/": {
-    "contentHash": "sha256:d076f88d6e327777252ae06a94830423b9dd82e85324308aad9cfb002819a10d",
-    "contentChangedAt": "2026-12-14T10:43:27Z"
+    "contentHash": "sha256:61e926f79e3cc8005eb1fcd3313155748bc5c0f10dcb2d053fe3cc1b0dd5369e",
+    "contentChangedAt": "2026-12-15T12:00:46Z"
   },
   "/blog/261214/": {
     "contentHash": "sha256:2e53562999d275b2bdc168304c63a30335c302297f310b3d9b3bd7bb386ef059",
     "contentChangedAt": "2026-12-14T01:48:04Z"
+  },
+  "/blog/261215-doubao-phone-agent-shutdown/": {
+    "contentHash": "sha256:c4ac0fe3ed8e07960ce2c7bdaa4d5ed112c455dd3dd4103ca1861a989df915f2",
+    "contentChangedAt": "2026-12-15T12:00:46Z"
   },
   "/contact/": {
     "contentHash": "sha256:01badff0ed2a5b13744a644f14bba55e414b9d16e983d71b663bf05253b87d1c",
