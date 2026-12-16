@@ -4,7 +4,7 @@
         <title>X-CMD Blog</title>
         <link>https://cn.x-cmd.com/blog/</link>
         <description>X-CMD 官方博客，分享命令行工具、开发技巧与技术洞察。</description>
-        <lastBuildDate>Wed, 16 Dec 2026 09:07:51 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 16 Dec 2026 10:28:19 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <image>
@@ -14,6 +14,26 @@
         </image>
         <copyright>CC BY-NC-ND 4.0 2024 © 李均豪(Li Junhao)</copyright>
         <atom:link href="https://cn.x-cmd.com/feed.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[在业务层狂飙，在底层踩刹车：Go 官方开始给 AI 代码立规矩]]></title>
+            <link>https://cn.x-cmd.com/blog/261216-go-ai-code-rules/</link>
+            <guid isPermaLink="false">https://cn.x-cmd.com/blog/261216-go-ai-code-rules/</guid>
+            <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[提交多了，合入少了：Go 项目偶发贡献量涨到原来的 3 倍，合入率却从 60% 左右跌到 30%；Slop 挤占维护时间：AI 批量生成、质量不过关的提交被称为 Slop，真正让维护者头疼的是筛选成本；AI 容易把事情做复杂：Go…（2026-12-16 · X-CMD Blog）]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>提交多了，合入少了</strong>：Go 项目偶发贡献量涨到原来的 3 倍，合入率却从 60% 左右跌到 30%。</li><li><strong>Slop 挤占维护时间</strong>：AI 批量生成、质量不过关的提交被称为 Slop，真正让维护者头疼的是筛选成本。</li><li><strong>AI 容易把事情做复杂</strong>：Go 官方指出 LLM 缺乏在多种软件质量之间做判断和平衡的能力。</li><li><strong>两条规矩</strong>：提交前必须自己读懂代码；不允许把 AI 列为联名作者——代码可以 AI 写，但得人签字画押。</li><li><strong>软件工程正在分裂成两个物种</strong>：业务层重交付速度，底层重每一处改动是否经得起推敲。</li></ul><p><a href="https://cn.x-cmd.com/blog/261216-go-ai-code-rules/">阅读原文<a/></p>]]></content:encoded>
+            <author>official@x-cmd.com (X-CMD Blog)</author>
+            <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[iPhone 隐私保护出现漏洞：一个恶意 App，就能偷偷翻你的相册]]></title>
+            <link>https://cn.x-cmd.com/blog/261216-ios-sandbox-escape/</link>
+            <guid isPermaLink="false">https://cn.x-cmd.com/blog/261216-ios-sandbox-escape/</guid>
+            <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[沙盒被绕过：Hotd0g 影响 iOS 15.0 至 27.3 RC，没给照片权限的 App 仍可能读到相册；不只是照片：恶意 App 还可能读取其他 App 的部分本地文件和系统配置；上报后等了 140 天：研究员 2026-0…（2026-12-16 · X-CMD Blog）]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>沙盒被绕过</strong>：Hotd0g 影响 iOS 15.0 至 27.3 RC，没给照片权限的 App 仍可能读到相册。</li><li><strong>不只是照片</strong>：恶意 App 还可能读取其他 App 的部分本地文件和系统配置。</li><li><strong>上报后等了 140 天</strong>：研究员 2026-07-24 上报苹果，12-11 仍未修复，比常见的 90 天披露期限更长。</li><li><strong>仍有边界</strong>：钥匙串密码、核心隐私权限、健康数据与内核仍受保护，普通 App 也没拿到最高权限。</li><li><strong>现在能做的三件事</strong>：少装来路不明的 App、留意后续安全更新、别乱装所谓的「漏洞检测工具」。</li></ul><p><a href="https://cn.x-cmd.com/blog/261216-ios-sandbox-escape/">阅读原文<a/></p>]]></content:encoded>
+            <author>official@x-cmd.com (X-CMD Blog)</author>
+            <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
+        </item>
         <item>
             <title><![CDATA[豆包手机彻底下线，被 155 家 APP 联合封杀]]></title>
             <link>https://cn.x-cmd.com/blog/261215-doubao-phone-agent-shutdown/</link>
@@ -2989,26 +3009,6 @@
             <pubDate>Thu, 23 Oct 2025 00:00:00 GMT</pubDate>
             <description><![CDATA[X-CMD 发布 v0.7.1 Beta！；新增 claude router 和 claude skill，支持多模型接入和技能管理；claude、codex 和 gemini 模块共同引入了 skill 机制；优化了 uptim…（2025-10-23 · X-CMD Blog）]]></description>
             <content:encoded><![CDATA[<p><b>TLDR</b></p><p>X-CMD 发布 v0.7.1 Beta！</p><ul><li>新增 <code>claude router</code> 和 <code>claude skill</code>，支持多模型接入和技能管理；</li><li>claude、codex 和 gemini 模块共同引入了 <code>skill</code> 机制。</li><li>优化了 <code>uptime</code> 和 <code>whisper</code> 模块的使用体验。</li></ul><p><a href="https://cn.x-cmd.com/blog/251023/">阅读原文<a/></p>]]></content:encoded>
-            <author>official@x-cmd.com (X-CMD Blog)</author>
-            <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[bat v0.26.0 发布：从新增平台支持到语法增强，一次全面升级]]></title>
-            <link>https://cn.x-cmd.com/blog/251022/</link>
-            <guid isPermaLink="false">https://cn.x-cmd.com/blog/251022/</guid>
-            <pubDate>Wed, 22 Oct 2025 00:00:00 GMT</pubDate>
-            <description><![CDATA[bat 开源工具发布 v0.26.0 版本。此次更新在功能、错误修复、依赖库升级以及语法支持方面均有显著改进，包括新增 Windows ARM64 构建、优化行范围显示、修复 UTF-8 BOM 问题、支持更多编程语言和主题等，旨…（2025-10-22 · X-CMD Blog）]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><p><code>bat</code> 开源工具发布 v0.26.0 版本。此次更新在功能、错误修复、依赖库升级以及语法支持方面均有显著改进，包括新增 Windows ARM64 构建、优化行范围显示、修复 UTF-8 BOM 问题、支持更多编程语言和主题等，旨在提升用户在代码查看和管理方面的体验。</p><p><a href="https://cn.x-cmd.com/blog/251022/">阅读原文<a/></p>]]></content:encoded>
-            <author>official@x-cmd.com (X-CMD Blog)</author>
-            <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[Node.js v25 发布：V8引擎升级、安全特性增强！]]></title>
-            <link>https://cn.x-cmd.com/blog/251021/</link>
-            <guid isPermaLink="false">https://cn.x-cmd.com/blog/251021/</guid>
-            <pubDate>Tue, 21 Oct 2025 00:00:00 GMT</pubDate>
-            <description><![CDATA[Node.js v25.0.0 正式发布，带来了 V8 引擎升级至 14.1，显著提升了 JSON.stringify 性能，并引入了 Uint8Array 的 Base64/Hex 转换功能。新版本进一步强化了安全性和 Web…（2025-10-21 · X-CMD Blog）]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><p>Node.js v25.0.0 正式发布，带来了 V8 引擎升级至 14.1，显著提升了 <code>JSON.stringify</code> 性能，并引入了 <code>Uint8Array</code> 的 Base64/Hex 转换功能。新版本进一步强化了安全性和 Web 标准支持，如新增 <code>--allow-net</code> 权限、默认启用 Web Storage，并移除了大量已弃用的 API，旨在提供更稳定、更安全的开发体验。</p><p><a href="https://cn.x-cmd.com/blog/251021/">阅读原文<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>

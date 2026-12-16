@@ -68,8 +68,8 @@
     "contentChangedAt": "2026-10-31T10:51:50Z"
   },
   "/blog/": {
-    "contentHash": "sha256:6f0b18a0894fb7b7cb3c777f845e5df9c28cc208b3fa3af8ac6a8d184a470e93",
-    "contentChangedAt": "2026-12-16T08:55:00Z"
+    "contentHash": "sha256:625d3bae4a996100d5f42bac876c32bc65016eac50595a07c449011a688e80eb",
+    "contentChangedAt": "2026-12-16T10:14:52Z"
   },
   "/blog/240503/": {
     "contentHash": "sha256:38a8a2d4d0f759edd7d89864ab90b4f4d06d323699a14e5488caf8b3fd6d404c",
@@ -3398,6 +3398,14 @@
   "/blog/261215-doubao-phone-agent-shutdown/": {
     "contentHash": "sha256:c4ac0fe3ed8e07960ce2c7bdaa4d5ed112c455dd3dd4103ca1861a989df915f2",
     "contentChangedAt": "2026-12-15T12:00:46Z"
+  },
+  "/blog/261216-go-ai-code-rules/": {
+    "contentHash": "sha256:6a5241cb6a340eb3cafcacd70faad9b3c6aeda0abc264052d1e9060835d945a6",
+    "contentChangedAt": "2026-12-16T10:14:52Z"
+  },
+  "/blog/261216-ios-sandbox-escape/": {
+    "contentHash": "sha256:c8928afc0a27c77d44bcdd8d68f955c779c971d680a27510235497d22c634f05",
+    "contentChangedAt": "2026-12-16T10:14:52Z"
   },
   "/contact/": {
     "contentHash": "sha256:01badff0ed2a5b13744a644f14bba55e414b9d16e983d71b663bf05253b87d1c",
