@@ -4,7 +4,7 @@
         <title>X-CMD Blog</title>
         <link>https://cn.x-cmd.com/blog/</link>
         <description>X-CMD 官方博客，分享命令行工具、开发技巧与技术洞察。</description>
-        <lastBuildDate>Wed, 16 Dec 2026 10:28:19 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 16 Dec 2026 11:40:54 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <image>
@@ -15,7 +15,7 @@
         <copyright>CC BY-NC-ND 4.0 2024 © 李均豪(Li Junhao)</copyright>
         <atom:link href="https://cn.x-cmd.com/feed.xml" rel="self" type="application/rss+xml"/>
         <item>
-            <title><![CDATA[在业务层狂飙，在底层踩刹车：Go 官方开始给 AI 代码立规矩]]></title>
+            <title><![CDATA[在业务层狂飙，在底层踩刹车：Go 官方紧急叫停 AI 代码]]></title>
             <link>https://cn.x-cmd.com/blog/261216-go-ai-code-rules/</link>
             <guid isPermaLink="false">https://cn.x-cmd.com/blog/261216-go-ai-code-rules/</guid>
             <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>

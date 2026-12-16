@@ -68,8 +68,8 @@
     "contentChangedAt": "2026-10-31T10:51:50Z"
   },
   "/blog/": {
-    "contentHash": "sha256:625d3bae4a996100d5f42bac876c32bc65016eac50595a07c449011a688e80eb",
-    "contentChangedAt": "2026-12-16T10:14:52Z"
+    "contentHash": "sha256:41548495faefcef3824657e1be997d1999e51996c6951a3e99b6b43567f1b8c8",
+    "contentChangedAt": "2026-12-16T11:39:59Z"
   },
   "/blog/240503/": {
     "contentHash": "sha256:38a8a2d4d0f759edd7d89864ab90b4f4d06d323699a14e5488caf8b3fd6d404c",
@@ -3400,8 +3400,8 @@
     "contentChangedAt": "2026-12-15T12:00:46Z"
   },
   "/blog/261216-go-ai-code-rules/": {
-    "contentHash": "sha256:6a5241cb6a340eb3cafcacd70faad9b3c6aeda0abc264052d1e9060835d945a6",
-    "contentChangedAt": "2026-12-16T10:14:52Z"
+    "contentHash": "sha256:f4defde41cd06e6d88a3698aab9f867084591f0f3cfd0491812ae98fc85feb2a",
+    "contentChangedAt": "2026-12-16T11:39:59Z"
   },
   "/blog/261216-ios-sandbox-escape/": {
     "contentHash": "sha256:c8928afc0a27c77d44bcdd8d68f955c779c971d680a27510235497d22c634f05",
