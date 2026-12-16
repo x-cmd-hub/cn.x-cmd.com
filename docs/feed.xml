@@ -4,7 +4,7 @@
         <title>X-CMD Blog</title>
         <link>https://cn.x-cmd.com/blog/</link>
         <description>X-CMD 官方博客，分享命令行工具、开发技巧与技术洞察。</description>
-        <lastBuildDate>Tue, 15 Dec 2026 19:37:20 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 16 Dec 2026 09:07:51 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <image>
@@ -25,12 +25,12 @@
             <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[AI 让人人都能创作，怎样做出更受欢迎的作品？]]></title>
+            <title><![CDATA[AI 让人人都能创作，怎样做出更有流量的作品？]]></title>
             <link>https://cn.x-cmd.com/blog/261214-ai-content-cooling/</link>
             <guid isPermaLink="false">https://cn.x-cmd.com/blog/261214-ai-content-cooling/</guid>
             <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[反感在上升：2025 年 5 月到 11 月，年轻听众对 AI 影视的净接受度从 −6% 降到 −13%，AI 音乐从 −6% 降到 −16%；越像真人越不适：AI 写歌词 29% 强烈不适，AI 创作整首原创歌 32%，AI 声…（2026-12-14 · X-CMD Blog）]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>反感在上升</strong>：2025 年 5 月到 11 月，年轻听众对 AI 影视的净接受度从 −6% 降到 −13%，AI 音乐从 −6% 降到 −16%。</li><li><strong>越像真人越不适</strong>：AI 写歌词 29% 强烈不适，AI 创作整首原创歌 32%，AI 声线演唱原创歌 34%。</li><li><strong>信任也被牵连</strong>：作品用了 AI 却不说，争议会从质量转向信任；Spotify 已推出创作者真人验证工具。</li><li><strong>效率归 AI，辨识度归你</strong>：选题、表达、审美和真人声音的使用，仍要创作者自己把关。</li></ul><p><a href="https://cn.x-cmd.com/blog/261214-ai-content-cooling/">阅读原文<a/></p>]]></content:encoded>
+            <description><![CDATA[产量上去了，反感也上来了：2,000 名美国听众的追踪显示，年轻群体对 AI 音乐的净接受指标半年从 −6% 降到 −16%；越像真人越招抵触：AI 写歌词反感较低，整首 AI 创作更高，AI 模仿真人声线演唱达到 34%；短视频…（2026-12-14 · X-CMD Blog）]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>产量上去了，反感也上来了</strong>：2,000 名美国听众的追踪显示，年轻群体对 AI 音乐的净接受指标半年从 −6% 降到 −16%。</li><li><strong>越像真人越招抵触</strong>：AI 写歌词反感较低，整首 AI 创作更高，AI 模仿真人声线演唱达到 34%。</li><li><strong>短视频的变量还是内容设计</strong>：选题、封面、内容呈现和解说都与传播效果相关，视频时长反而没那么关键。</li><li><strong>搜索是另一半增量</strong>：小红书月均 70% 用户用搜索、日均 6 亿次；B 站科技内容有稳定观看需求。</li><li><strong>别为流量隐瞒 AI</strong>：正确打标不限流，大方标明 AI 辅助反而能避开受众的被欺骗感。</li></ul><p><a href="https://cn.x-cmd.com/blog/261214-ai-content-cooling/">阅读原文<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
@@ -45,12 +45,12 @@
             <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[GPT-6.3 Astra 实测：Agent 成本省四倍，代价是 64% 的幻觉率]]></title>
+            <title><![CDATA[GPT-6.3 Astra 玩出花：复原圆明园、生成 3D 游戏，实力和成本表现如何？]]></title>
             <link>https://cn.x-cmd.com/blog/261214-gpt-6-3-astra-agent-cost/</link>
             <guid isPermaLink="false">https://cn.x-cmd.com/blog/261214-gpt-6-3-astra-agent-cost/</guid>
             <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[成本省四倍：完成同类任务，Astra 单次成本只有 Claude Fable 5.2 的四分之一，综合成绩只差 1 分；差距来自输出量：Fable 的输出量是 Astra 的 6 倍，最终成绩却只多了 1 分；缓存读写是成本大头…（2026-12-14 · X-CMD Blog）]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>成本省四倍</strong>：完成同类任务，Astra 单次成本只有 Claude Fable 5.2 的四分之一，综合成绩只差 1 分。</li><li><strong>差距来自输出量</strong>：Fable 的输出量是 Astra 的 6 倍，最终成绩却只多了 1 分。</li><li><strong>缓存读写是成本大头</strong>：在 Astra 的单任务成本里占近七成，多轮 Agent 尤其要控制上下文长度。</li><li><strong>最高档位性价比低</strong>：从 xhigh 升到 max，成本 2.2 倍只多 2 分，耗时增加一倍以上。</li><li><strong>幻觉率 64%</strong>：高于 GPT-6.2 Astra 和 Fable 5.2，涉及事实准确性的工作需要额外校验。</li></ul><p><a href="https://cn.x-cmd.com/blog/261214-gpt-6-3-astra-agent-cost/">阅读原文<a/></p>]]></content:encoded>
+            <description><![CDATA[多模态是原生的：Astra 把音频和视频作为原生 Token 处理，听声辨字、看视频找细节不必先转文字再抽帧；Agent 任务成本只有四分之一：与 Fable 5.2 成绩相差不大、成本差 4.3 倍；缓存命中率更高，缓存读取价只…（2026-12-14 · X-CMD Blog）]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>多模态是原生的</strong>：Astra 把音频和视频作为原生 Token 处理，听声辨字、看视频找细节不必先转文字再抽帧。</li><li><strong>Agent 任务成本只有四分之一</strong>：与 Fable 5.2 成绩相差不大、成本差 4.3 倍；缓存命中率更高，缓存读取价只有普通输入的 1/20。</li><li><strong>档位差别很大</strong>：medium 单次成本一块钱出头；high 成绩超过 Opus 5.5 最高档、价格约其 1/5；再往 max 分数只多两三分，成本耗时却翻几倍。</li><li><strong>Persistent 适合大工程</strong>：最长持续推理 24 小时，高难数学与内核编程提升明显，但开销约 max 的三倍、单任务二十多分钟。</li><li><strong>幻觉率仍要验证</strong>：AA-Omniscience 中高于前代和 Fable 5.2，关键事实与生产操作要交叉验证。</li></ul><p><a href="https://cn.x-cmd.com/blog/261214-gpt-6-3-astra-agent-cost/">阅读原文<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
@@ -105,7 +105,7 @@
             <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[维基百科流量被吸干，AI 越聪明，人类的免费知识库萎缩越快]]></title>
+            <title><![CDATA[维基百科流量被吸干，AI 越聪明，免费知识库萎缩越快]]></title>
             <link>https://cn.x-cmd.com/blog/261211-wikipedia-traffic/</link>
             <guid isPermaLink="false">https://cn.x-cmd.com/blog/261211-wikipedia-traffic/</guid>
             <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
