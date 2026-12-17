@@ -4,7 +4,7 @@
         <title>X-CMD Blog</title>
         <link>https://cn.x-cmd.com/blog/</link>
         <description>X-CMD 官方博客，分享命令行工具、开发技巧与技术洞察。</description>
-        <lastBuildDate>Thu, 17 Dec 2026 08:18:05 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 17 Dec 2026 12:41:53 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <image>
@@ -15,12 +15,32 @@
         <copyright>CC BY-NC-ND 4.0 2024 © 李均豪(Li Junhao)</copyright>
         <atom:link href="https://cn.x-cmd.com/feed.xml" rel="self" type="application/rss+xml"/>
         <item>
+            <title><![CDATA[AI 招聘诈骗正在收割应届生、打工人，找工作前花 3 分钟，看完就避坑]]></title>
+            <link>https://cn.x-cmd.com/blog/261217-ai-job-scam/</link>
+            <guid isPermaLink="false">https://cn.x-cmd.com/blog/261217-ai-job-scam/</guid>
+            <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[AI 包装全套招聘：盗 Logo、用 AI 生成招聘广告、按简历定制邀约话术，靠“排版粗糙”识破骗子的老经验失效了；留意骗子的三个目的：骗钱、骗资料、骗权限。核 HR 身份、不在主力机装陌生工具、不交钱不垫资，四条防线能挡住大多数（2026-12-17 · X-CMD Blog）]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>AI 包装全套招聘</strong>：盗 Logo、用 AI 生成招聘广告、按简历定制邀约话术，靠“排版粗糙”识破骗子的老经验失效了。</li><li><strong>留意骗子的三个目的</strong>：骗钱、骗资料、骗权限。核 HR 身份、不在主力机装陌生工具、不交钱不垫资，四条防线能挡住大多数。</li></ul><p><a href="https://cn.x-cmd.com/blog/261217-ai-job-scam/">阅读原文<a/></p>]]></content:encoded>
+            <author>official@x-cmd.com (X-CMD Blog)</author>
+            <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
+        </item>
+        <item>
             <title><![CDATA[都说芯片要脱钩，九成货没出亚洲]]></title>
             <link>https://cn.x-cmd.com/blog/261217-chip-trade-flows/</link>
             <guid isPermaLink="false">https://cn.x-cmd.com/blog/261217-chip-trade-flows/</guid>
             <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
             <description><![CDATA[92.7% 落在东亚及东南亚：2023 年八大出口方合计出口 7,867 亿美元集成电路，去北美的只有 4.2%——政策在新闻里推进，货流在地理上原地不动；台湾出口 97.8% 留在亚洲：台湾 154.9 十亿美元的集成电路，97…（2026-12-17 · X-CMD Blog）]]></description>
             <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>92.7% 落在东亚及东南亚</strong>：2023 年八大出口方合计出口 7,867 亿美元集成电路，去北美的只有 4.2%——政策在新闻里推进，货流在地理上原地不动。</li><li><strong>台湾出口 97.8% 留在亚洲</strong>：台湾 154.9 十亿美元的集成电路，97.8% 流向东亚及东南亚；中国大陆 119.8 十亿美元紧随其后。</li><li><strong>香港是中转不是终点</strong>：香港流出的 187.7 十亿美元占 23.9%，很多货跨境账面上先过一道香港再分拨——看那条流是枢纽吞吐量，不是终端市场。</li><li><strong>口径</strong>：HS 8542 集成电路，各出口方前十目的地按地区归并，数据来自 World Bank WITS / UN Comtrade，长尾目的地不在图内。</li></ul><p><a href="https://cn.x-cmd.com/blog/261217-chip-trade-flows/">阅读原文<a/></p>]]></content:encoded>
+            <author>official@x-cmd.com (X-CMD Blog)</author>
+            <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[欧盟出手禁止 AI 裁员？]]></title>
+            <link>https://cn.x-cmd.com/blog/261217-eu-quality-jobs-act-ai-dismissal/</link>
+            <guid isPermaLink="false">https://cn.x-cmd.com/blog/261217-eu-quality-jobs-act-ai-dismissal/</guid>
+            <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[开除员工必须由人决定：12 月 15 日，欧盟委员会提出《优质就业法案》草案，开除、停职、罚款、调岗这几类决定，不能只由 AI 或算法做出；员工可以要求人工重审：员工可以要求公司解释 AI 做的决定，并派人复核；草案还禁止公司用…（2026-12-17 · X-CMD Blog）]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>开除员工必须由人决定</strong>：12 月 15 日，欧盟委员会提出《优质就业法案》草案，开除、停职、罚款、调岗这几类决定，不能只由 AI 或算法做出。</li><li><strong>员工可以要求人工重审</strong>：员工可以要求公司解释 AI 做的决定，并派人复核；草案还禁止公司用 AI 处理员工脑数据、预判员工行为。</li><li><strong>公司用 AI 替代岗位而裁员，草案不管</strong>：欧洲工会认为草案力度太弱。草案还要经欧洲议会和成员国批准，生效后有两年过渡期。</li></ul><p><a href="https://cn.x-cmd.com/blog/261217-eu-quality-jobs-act-ai-dismissal/">阅读原文<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
@@ -85,7 +105,7 @@
             <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[豆包手机彻底下线，被 155 家 APP 联合封杀]]></title>
+            <title><![CDATA[豆包手机彻底下线，被友商 APP 联合封杀]]></title>
             <link>https://cn.x-cmd.com/blog/261215-doubao-phone-agent-shutdown/</link>
             <guid isPermaLink="false">https://cn.x-cmd.com/blog/261215-doubao-phone-agent-shutdown/</guid>
             <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
@@ -110,7 +130,7 @@
             <guid isPermaLink="false">https://cn.x-cmd.com/blog/261214-french-supermarket-fridge-hack/</guid>
             <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
             <description><![CDATA[一夜之间，700 家超市冷柜失控：2026 年 10 月 11 日夜间，黑客远程把法国约 700 家超市的冷柜切成除霜模式，据法国媒体报道柜内升到 50°C 左右，有设备起火，一天损失数千万欧元；欧盟出手制裁：欧盟统计这轮攻击连同…（2026-12-14 · X-CMD Blog）]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>一夜之间，700 家超市冷柜失控</strong>：2026 年 10 月 11 日夜间，黑客远程把法国约 700 家超市的冷柜切成除霜模式，据法国媒体报道柜内升到 50°C 左右，有设备起火，一天损失数千万欧元。</li><li><strong>欧盟出手制裁</strong>：欧盟统计这轮攻击连同小型水电站在内，引发至少 15 起火灾；12 月 14 日，欧盟制裁了伊朗革命卫队网络部队 Shahid Kaveh 和 3 名相关人员。</li><li><strong>冷柜挂在公网，使用默认密码</strong>：英国国家网络安全中心负责人这么说；攻击当天，法国在公网上能搜到的 Danfoss 冷柜控制台有 1,825 台。</li></ul><p><a href="https://cn.x-cmd.com/blog/261214-french-supermarket-fridge-hack/">阅读原文<a/></p>]]></content:encoded>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>一夜之间，700 家超市冷柜失控</strong>：2026 年 10 月 11 日夜间，黑客远程把法国约 700 家超市的冷柜切成除霜模式，据法国媒体报道柜内升到 50°C 左右，有设备起火，一天损失数千万欧元。</li><li><strong>欧盟出手制裁</strong>：欧盟统计这轮攻击连同小型水电站在内，引发至少 15 起火灾；12 月 14 日，欧盟制裁了背后的伊朗黑客组织和 3 名负责人。</li><li><strong>冷柜挂在公网，使用默认密码</strong>：英国国家网络安全中心负责人这么说；攻击当天，法国在公网上能搜到的 Danfoss 冷柜控制台有 1,825 台。</li></ul><p><a href="https://cn.x-cmd.com/blog/261214-french-supermarket-fridge-hack/">阅读原文<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
@@ -2989,26 +3009,6 @@
             <pubDate>Fri, 31 Oct 2025 00:00:00 GMT</pubDate>
             <description><![CDATA[TIOBE 指数 10 月份报告显示，Python 继续稳居榜首，而 C、C++ 和 Java 之间的第二名争夺异常激烈，C 凭借 C23 的发布暂时领先。C# 紧随其后，显示出强劲的增长势头（2025-10-31 · X-CMD Blog）]]></description>
             <content:encoded><![CDATA[<p><b>TLDR</b></p><p>TIOBE 指数 10 月份报告显示，Python 继续稳居榜首，而 C、C++ 和 Java 之间的第二名争夺异常激烈，C 凭借 C23 的发布暂时领先。C# 紧随其后，显示出强劲的增长势头。</p><p><a href="https://cn.x-cmd.com/blog/251031/">阅读原文<a/></p>]]></content:encoded>
-            <author>official@x-cmd.com (X-CMD Blog)</author>
-            <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[Tor Browser 15.0 发布：桌面端效率提升，Android 安全再升级！]]></title>
-            <link>https://cn.x-cmd.com/blog/251030/</link>
-            <guid isPermaLink="false">https://cn.x-cmd.com/blog/251030/</guid>
-            <pubDate>Thu, 30 Oct 2025 00:00:00 GMT</pubDate>
-            <description><![CDATA[Tor Browser 发布 15.0 版本，基于 Firefox ESR 140，带来了桌面端的垂直标签页、标签组和统一搜索按钮等功能，以及 Android 端的屏幕锁定安全增强。同时，新版本也对部分旧版 Android 和 x…（2025-10-30 · X-CMD Blog）]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><p>Tor Browser 发布 15.0 版本，基于 Firefox ESR 140，带来了桌面端的垂直标签页、标签组和统一搜索按钮等功能，以及 Android 端的屏幕锁定安全增强。同时，新版本也对部分旧版 Android 和 x86 Linux 系统停止支持，并调整了 WebAssembly 的管理方式。</p><p><a href="https://cn.x-cmd.com/blog/251030/">阅读原文<a/></p>]]></content:encoded>
-            <author>official@x-cmd.com (X-CMD Blog)</author>
-            <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[不止是版本号升级！Patina v13.0.0 带来了哪些颠覆性改进？]]></title>
-            <link>https://cn.x-cmd.com/blog/251029/</link>
-            <guid isPermaLink="false">https://cn.x-cmd.com/blog/251029/</guid>
-            <pubDate>Wed, 29 Oct 2025 00:00:00 GMT</pubDate>
-            <description><![CDATA[Patina 项目发布了 v13.0.0 版本，本次更新主要聚焦于性能优化、代码重构、安全性和文档改进。关键亮点包括 uefi_allocators 的性能提升、FromHob derive 宏对 zerocopy 的集成、Pag…（2025-10-29 · X-CMD Blog）]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><p>Patina 项目发布了 v13.0.0 版本，本次更新主要聚焦于性能优化、代码重构、安全性和文档改进。关键亮点包括 <code>uefi_allocators</code> 的性能提升、<code>FromHob</code> derive 宏对 <code>zerocopy</code> 的集成、<code>PageAllocatorStub</code> 的引入以及 UEFI 内存映射使用测试的增强。这些更新旨在提升 Patina 的健壮性、效率和可维护性，为底层系统开发提供更可靠的基础。</p><p><a href="https://cn.x-cmd.com/blog/251029/">阅读原文<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>

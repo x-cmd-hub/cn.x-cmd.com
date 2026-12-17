@@ -68,8 +68,8 @@
     "contentChangedAt": "2026-10-31T10:51:50Z"
   },
   "/blog/": {
-    "contentHash": "sha256:6cda8f92ffcec70166fe7e56e7bd4f2086e6baae74113a91ce5926cb56db91fa",
-    "contentChangedAt": "2026-12-17T08:09:05Z"
+    "contentHash": "sha256:b2c61ee01ed6b6a45121d07c00ffdd73f668c3def450e3bc544756bf0d484fe6",
+    "contentChangedAt": "2026-12-17T12:41:07Z"
   },
   "/blog/240503/": {
     "contentHash": "sha256:38a8a2d4d0f759edd7d89864ab90b4f4d06d323699a14e5488caf8b3fd6d404c",
@@ -3388,8 +3388,8 @@
     "contentChangedAt": "2026-12-16T08:55:00Z"
   },
   "/blog/261214-french-supermarket-fridge-hack/": {
-    "contentHash": "sha256:fac54ac448509df79145b7a67a9c7f1b395136e5538960d21be86ba66b2aad50",
-    "contentChangedAt": "2026-12-15T12:00:46Z"
+    "contentHash": "sha256:de5565b2a33da90c2bac5eff076ce73a52c16c2183278584b7dcf5afd800696e",
+    "contentChangedAt": "2026-12-17T12:41:07Z"
   },
   "/blog/261214-gpt-6-3-astra-agent-cost/": {
     "contentHash": "sha256:d8175e542640c3fb54ab8828e99c134783d354881d42c73ee36fbc0787deefa7",
@@ -3400,8 +3400,8 @@
     "contentChangedAt": "2026-12-14T01:48:04Z"
   },
   "/blog/261215-doubao-phone-agent-shutdown/": {
-    "contentHash": "sha256:c4ac0fe3ed8e07960ce2c7bdaa4d5ed112c455dd3dd4103ca1861a989df915f2",
-    "contentChangedAt": "2026-12-15T12:00:46Z"
+    "contentHash": "sha256:c34c3e44054a2bf6f884061cacca38c6f908c57f8427881756681702bb070aa0",
+    "contentChangedAt": "2026-12-17T12:41:07Z"
   },
   "/blog/261216-ai-fraud/": {
     "contentHash": "sha256:8568599ff52f3bd88f2032b71f836ca1abc14c215bef5c979c3ff82c66d02ab3",
@@ -3419,9 +3419,17 @@
     "contentHash": "sha256:8473a1398e5664b56b21d677441bf36e8b8633c73cf63a37ab9e41413044b9cb",
     "contentChangedAt": "2026-12-17T03:16:31Z"
   },
+  "/blog/261217-ai-job-scam/": {
+    "contentHash": "sha256:e27290ca9fb63ef3c69796cec2260db85fb34904a14090ae5ac2cda8afa1b98b",
+    "contentChangedAt": "2026-12-17T12:41:07Z"
+  },
   "/blog/261217-chip-trade-flows/": {
     "contentHash": "sha256:5676be4c0fee651ceeb465666f56dfdd19ba2963ff4c3773757a122a4d2f5877",
     "contentChangedAt": "2026-12-17T03:16:31Z"
+  },
+  "/blog/261217-eu-quality-jobs-act-ai-dismissal/": {
+    "contentHash": "sha256:3f731345b8c0caa5130fc3908ab3d1094e58660e26836173570e65b63e6e1e36",
+    "contentChangedAt": "2026-12-17T12:41:07Z"
   },
   "/blog/261217-qinghai-gansu-loop/": {
     "contentHash": "sha256:efd1a8ec740a64d069323d60e15ced57d301f8edc04adca14dd3a802cb998b68",
