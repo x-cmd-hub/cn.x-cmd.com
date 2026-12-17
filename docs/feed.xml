@@ -4,7 +4,7 @@
         <title>X-CMD Blog</title>
         <link>https://cn.x-cmd.com/blog/</link>
         <description>X-CMD 官方博客，分享命令行工具、开发技巧与技术洞察。</description>
-        <lastBuildDate>Wed, 16 Dec 2026 12:24:19 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 17 Dec 2026 03:26:26 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <image>
@@ -15,12 +15,52 @@
         <copyright>CC BY-NC-ND 4.0 2024 © 李均豪(Li Junhao)</copyright>
         <atom:link href="https://cn.x-cmd.com/feed.xml" rel="self" type="application/rss+xml"/>
         <item>
-            <title><![CDATA[在业务层狂飙，在底层踩刹车：Go 官方紧急叫停 AI 代码]]></title>
+            <title><![CDATA[都说芯片要脱钩，九成货没出亚洲]]></title>
+            <link>https://cn.x-cmd.com/blog/261217-chip-trade-flows/</link>
+            <guid isPermaLink="false">https://cn.x-cmd.com/blog/261217-chip-trade-flows/</guid>
+            <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[92.7% 落在东亚及东南亚：2023 年八大出口方合计出口 7,867 亿美元集成电路，去北美的只有 4.2%——政策在新闻里推进，货流在地理上原地不动；台湾出口 97.8% 留在亚洲：台湾 154.9 十亿美元的集成电路，97…（2026-12-17 · X-CMD Blog）]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>92.7% 落在东亚及东南亚</strong>：2023 年八大出口方合计出口 7,867 亿美元集成电路，去北美的只有 4.2%——政策在新闻里推进，货流在地理上原地不动。</li><li><strong>台湾出口 97.8% 留在亚洲</strong>：台湾 154.9 十亿美元的集成电路，97.8% 流向东亚及东南亚；中国大陆 119.8 十亿美元紧随其后。</li><li><strong>香港是中转不是终点</strong>：香港流出的 187.7 十亿美元占 23.9%，很多货跨境账面上先过一道香港再分拨——看那条流是枢纽吞吐量，不是终端市场。</li><li><strong>口径</strong>：HS 8542 集成电路，各出口方前十目的地按地区归并，数据来自 World Bank WITS / UN Comtrade，长尾目的地不在图内。</li></ul><p><a href="https://cn.x-cmd.com/blog/261217-chip-trade-flows/">阅读原文<a/></p>]]></content:encoded>
+            <author>official@x-cmd.com (X-CMD Blog)</author>
+            <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[青甘大环线七天，人均 6,700 看遍盐湖丹霞]]></title>
+            <link>https://cn.x-cmd.com/blog/261217-qinghai-gansu-loop/</link>
+            <guid isPermaLink="false">https://cn.x-cmd.com/blog/261217-qinghai-gansu-loop/</guid>
+            <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[命门是一张票：莫高窟 A 类票提前 30 天放、每天只放 6,000 张，旺季开抢即空；没约上，整条线就得围着 B 类应急票（4 个窟、无讲解）重排；七天骨架：前三天青海，第四天大柴旦，第五天进敦煌，第六天最满（莫高窟→嘉峪关→张…（2026-12-17 · X-CMD Blog）]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>命门是一张票</strong>：莫高窟 A 类票提前 30 天放、每天只放 6,000 张，旺季开抢即空；没约上，整条线就得围着 B 类应急票（4 个窟、无讲解）重排。</li><li><strong>七天骨架</strong>：前三天青海，第四天大柴旦，第五天进敦煌，第六天最满（莫高窟→嘉峪关→张掖），第七天翻祁连山回西宁，返程放第二天早上。</li><li><strong>顺时针走</strong>：约 2,300 公里串起八个站点，把海拔较高的湖泊盐湖放在身体状态最好的前半程，中段下敦煌盆地缓一缓。</li><li><strong>人均 6,700</strong>：机票 1,600、住宿 1,500、包车 1,400 占六成多，九张门票合计约 1,020 元；旺季小镇住宿房源有限，房和票都要往前赶。</li></ul><p><a href="https://cn.x-cmd.com/blog/261217-qinghai-gansu-loop/">阅读原文<a/></p>]]></content:encoded>
+            <author>official@x-cmd.com (X-CMD Blog)</author>
+            <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[告警进了内网，性质就变了]]></title>
+            <link>https://cn.x-cmd.com/blog/261217-security-monthly-report/</link>
+            <guid isPermaLink="false">https://cn.x-cmd.com/blog/261217-security-monthly-report/</guid>
+            <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[告警数回答不了安不安全：告警串成攻击链路图，账号失陷往下连出横向活动，说明人已经在内网——这不是「有告警」，是「在被攻击」，这条要放月报第一行；六张图答六个问题：威胁趋势、类型分布、攻击链路、IP 地理分布、漏洞影响面、告警来源…（2026-12-17 · X-CMD Blog）]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>告警数回答不了安不安全</strong>：告警串成攻击链路图，账号失陷往下连出横向活动，说明人已经在内网——这不是「有告警」，是「在被攻击」，这条要放月报第一行。</li><li><strong>六张图答六个问题</strong>：威胁趋势、类型分布、攻击链路、IP 地理分布、漏洞影响面、告警来源，各答一个月报必答题，轻重主次看分布占比定。</li><li><strong>口径必须写进月报</strong>：IP 地理归属不代表攻击者真实所在地；受影响资产多不等于最危险；攻击链路要来自实际调查结果，不能凭告警同时出现认定。</li><li><strong>改链接就能交</strong>：六张图都是 X-CMD Draw 的 URL 模板，把示例数字换成你这周的情报条目和告警数，新图直接出来。</li></ul><p><a href="https://cn.x-cmd.com/blog/261217-security-monthly-report/">阅读原文<a/></p>]]></content:encoded>
+            <author>official@x-cmd.com (X-CMD Blog)</author>
+            <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[AI 诈骗已盯上你的家人，5 大新套路，看完保住全家的积蓄]]></title>
+            <link>https://cn.x-cmd.com/blog/261216-ai-fraud/</link>
+            <guid isPermaLink="false">https://cn.x-cmd.com/blog/261216-ai-fraud/</guid>
+            <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[五分之一的人已经被 AI 骗过：伦敦证券交易所集团的《2026 年亚太消费者欺诈调查》显示，过去一年约 20% 的消费者遭遇过 AI 生成内容的诈骗；门槛塌到了几秒钟：几秒原声、几张公开照片，AI 就能克隆出你最信任的人的声音和脸…（2026-12-16 · X-CMD Blog）]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>五分之一的人已经被 AI 骗过</strong>：伦敦证券交易所集团的《2026 年亚太消费者欺诈调查》显示，过去一年约 20% 的消费者遭遇过 AI 生成内容的诈骗。</li><li><strong>门槛塌到了几秒钟</strong>：几秒原声、几张公开照片，AI 就能克隆出你最信任的人的声音和脸，骗子不用再苦练话术。</li><li><strong>五大类新套路</strong>：冒充亲人声音、换脸冒充领导、网恋杀猪盘、伪造名人专家、突破人脸识别。</li></ul><p><a href="https://cn.x-cmd.com/blog/261216-ai-fraud/">阅读原文<a/></p>]]></content:encoded>
+            <author>official@x-cmd.com (X-CMD Blog)</author>
+            <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[Go 官方紧急叫停 AI 代码！业务层在狂飙，底层在踩刹车]]></title>
             <link>https://cn.x-cmd.com/blog/261216-go-ai-code-rules/</link>
             <guid isPermaLink="false">https://cn.x-cmd.com/blog/261216-go-ai-code-rules/</guid>
             <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[提交多了，合入少了：Go 项目偶发贡献量涨到原来的 3 倍，合入率却从 60% 左右跌到 30%；Slop 挤占维护时间：AI 批量生成、质量不过关的提交被称为 Slop，真正让维护者头疼的是筛选成本；AI 容易把事情做复杂：Go…（2026-12-16 · X-CMD Blog）]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>提交多了，合入少了</strong>：Go 项目偶发贡献量涨到原来的 3 倍，合入率却从 60% 左右跌到 30%。</li><li><strong>Slop 挤占维护时间</strong>：AI 批量生成、质量不过关的提交被称为 Slop，真正让维护者头疼的是筛选成本。</li><li><strong>AI 容易把事情做复杂</strong>：Go 官方指出 LLM 缺乏在多种软件质量之间做判断和平衡的能力。</li><li><strong>两条规矩</strong>：提交前必须自己读懂代码；不允许把 AI 列为联名作者——代码可以 AI 写，但得人签字画押。</li><li><strong>软件工程正在分裂成两个物种</strong>：业务层重交付速度，底层重每一处改动是否经得起推敲。</li></ul><p><a href="https://cn.x-cmd.com/blog/261216-go-ai-code-rules/">阅读原文<a/></p>]]></content:encoded>
+            <description><![CDATA[提交多了，合入少了：Go 项目代码提交量涨到原来的 3 倍，合并率却从 60% 左右跌到 30%；Slop 挤占维护时间：AI 批量生成、质量不过关的提交被称为 Slop，真正让维护者头疼的是筛选成本；AI 容易把事情做复杂：Go…（2026-12-16 · X-CMD Blog）]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>提交多了，合入少了</strong>：Go 项目代码提交量涨到原来的 3 倍，合并率却从 60% 左右跌到 30%。</li><li><strong>Slop 挤占维护时间</strong>：AI 批量生成、质量不过关的提交被称为 Slop，真正让维护者头疼的是筛选成本。</li><li><strong>AI 容易把事情做复杂</strong>：Go 官方指出 LLM 缺乏在多种软件质量之间做判断和平衡的能力。</li><li><strong>两条规矩</strong>：提交前必须自己读懂代码；不允许把 AI 列为联名作者——代码可以 AI 写，但得人签字画押。</li><li><strong>软件工程正在分裂成两个物种</strong>：业务层重交付速度，底层重每一处改动是否经得起推敲。</li></ul><p><a href="https://cn.x-cmd.com/blog/261216-go-ai-code-rules/">阅读原文<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
@@ -31,6 +71,16 @@
             <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
             <description><![CDATA[沙盒被绕过：Hotd0g 影响 iOS 15.0 至 27.3 RC，没给照片权限的 App 仍可能读到相册；不只是照片：恶意 App 还可能读取其他 App 的部分本地文件和系统配置；上报后等了 140 天：研究员 2026-0…（2026-12-16 · X-CMD Blog）]]></description>
             <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>沙盒被绕过</strong>：Hotd0g 影响 iOS 15.0 至 27.3 RC，没给照片权限的 App 仍可能读到相册。</li><li><strong>不只是照片</strong>：恶意 App 还可能读取其他 App 的部分本地文件和系统配置。</li><li><strong>上报后等了 140 天</strong>：研究员 2026-07-24 上报苹果，12-11 仍未修复，比常见的 90 天披露期限更长。</li><li><strong>仍有边界</strong>：钥匙串密码、核心隐私权限、健康数据与内核仍受保护，普通 App 也没拿到最高权限。</li><li><strong>现在能做的三件事</strong>：少装来路不明的 App、留意后续安全更新、别乱装所谓的「漏洞检测工具」。</li></ul><p><a href="https://cn.x-cmd.com/blog/261216-ios-sandbox-escape/">阅读原文<a/></p>]]></content:encoded>
+            <author>official@x-cmd.com (X-CMD Blog)</author>
+            <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[Rust 进 Linux 四年，只占 0.48%]]></title>
+            <link>https://cn.x-cmd.com/blog/261216-opensource-anatomy/</link>
+            <guid isPermaLink="false">https://cn.x-cmd.com/blog/261216-opensource-anatomy/</guid>
+            <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[0.48% 是存量不是斜率：Rust 进 Linux 四年按字节只占 0.48%，但第一方代码已从 765 行涨到 6.4 万行；Binder 的旧 C 实现被整个删除，成为树上第一个只剩 Rust 实现的核心组件；git 是唯一…（2026-12-16 · X-CMD Blog）]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>0.48% 是存量不是斜率</strong>：Rust 进 Linux 四年按字节只占 0.48%，但第一方代码已从 765 行涨到 6.4 万行；Binder 的旧 C 实现被整个删除，成为树上第一个只剩 Rust 实现的核心组件。</li><li><strong>git 是唯一的例外</strong>：七个仓库里唯一一个「第二语言」压过主语言本体的——Shell 31.9 万行测试脚本，C 本体 30.7 万行，名次取决于你怎么数头文件。</li><li><strong>尾巴常常不输本体</strong>：curl 产品纯 C、仓库杂牌军；SQLite、Redis、PostgreSQL 都把测试脚本养成第二大语言，Redis 的 Tcl 占全仓库字节 31.7%。</li><li><strong>注释率是工程文化</strong>：PostgreSQL 每 100 行代码配 42.6 行注释，内核 16.2 行垫底，但 64.6 万行文档住在 Documentation/ 里——猜一个项目的文化，先看它把注释写在哪儿。</li></ul><p><a href="https://cn.x-cmd.com/blog/261216-opensource-anatomy/">阅读原文<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
@@ -65,12 +115,12 @@
             <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[GPT-6.3 Astra 玩出花：复原圆明园、生成 3D 游戏，实力和成本表现如何？]]></title>
+            <title><![CDATA[从“视频测谎仪”到“复原圆明园”，GPT-6.3 Astra 凭什么这么能打？]]></title>
             <link>https://cn.x-cmd.com/blog/261214-gpt-6-3-astra-agent-cost/</link>
             <guid isPermaLink="false">https://cn.x-cmd.com/blog/261214-gpt-6-3-astra-agent-cost/</guid>
             <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[多模态是原生的：Astra 把音频和视频作为原生 Token 处理，听声辨字、看视频找细节不必先转文字再抽帧；Agent 任务成本只有四分之一：与 Fable 5.2 成绩相差不大、成本差 4.3 倍；缓存命中率更高，缓存读取价只…（2026-12-14 · X-CMD Blog）]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>多模态是原生的</strong>：Astra 把音频和视频作为原生 Token 处理，听声辨字、看视频找细节不必先转文字再抽帧。</li><li><strong>Agent 任务成本只有四分之一</strong>：与 Fable 5.2 成绩相差不大、成本差 4.3 倍；缓存命中率更高，缓存读取价只有普通输入的 1/20。</li><li><strong>档位差别很大</strong>：medium 单次成本一块钱出头；high 成绩超过 Opus 5.5 最高档、价格约其 1/5；再往 max 分数只多两三分，成本耗时却翻几倍。</li><li><strong>Persistent 适合大工程</strong>：最长持续推理 24 小时，高难数学与内核编程提升明显，但开销约 max 的三倍、单任务二十多分钟。</li><li><strong>幻觉率仍要验证</strong>：AA-Omniscience 中高于前代和 Fable 5.2，关键事实与生产操作要交叉验证。</li></ul><p><a href="https://cn.x-cmd.com/blog/261214-gpt-6-3-astra-agent-cost/">阅读原文<a/></p>]]></content:encoded>
+            <description><![CDATA[演示很炸，干活也行：真正的优势是把多模态理解和代码能力带进长流程任务，还能把执行成本压到很低；账单砍掉四分之三：与 Fable 5.2 综合得分只差 1 分，单任务成本只有对方四分之一；后者输出量是六倍却只多 1 分；长任务里缓存…（2026-12-14 · X-CMD Blog）]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>演示很炸，干活也行</strong>：真正的优势是把多模态理解和代码能力带进长流程任务，还能把执行成本压到很低。</li><li><strong>账单砍掉四分之三</strong>：与 Fable 5.2 综合得分只差 1 分，单任务成本只有对方四分之一；后者输出量是六倍却只多 1 分。</li><li><strong>长任务里缓存优势放大</strong>：命中率更高、读取价只有普通输入的 1/20，缓存占其单任务成本近七成。</li><li><strong>档位按需分配</strong>：high 拿 61 分已超过 Opus 5.5 max 的 59 分、成本约其 1/5；xhigh 升 max 成本 2.2 倍只多 2 分。</li><li><strong>幻觉率 64%</strong>：高于 GPT-6.2 Astra 与 Fable 5.2 的 59%，关键数据和上线操作仍需核验。</li></ul><p><a href="https://cn.x-cmd.com/blog/261214-gpt-6-3-astra-agent-cost/">阅读原文<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
@@ -175,6 +225,16 @@
             <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
         <item>
+            <title><![CDATA[年终奖多发 1 元，到手反而少 2,309 元]]></title>
+            <link>https://cn.x-cmd.com/blog/261210-annual-bonus-tax/</link>
+            <guid isPermaLink="false">https://cn.x-cmd.com/blog/261210-annual-bonus-tax/</guid>
+            <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[多发 1 元，少拿 2,309.1 元：36,001 元的年终奖到手反比 36,000 元少 2,309.1 元，坑出自「除以 12 定档、全额乘税率」的单独计税规则；坑不止一个：七档税率表有六个临界点，每个上方都挂着一段多发反而…（2026-12-10 · X-CMD Blog）]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>多发 1 元，少拿 2,309.1 元</strong>：36,001 元的年终奖到手反比 36,000 元少 2,309.1 元，坑出自「除以 12 定档、全额乘税率」的单独计税规则。</li><li><strong>坑不止一个</strong>：七档税率表有六个临界点，每个上方都挂着一段多发反而少拿的区间；第六档最狠，96 万再多发 1 元少拿 87,999.5 元，回本点在 112 万。</li><li><strong>回本要 2,566.7 元</strong>：跳档后每多发 1 元到手只涨 9 毛，要发到 38,567 元才追平 36,000 元的到手金额。</li><li><strong>发放前算两遍账</strong>：单独计税和并入综合所得各算一遍，拿到手多的那个；政策窗口延续到 2027 年 12 月 31 日，来年汇算清缴还留了一次反悔机会。</li></ul><p><a href="https://cn.x-cmd.com/blog/261210-annual-bonus-tax/">阅读原文<a/></p>]]></content:encoded>
+            <author>official@x-cmd.com (X-CMD Blog)</author>
+            <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
+        </item>
+        <item>
             <title><![CDATA[全球发展推迟 30 年，教育使中国率先跨入极高发展水平]]></title>
             <link>https://cn.x-cmd.com/blog/261210-china-extreme-hdi/</link>
             <guid isPermaLink="false">https://cn.x-cmd.com/blog/261210-china-extreme-hdi/</guid>
@@ -195,22 +255,22 @@
             <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[数据库天梯 2026-11：Oracle 一年跌 143.63 分，PostgreSQL 距第三只差 3.84 分]]></title>
+            <title><![CDATA[榜首 Oracle 一年跌 143.63，技术选型还能用它吗？]]></title>
             <link>https://cn.x-cmd.com/blog/261210-database-ladder/</link>
             <guid isPermaLink="false">https://cn.x-cmd.com/blog/261210-database-ladder/</guid>
             <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[热度不是装机量：分数来自搜索、问答、招聘、社交媒体六路信号的标准化平均，Oracle 的 1096 分约为 PostgreSQL 的 1.6 倍；断层很清楚：Oracle 独占千分档，MongoDB 比第四名低 323 分，前四名…（2026-12-10 · X-CMD Blog）]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>热度不是装机量</strong>：分数来自搜索、问答、招聘、社交媒体六路信号的标准化平均，Oracle 的 1096 分约为 PostgreSQL 的 1.6 倍。</li><li><strong>断层很清楚</strong>：Oracle 独占千分档，MongoDB 比第四名低 323 分，前四名和其余数据库之间隔着一道悬崖。</li><li><strong>整体在退潮</strong>：前 12 名里 8 个分数下跌，总分一年净减 147.90；Databricks 涨 45.26，是全榜最大涨幅。</li><li><strong>PG 在追</strong>：PostgreSQL 一年涨 38.32，距第三名 SQL Server 只剩 3.84 分，14 年历史上两库分差从没这么小过。</li></ul><p><a href="https://cn.x-cmd.com/blog/261210-database-ladder/">阅读原文<a/></p>]]></content:encoded>
+            <description><![CDATA[热度不是装机量：DB-Engines 的分由六路信号合成，量的是讨论热度；Oracle 跌 143.63 仍是榜首，对 MySQL 领先 272.92，AI 订单把产能排到了未来几年；天梯有断层：Oracle 独占千分档，第五名…（2026-12-10 · X-CMD Blog）]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>热度不是装机量</strong>：DB-Engines 的分由六路信号合成，量的是讨论热度；Oracle 跌 143.63 仍是榜首，对 MySQL 领先 272.92，AI 订单把产能排到了未来几年。</li><li><strong>天梯有断层</strong>：Oracle 独占千分档，第五名 MongoDB 比第四名低 323 分；断层线下 Snowflake、Databricks、Redis 在涨，涨的四家恰好是云上分析和开源基础设施。</li><li><strong>PG 追了 169 个月</strong>：PostgreSQL 一年涨 38.33，距 SQL Server 只差 3.84，14 年分差从未这么小；14 年走势三条下坡（Oracle、SQL Server、MySQL）、一条上坡（PG）。</li><li><strong>换位不等于换装机</strong>：评分换位不带动存量客户和营收，但招聘池、社区答案、教程供给跟着热度走——下次选型会再有人甩榜单，你知道该怎么接话。</li></ul><p><a href="https://cn.x-cmd.com/blog/261210-database-ladder/">阅读原文<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[Discord 的消息库，五年从 12 个节点长到 177 个]]></title>
+            <title><![CDATA[Discord 大牛如何迁移万亿消息库]]></title>
             <link>https://cn.x-cmd.com/blog/261210-discord-cassandra-migration/</link>
             <guid isPermaLink="false">https://cn.x-cmd.com/blog/261210-discord-cassandra-migration/</guid>
             <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[规模：Cassandra 节点从 2017 年的 12 个涨到 2022 年初的 177 个，五年涨到约 14.75 倍；双写：一笔写入落两个库，数据库侧负载翻倍；读不双写，灰度按 75 比 25 切；回填：进度前段冲到 77%…（2026-12-10 · X-CMD Blog）]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>规模</strong>：Cassandra 节点从 2017 年的 12 个涨到 2022 年初的 177 个，五年涨到约 14.75 倍。</li><li><strong>双写</strong>：一笔写入落两个库，数据库侧负载翻倍；读不双写，灰度按 75 比 25 切。</li><li><strong>回填</strong>：进度前段冲到 77%，最后 8% 走了四周，回填要追的是一直在写入的增量。</li><li><strong>切换</strong>：p99 写延迟从三十多毫秒掉到 4 毫秒上下，靠的是读已全量在新库、停写旧库。</li><li><strong>口径</strong>：只有第一张图是 Discord 真实数字，后面三张是演示口径的模板图。</li></ul><p><a href="https://cn.x-cmd.com/blog/261210-discord-cassandra-migration/">阅读原文<a/></p>]]></content:encoded>
+            <description><![CDATA[12 个节点到 177 个：Discord 消息库从 Cassandra 换到 ScyllaDB，数万亿条消息全程没停机；复盘原话叫 high-toil system，GC 停顿压得延迟起尖刺；双写：写放大翻倍，换来随时可回退；读…（2026-12-10 · X-CMD Blog）]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>12 个节点到 177 个</strong>：Discord 消息库从 Cassandra 换到 ScyllaDB，数万亿条消息全程没停机；复盘原话叫 high-toil system，GC 停顿压得延迟起尖刺。</li><li><strong>双写</strong>：写放大翻倍，换来随时可回退；读切 75/25 不复制；对账任务（全量还是抽样、多久跑一次、修哪边）必须写进方案，漏了评审当场打回。</li><li><strong>回填</strong>：曲线前段冲到 77%，最后 8% 走了整整四周——追赶速率接近增量就停；回填搬的是快照，追平不等于一致，后面永远跟着对账。</li><li><strong>切换</strong>：读全量在新库验证后才停写旧库，p99 写延迟从三十多毫秒降到约 4 毫秒；旧库只读保留一两周，那是回退的最后底牌。</li></ul><p><a href="https://cn.x-cmd.com/blog/261210-discord-cassandra-migration/">阅读原文<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
@@ -305,12 +365,12 @@
             <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[大模型天梯 2026-11：谁强、谁贵、谁快]]></title>
+            <title><![CDATA[你的模型账单，一半是白付的]]></title>
             <link>https://cn.x-cmd.com/blog/261210-llm-arena-leaderboard/</link>
             <guid isPermaLink="false">https://cn.x-cmd.com/blog/261210-llm-arena-leaderboard/</guid>
             <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[榜首又贵又慢：Claude Fable 5.2 用 $17.39 和 33.3 分钟换到 1449 分，是全图最贵、气泡最大的一个；白菜价在另一头：DeepSeek-V4.1-Flash 每任务 $0.14，约为最贵模型的 1/1…（2026-12-10 · X-CMD Blog）]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>榜首又贵又慢</strong>：Claude Fable 5.2 用 $17.39 和 33.3 分钟换到 1449 分，是全图最贵、气泡最大的一个。</li><li><strong>白菜价在另一头</strong>：DeepSeek-V4.1-Flash 每任务 $0.14，约为最贵模型的 1/124；开源最高分 GLM-5.3 距离 Top 12 末位还差 139 分。</li><li><strong>效率是另一个极端</strong>：Claude Opus 5.5 (High) 只要 $1.79、3.6 分钟就拿到 1275 分，是全场最小的气泡之一。</li><li><strong>梯队断层</strong>：Fable 5.2 领先第二名 107 分独占 S 档，1270 分以上挤着 8 家，最小分差只有 3 分，开源第一的 Qwen4-Max 1190 分。</li></ul><p><a href="https://cn.x-cmd.com/blog/261210-llm-arena-leaderboard/">阅读原文<a/></p>]]></content:encoded>
+            <description><![CDATA[并列 1275 分，价差近一倍：Opus 5.5 (High) $1.79 对 GPT-6.2 Astra $3.37，分数一样，价钱差近一倍；名气不等于质量：分数和价钱是两套系统，价格分界线落在 $3 以内和 $5 以上之间，1…（2026-12-10 · X-CMD Blog）]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>并列 1275 分，价差近一倍</strong>：Opus 5.5 (High) $1.79 对 GPT-6.2 Astra $3.37，分数一样，价钱差近一倍。</li><li><strong>名气不等于质量</strong>：分数和价钱是两套系统，价格分界线落在 $3 以内和 $5 以上之间，17 块封顶——挑模型先问「活儿要几分才够用」。</li><li><strong>名次不等于该买</strong>：A 档挤了 8 家，最小分差只有 3 分；Fable 5.2 领先第二名 107 分独占 S 档，开源第一的 Qwen4-Max 距 A 档差 80 分。</li><li><strong>榜首不等于值得</strong>：Fable 5.2 最贵也最慢，每分钟 43.5 分排末位；Opus 5.5 (High) 每分钟 354 分全场第一——赢在分数的，不赢在速度。</li><li><strong>同分段挑最便宜的</strong>：1275 分档选 Opus 5.5 (High)，1240 分档选 GPT-6.2 Sol（$1.03）——拿你的调用量乘一遍再下结论。</li></ul><p><a href="https://cn.x-cmd.com/blog/261210-llm-arena-leaderboard/">阅读原文<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
@@ -2949,66 +3009,6 @@
             <pubDate>Wed, 29 Oct 2025 00:00:00 GMT</pubDate>
             <description><![CDATA[Patina 项目发布了 v13.0.0 版本，本次更新主要聚焦于性能优化、代码重构、安全性和文档改进。关键亮点包括 uefi_allocators 的性能提升、FromHob derive 宏对 zerocopy 的集成、Pag…（2025-10-29 · X-CMD Blog）]]></description>
             <content:encoded><![CDATA[<p><b>TLDR</b></p><p>Patina 项目发布了 v13.0.0 版本，本次更新主要聚焦于性能优化、代码重构、安全性和文档改进。关键亮点包括 <code>uefi_allocators</code> 的性能提升、<code>FromHob</code> derive 宏对 <code>zerocopy</code> 的集成、<code>PageAllocatorStub</code> 的引入以及 UEFI 内存映射使用测试的增强。这些更新旨在提升 Patina 的健壮性、效率和可维护性，为底层系统开发提供更可靠的基础。</p><p><a href="https://cn.x-cmd.com/blog/251029/">阅读原文<a/></p>]]></content:encoded>
-            <author>official@x-cmd.com (X-CMD Blog)</author>
-            <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[安全漏洞修复与多项改进：Kiwi TCMS 15.1 版本发布，为您的测试流程保驾护航]]></title>
-            <link>https://cn.x-cmd.com/blog/251028/</link>
-            <guid isPermaLink="false">https://cn.x-cmd.com/blog/251028/</guid>
-            <pubDate>Tue, 28 Oct 2025 00:00:00 GMT</pubDate>
-            <description><![CDATA[开源测试管理系统 Kiwi TCMS 发布了 15.1 版本，本次更新主要聚焦于安全性的提升，包括更新 Django 以修复高危和低危安全漏洞。此外，还带来了一系列功能改进、API 方法的增强以及多语言翻译的更新（2025-10-28 · X-CMD Blog）]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><p>开源测试管理系统 <strong>Kiwi TCMS</strong> 发布了 15.1 版本，本次更新主要聚焦于安全性的提升，包括更新 Django 以修复高危和低危安全漏洞。此外，还带来了一系列功能改进、API 方法的增强以及多语言翻译的更新。</p><p><a href="https://cn.x-cmd.com/blog/251028/">阅读原文<a/></p>]]></content:encoded>
-            <author>official@x-cmd.com (X-CMD Blog)</author>
-            <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[X-CMD 发布 v0.7.2 Beta：用规范驱动开发，告别“感觉式编程”！]]></title>
-            <link>https://cn.x-cmd.com/blog/251027/</link>
-            <guid isPermaLink="false">https://cn.x-cmd.com/blog/251027/</guid>
-            <pubDate>Mon, 27 Oct 2025 00:00:00 GMT</pubDate>
-            <description><![CDATA[新增 speckit 模块：引入“规范驱动开发”模式，与 AI 协同，让开发流程告别模糊，产出更可预测；新增 openspec 模块：一个轻量级框架，无需 API Key 即可协调你与各类 AI 编码助手的协作；claude 模块…（2025-10-27 · X-CMD Blog）]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><ol><li><strong>新增 <code>speckit</code> 模块</strong>：引入“规范驱动开发”模式，与 AI 协同，让开发流程告别模糊，产出更可预测。</li><li><strong>新增 <code>openspec</code> 模块</strong>：一个轻量级框架，无需 API Key 即可协调你与各类 AI 编码助手的协作。</li><li><strong><code>claude</code> 模块增强</strong>：新增 <code>deepseek</code>, <code>kimi</code> 等命令，一键切换不同 AI 模型，测试更高效。</li></ol><p><a href="https://cn.x-cmd.com/blog/251027/">阅读原文<a/></p>]]></content:encoded>
-            <author>official@x-cmd.com (X-CMD Blog)</author>
-            <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[Typst 0.14 发布：从草稿到生产级交付，排版神器迎来史诗级进化]]></title>
-            <link>https://cn.x-cmd.com/blog/251026/</link>
-            <guid isPermaLink="false">https://cn.x-cmd.com/blog/251026/</guid>
-            <pubDate>Sun, 26 Oct 2025 00:00:00 GMT</pubDate>
-            <description><![CDATA[Typst 0.14 版本正式发布，这是一次里程碑式的更新，标志着 Typst 从学术工具向生产级排版引擎的重大迈进。新版本默认开启 PDF 无障碍化支持（Tagged PDF），并引入了对 PDF/UA-1 国际标准的支持，帮助…（2025-10-26 · X-CMD Blog）]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><p>Typst 0.14 版本正式发布，这是一次里程碑式的更新，标志着 Typst 从学术工具向生产级排版引擎的重大迈进。新版本默认开启 PDF 无障碍化支持（Tagged PDF），并引入了对 PDF/UA-1 国际标准的支持，帮助用户轻松应对全球日益严格的无障碍法规要求。此外，新版本原生支持将 PDF 文件作为图像直接嵌入，极大地便利了复杂图表的处理。更引入了超越 LaTeX 的“字符级两端对齐”功能，实现了更精细、美观的段落排版。同时，HTML 导出功能也得到了显著增强，为 Web 内容创作提供了更多可能。</p><p><a href="https://cn.x-cmd.com/blog/251026/">阅读原文<a/></p>]]></content:encoded>
-            <author>official@x-cmd.com (X-CMD Blog)</author>
-            <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[Boa v0.21 正式发布：性能飞跃，兼容性大幅提升，这可能是你在 Rust 中的最佳 JS 引擎选择]]></title>
-            <link>https://cn.x-cmd.com/blog/251025/</link>
-            <guid isPermaLink="false">https://cn.x-cmd.com/blog/251025/</guid>
-            <pubDate>Sat, 25 Oct 2025 00:00:00 GMT</pubDate>
-            <description><![CDATA[Boa v0.21 是用 Rust 编写的 JavaScript 引擎，在性能、开发者体验和标准兼容性上都取得了巨大飞跃；核心亮点包括：；通过 NaN Boxing 和 寄存器虚拟机 实现性能飞跃；重构异步 API，极大简化了在…（2025-10-25 · X-CMD Blog）]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><p>Boa v0.21 是用 Rust 编写的 JavaScript 引擎，在性能、开发者体验和标准兼容性上都取得了巨大飞跃。<strong>核心亮点包括：</strong></p><ul><li>通过 <strong>NaN Boxing</strong> 和 <strong>寄存器虚拟机</strong> 实现性能飞跃；</li><li>重构异步 API，极大简化了在 Rust 中处理 JS 异步操作的复杂度；</li><li>新增了开发者期待已久的 <strong>错误回溯</strong> 功能和一系列 <strong>实用宏</strong>，显著提升了开发与调试效率；</li><li>ECMAScript 官方测试套件（Test262）的兼容性从 89.92% 提升至 <strong>94.12%</strong>，特别是对 <code>Temporal</code> API 的支持近乎完备。</li></ul><p><a href="https://cn.x-cmd.com/blog/251025/">阅读原文<a/></p>]]></content:encoded>
-            <author>official@x-cmd.com (X-CMD Blog)</author>
-            <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[OpenBSD 7.8 正式发布：原生支持树莓派5，TCP协议栈并行化性能起飞！]]></title>
-            <link>https://cn.x-cmd.com/blog/251024/</link>
-            <guid isPermaLink="false">https://cn.x-cmd.com/blog/251024/</guid>
-            <pubDate>Fri, 24 Oct 2025 00:00:00 GMT</pubDate>
-            <description><![CDATA[OpenBSD 7.8 版本正式发布，这是一次涵盖性能、硬件支持、安全性及开发者体验的全方位重大更新；核心亮点包括：；通过并行化TCP协议栈等改进大幅提升了多核（SMP）网络性能；首次原生支持树莓派5和高通骁龙X Elite等新硬…（2025-10-24 · X-CMD Blog）]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><p>OpenBSD 7.8 版本正式发布，这是一次涵盖性能、硬件支持、安全性及开发者体验的全方位重大更新。核心亮点包括：</p><ul><li>通过并行化TCP协议栈等改进大幅提升了多核（SMP）网络性能；</li><li>首次原生支持树莓派5和高通骁龙X Elite等新硬件；</li><li>在虚拟化方面引入了对AMD SEV-ES机密计算的支持，增强了虚拟机的安全性；</li><li>同时，系统核心组件如OpenSSH 10.2和LibreSSL 4.2.0也迎来了重要更新。</li></ul><p><a href="https://cn.x-cmd.com/blog/251024/">阅读原文<a/></p>]]></content:encoded>
-            <author>official@x-cmd.com (X-CMD Blog)</author>
-            <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[X-CMD 发布 v0.7.1 Beta :一键切换模型提供商，引入全新 Skill 扩展机制！]]></title>
-            <link>https://cn.x-cmd.com/blog/251023/</link>
-            <guid isPermaLink="false">https://cn.x-cmd.com/blog/251023/</guid>
-            <pubDate>Thu, 23 Oct 2025 00:00:00 GMT</pubDate>
-            <description><![CDATA[X-CMD 发布 v0.7.1 Beta！；新增 claude router 和 claude skill，支持多模型接入和技能管理；claude、codex 和 gemini 模块共同引入了 skill 机制；优化了 uptim…（2025-10-23 · X-CMD Blog）]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><p>X-CMD 发布 v0.7.1 Beta！</p><ul><li>新增 <code>claude router</code> 和 <code>claude skill</code>，支持多模型接入和技能管理；</li><li>claude、codex 和 gemini 模块共同引入了 <code>skill</code> 机制。</li><li>优化了 <code>uptime</code> 和 <code>whisper</code> 模块的使用体验。</li></ul><p><a href="https://cn.x-cmd.com/blog/251023/">阅读原文<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>

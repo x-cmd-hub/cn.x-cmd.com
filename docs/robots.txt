@@ -1,4 +1,38 @@
+# x-cmd.com 的抓取政策
+#
+# 通配组已经全部放行 —— 下面把 AI 相关的爬虫**显式写下来**。
+# 为什么要写：有些爬虫（尤其与答案引擎相关的）会先找显式声明，找不到才回落
+# 到通配组。写下来不改变任何访问权限（通配组本来就放行），只是让政策可见。
+#
+# 想收紧的话：把某个 User-agent 段改成 Disallow: / 即可。
+
 User-agent: *
 Disallow:
+
+# 搜索与引用类 —— 这些爬虫把页面带进答案里
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+# 训练类 —— 目前也放行（与通配组一致）
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+User-agent: Bytespider
+Allow: /
 
 Sitemap: https://cn.x-cmd.com/sitemap.xml

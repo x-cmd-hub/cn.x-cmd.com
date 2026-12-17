@@ -68,8 +68,8 @@
     "contentChangedAt": "2026-10-31T10:51:50Z"
   },
   "/blog/": {
-    "contentHash": "sha256:41548495faefcef3824657e1be997d1999e51996c6951a3e99b6b43567f1b8c8",
-    "contentChangedAt": "2026-12-16T11:39:59Z"
+    "contentHash": "sha256:a61b1990eb8c754a0196ff425b8759ffe4911ee9a04d1297f6a2fb61add9f1b4",
+    "contentChangedAt": "2026-12-17T03:16:31Z"
   },
   "/blog/240503/": {
     "contentHash": "sha256:38a8a2d4d0f759edd7d89864ab90b4f4d06d323699a14e5488caf8b3fd6d404c",
@@ -3255,6 +3255,10 @@
     "contentHash": "sha256:b5dde46d233f26b78b27e4b0e6f408e1dbe387c0c486a1c425f139d0f3f5a306",
     "contentChangedAt": "2026-12-09T13:45:27Z"
   },
+  "/blog/261210-annual-bonus-tax/": {
+    "contentHash": "sha256:33144b12bd20f3ad515eac6bcd6eeb61e1d32611fa315a234cced18b52ff22fc",
+    "contentChangedAt": "2026-12-17T03:16:31Z"
+  },
   "/blog/261210-china-extreme-hdi/": {
     "contentHash": "sha256:75673fa3c8c7cfe1da081b9d2577cf5bb2f87f0dad3907b18bc5d373c1ed1b0c",
     "contentChangedAt": "2026-12-11T04:06:17Z"
@@ -3264,12 +3268,12 @@
     "contentChangedAt": "2026-12-15T12:00:46Z"
   },
   "/blog/261210-database-ladder/": {
-    "contentHash": "sha256:c54deceb282d994b119637106278df142a15594e9a95a0babe4855127962e146",
-    "contentChangedAt": "2026-12-09T13:45:27Z"
+    "contentHash": "sha256:b0e8fa9d6e44447e10e2208a72452883db903b7293a5716debb6a0d3cd6a96d3",
+    "contentChangedAt": "2026-12-17T03:16:31Z"
   },
   "/blog/261210-discord-cassandra-migration/": {
-    "contentHash": "sha256:997787cd07c6a5e241264871d7c02b8571710568e49ba77ae1e5d2abb73c18fe",
-    "contentChangedAt": "2026-12-09T13:45:27Z"
+    "contentHash": "sha256:feec15dd319cfcb590b47ab9894a9102c68f233decc4c80665a9942de28f93b1",
+    "contentChangedAt": "2026-12-17T03:16:31Z"
   },
   "/blog/261210-duck-curve-negative-price/": {
     "contentHash": "sha256:98aafab72a5601bc9083d229543b944face629afc41c2a0405c2998d2273b390",
@@ -3308,8 +3312,8 @@
     "contentChangedAt": "2026-12-11T13:29:57Z"
   },
   "/blog/261210-llm-arena-leaderboard/": {
-    "contentHash": "sha256:f55aa14b850f6de78f70a78b80b4961afcc3a46dbf39bb7d9851df3d82a64c2e",
-    "contentChangedAt": "2026-12-09T13:45:27Z"
+    "contentHash": "sha256:d6b26338555eb5347014779cea7f97e995d7d25c4d7dc183e6a3cd934d710c32",
+    "contentChangedAt": "2026-12-17T03:16:31Z"
   },
   "/blog/261210-llm-inference-price-latency/": {
     "contentHash": "sha256:e090728dd72cc010fce35388a5c93eb249da03e1116d1ad7af9a1bf978db856d",
@@ -3388,8 +3392,8 @@
     "contentChangedAt": "2026-12-15T12:00:46Z"
   },
   "/blog/261214-gpt-6-3-astra-agent-cost/": {
-    "contentHash": "sha256:2cb8d40df7eab844f08c9bd37cf6a72be0a35e3fe407f98d7814d3e9acfda09f",
-    "contentChangedAt": "2026-12-16T08:55:00Z"
+    "contentHash": "sha256:d8175e542640c3fb54ab8828e99c134783d354881d42c73ee36fbc0787deefa7",
+    "contentChangedAt": "2026-12-17T03:16:31Z"
   },
   "/blog/261214/": {
     "contentHash": "sha256:2e53562999d275b2bdc168304c63a30335c302297f310b3d9b3bd7bb386ef059",
@@ -3399,13 +3403,33 @@
     "contentHash": "sha256:c4ac0fe3ed8e07960ce2c7bdaa4d5ed112c455dd3dd4103ca1861a989df915f2",
     "contentChangedAt": "2026-12-15T12:00:46Z"
   },
+  "/blog/261216-ai-fraud/": {
+    "contentHash": "sha256:8568599ff52f3bd88f2032b71f836ca1abc14c215bef5c979c3ff82c66d02ab3",
+    "contentChangedAt": "2026-12-17T03:16:31Z"
+  },
   "/blog/261216-go-ai-code-rules/": {
-    "contentHash": "sha256:f4defde41cd06e6d88a3698aab9f867084591f0f3cfd0491812ae98fc85feb2a",
-    "contentChangedAt": "2026-12-16T11:39:59Z"
+    "contentHash": "sha256:e68c0577132f89f07de94bd44e9be66da2e22aae6eee248c099064f078919d1d",
+    "contentChangedAt": "2026-12-17T03:16:31Z"
   },
   "/blog/261216-ios-sandbox-escape/": {
     "contentHash": "sha256:c8928afc0a27c77d44bcdd8d68f955c779c971d680a27510235497d22c634f05",
     "contentChangedAt": "2026-12-16T10:14:52Z"
+  },
+  "/blog/261216-opensource-anatomy/": {
+    "contentHash": "sha256:8473a1398e5664b56b21d677441bf36e8b8633c73cf63a37ab9e41413044b9cb",
+    "contentChangedAt": "2026-12-17T03:16:31Z"
+  },
+  "/blog/261217-chip-trade-flows/": {
+    "contentHash": "sha256:5676be4c0fee651ceeb465666f56dfdd19ba2963ff4c3773757a122a4d2f5877",
+    "contentChangedAt": "2026-12-17T03:16:31Z"
+  },
+  "/blog/261217-qinghai-gansu-loop/": {
+    "contentHash": "sha256:efd1a8ec740a64d069323d60e15ced57d301f8edc04adca14dd3a802cb998b68",
+    "contentChangedAt": "2026-12-17T03:16:31Z"
+  },
+  "/blog/261217-security-monthly-report/": {
+    "contentHash": "sha256:959c4502a24e0d97bfff609262e3d05027a6f9eb59be2a0978b6405a5aea4e47",
+    "contentChangedAt": "2026-12-17T03:16:31Z"
   },
   "/contact/": {
     "contentHash": "sha256:01badff0ed2a5b13744a644f14bba55e414b9d16e983d71b663bf05253b87d1c",
