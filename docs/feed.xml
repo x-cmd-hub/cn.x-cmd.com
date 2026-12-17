@@ -4,7 +4,7 @@
         <title>X-CMD Blog</title>
         <link>https://cn.x-cmd.com/blog/</link>
         <description>X-CMD 官方博客，分享命令行工具、开发技巧与技术洞察。</description>
-        <lastBuildDate>Thu, 17 Dec 2026 03:26:26 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 17 Dec 2026 08:18:05 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <image>
@@ -65,12 +65,12 @@
             <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[iPhone 隐私保护出现漏洞：一个恶意 App，就能偷偷翻你的相册]]></title>
+            <title><![CDATA[紧急！iPhone 漏洞遭黑客利用，你的相册和隐私可能被读取]]></title>
             <link>https://cn.x-cmd.com/blog/261216-ios-sandbox-escape/</link>
             <guid isPermaLink="false">https://cn.x-cmd.com/blog/261216-ios-sandbox-escape/</guid>
             <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[沙盒被绕过：Hotd0g 影响 iOS 15.0 至 27.3 RC，没给照片权限的 App 仍可能读到相册；不只是照片：恶意 App 还可能读取其他 App 的部分本地文件和系统配置；上报后等了 140 天：研究员 2026-0…（2026-12-16 · X-CMD Blog）]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>沙盒被绕过</strong>：Hotd0g 影响 iOS 15.0 至 27.3 RC，没给照片权限的 App 仍可能读到相册。</li><li><strong>不只是照片</strong>：恶意 App 还可能读取其他 App 的部分本地文件和系统配置。</li><li><strong>上报后等了 140 天</strong>：研究员 2026-07-24 上报苹果，12-11 仍未修复，比常见的 90 天披露期限更长。</li><li><strong>仍有边界</strong>：钥匙串密码、核心隐私权限、健康数据与内核仍受保护，普通 App 也没拿到最高权限。</li><li><strong>现在能做的三件事</strong>：少装来路不明的 App、留意后续安全更新、别乱装所谓的「漏洞检测工具」。</li></ul><p><a href="https://cn.x-cmd.com/blog/261216-ios-sandbox-escape/">阅读原文<a/></p>]]></content:encoded>
+            <description><![CDATA[权限限制出现缺口：Hotd0g 影响 iOS 15.0 至 27.3 RC；不授予照片权限，App 仍可能读到相册；两个组件串起利用链：借 siriactionsd 拿文件句柄，再用 PhotosFileProvider 路径穿越…（2026-12-16 · X-CMD Blog）]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>权限限制出现缺口</strong>：Hotd0g 影响 iOS 15.0 至 27.3 RC；不授予照片权限，App 仍可能读到相册。</li><li><strong>两个组件串起利用链</strong>：借 <code>siriactionsd</code> 拿文件句柄，再用 <code>PhotosFileProvider</code> 路径穿越，全程不需越狱或额外授权。</li><li><strong>上报 5 个月未修</strong>：研究员 2026-07-24 提交报告，12-11 仍未修复，已超过常见的 90 天期限。</li><li><strong>边界仍清晰</strong>：钥匙串、核心隐私库、实时健康数据与内核权限都够不着，普通 App 也没拿到系统最高权限。</li><li><strong>用户能做三件事</strong>：谨慎安装来源不明的 App、关注后续安全更新、小心所谓的「漏洞检测工具」。</li></ul><p><a href="https://cn.x-cmd.com/blog/261216-ios-sandbox-escape/">阅读原文<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>

@@ -68,8 +68,8 @@
     "contentChangedAt": "2026-10-31T10:51:50Z"
   },
   "/blog/": {
-    "contentHash": "sha256:a61b1990eb8c754a0196ff425b8759ffe4911ee9a04d1297f6a2fb61add9f1b4",
-    "contentChangedAt": "2026-12-17T03:16:31Z"
+    "contentHash": "sha256:6cda8f92ffcec70166fe7e56e7bd4f2086e6baae74113a91ce5926cb56db91fa",
+    "contentChangedAt": "2026-12-17T08:09:05Z"
   },
   "/blog/240503/": {
     "contentHash": "sha256:38a8a2d4d0f759edd7d89864ab90b4f4d06d323699a14e5488caf8b3fd6d404c",
@@ -3412,8 +3412,8 @@
     "contentChangedAt": "2026-12-17T03:16:31Z"
   },
   "/blog/261216-ios-sandbox-escape/": {
-    "contentHash": "sha256:c8928afc0a27c77d44bcdd8d68f955c779c971d680a27510235497d22c634f05",
-    "contentChangedAt": "2026-12-16T10:14:52Z"
+    "contentHash": "sha256:c61a32d9cb3ed6f3c88c828e76551552a5c40d2ae6e898aab3feab200ce3df71",
+    "contentChangedAt": "2026-12-17T08:09:05Z"
   },
   "/blog/261216-opensource-anatomy/": {
     "contentHash": "sha256:8473a1398e5664b56b21d677441bf36e8b8633c73cf63a37ab9e41413044b9cb",
