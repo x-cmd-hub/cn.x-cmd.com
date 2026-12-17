@@ -4,7 +4,7 @@
         <title>X-CMD Blog</title>
         <link>https://cn.x-cmd.com/blog/</link>
         <description>X-CMD 官方博客，分享命令行工具、开发技巧与技术洞察。</description>
-        <lastBuildDate>Thu, 17 Dec 2026 12:41:53 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 17 Dec 2026 12:54:37 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <image>
@@ -41,6 +41,16 @@
             <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
             <description><![CDATA[开除员工必须由人决定：12 月 15 日，欧盟委员会提出《优质就业法案》草案，开除、停职、罚款、调岗这几类决定，不能只由 AI 或算法做出；员工可以要求人工重审：员工可以要求公司解释 AI 做的决定，并派人复核；草案还禁止公司用…（2026-12-17 · X-CMD Blog）]]></description>
             <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>开除员工必须由人决定</strong>：12 月 15 日，欧盟委员会提出《优质就业法案》草案，开除、停职、罚款、调岗这几类决定，不能只由 AI 或算法做出。</li><li><strong>员工可以要求人工重审</strong>：员工可以要求公司解释 AI 做的决定，并派人复核；草案还禁止公司用 AI 处理员工脑数据、预判员工行为。</li><li><strong>公司用 AI 替代岗位而裁员，草案不管</strong>：欧洲工会认为草案力度太弱。草案还要经欧洲议会和成员国批准，生效后有两年过渡期。</li></ul><p><a href="https://cn.x-cmd.com/blog/261217-eu-quality-jobs-act-ai-dismissal/">阅读原文<a/></p>]]></content:encoded>
+            <author>official@x-cmd.com (X-CMD Blog)</author>
+            <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[安全防御的节奏变天：漏洞还没公开，攻击已经结束]]></title>
+            <link>https://cn.x-cmd.com/blog/261217-exploit-window-zero/</link>
+            <guid isPermaLink="false">https://cn.x-cmd.com/blog/261217-exploit-window-zero/</guid>
+            <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[利用时间归零：漏洞从公开到被利用的平均时间，从 2018 年的 2.3 年降到 2025 年的 21.5 天，2026 年跌到负值区间；零日占比飙升：披露当天或更早被利用的漏洞占比，从 18.7% 升到 81.4%；修复反而更慢…（2026-12-17 · X-CMD Blog）]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>利用时间归零</strong>：漏洞从公开到被利用的平均时间，从 2018 年的 2.3 年降到 2025 年的 21.5 天，2026 年跌到负值区间。</li><li><strong>零日占比飙升</strong>：披露当天或更早被利用的漏洞占比，从 18.7% 升到 81.4%。</li><li><strong>修复反而更慢</strong>：企业修复已确认被利用漏洞的中位时间从 32 天涨到 43 天，最终完全修复的比例只有 26%。</li><li><strong>个人站点同样是目标</strong>：测试后台监听 0.0.0.0、Token 权限过大、密钥明文存放，都是自动化扫描能发现的入口。</li><li><strong>4 个日常设置能挡掉大部分</strong>：默认只监听本地、限制 Token 权限、陌生脚本放隔离环境、依赖更新交给自动化工具。</li></ul><p><a href="https://cn.x-cmd.com/blog/261217-exploit-window-zero/">阅读原文<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
@@ -2999,16 +3009,6 @@
             <pubDate>Sat, 01 Nov 2025 00:00:00 GMT</pubDate>
             <description><![CDATA[Fedora Linux 43 Questing Quokka 正式发布，带来了新的 Anaconda WebUI 默认安装界面、GNOME 49 的 Wayland-only 模式、RPM 6.0 安全增强以及 Fedora C…（2025-11-01 · X-CMD Blog）]]></description>
             <content:encoded><![CDATA[<p><b>TLDR</b></p><p>Fedora Linux 43 &quot;Questing Quokka&quot; 正式发布，带来了新的 Anaconda WebUI 默认安装界面、GNOME 49 的 Wayland-only 模式、RPM 6.0 安全增强以及 Fedora CoreOS 的 OCI 镜像更新方式。新版本还包含大量软件包升级和改进，并宣布了 11 月 21 日的虚拟发布派对。</p><p><a href="https://cn.x-cmd.com/blog/251101/">阅读原文<a/></p>]]></content:encoded>
-            <author>official@x-cmd.com (X-CMD Blog)</author>
-            <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[TIOBE 指数 2025 年 10 月：第二名的激烈争夺与 Python 的持续领先]]></title>
-            <link>https://cn.x-cmd.com/blog/251031/</link>
-            <guid isPermaLink="false">https://cn.x-cmd.com/blog/251031/</guid>
-            <pubDate>Fri, 31 Oct 2025 00:00:00 GMT</pubDate>
-            <description><![CDATA[TIOBE 指数 10 月份报告显示，Python 继续稳居榜首，而 C、C++ 和 Java 之间的第二名争夺异常激烈，C 凭借 C23 的发布暂时领先。C# 紧随其后，显示出强劲的增长势头（2025-10-31 · X-CMD Blog）]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><p>TIOBE 指数 10 月份报告显示，Python 继续稳居榜首，而 C、C++ 和 Java 之间的第二名争夺异常激烈，C 凭借 C23 的发布暂时领先。C# 紧随其后，显示出强劲的增长势头。</p><p><a href="https://cn.x-cmd.com/blog/251031/">阅读原文<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>

@@ -68,8 +68,8 @@
     "contentChangedAt": "2026-10-31T10:51:50Z"
   },
   "/blog/": {
-    "contentHash": "sha256:b2c61ee01ed6b6a45121d07c00ffdd73f668c3def450e3bc544756bf0d484fe6",
-    "contentChangedAt": "2026-12-17T12:41:07Z"
+    "contentHash": "sha256:238dedddc88c1dd87084d5760d7274febe06b6e53727eb5e70c23edb21cb3006",
+    "contentChangedAt": "2026-12-17T12:53:52Z"
   },
   "/blog/240503/": {
     "contentHash": "sha256:38a8a2d4d0f759edd7d89864ab90b4f4d06d323699a14e5488caf8b3fd6d404c",
@@ -3430,6 +3430,10 @@
   "/blog/261217-eu-quality-jobs-act-ai-dismissal/": {
     "contentHash": "sha256:3f731345b8c0caa5130fc3908ab3d1094e58660e26836173570e65b63e6e1e36",
     "contentChangedAt": "2026-12-17T12:41:07Z"
+  },
+  "/blog/261217-exploit-window-zero/": {
+    "contentHash": "sha256:ef8bcc1db48d07e03d3022aa359af43fd67532de710eb264a827a9d2f28ebd80",
+    "contentChangedAt": "2026-12-17T12:53:52Z"
   },
   "/blog/261217-qinghai-gansu-loop/": {
     "contentHash": "sha256:efd1a8ec740a64d069323d60e15ced57d301f8edc04adca14dd3a802cb998b68",
