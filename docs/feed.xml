@@ -4,7 +4,7 @@
         <title>X-CMD Blog</title>
         <link>https://cn.x-cmd.com/blog/</link>
         <description>X-CMD 官方博客，分享命令行工具、开发技巧与技术洞察。</description>
-        <lastBuildDate>Thu, 17 Dec 2026 12:54:37 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 18 Dec 2026 02:24:02 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <image>
@@ -45,7 +45,7 @@
             <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[安全防御的节奏变天：漏洞还没公开，攻击已经结束]]></title>
+            <title><![CDATA[漏洞还没公开，攻击已经结束：你的常用软件正在裸奔]]></title>
             <link>https://cn.x-cmd.com/blog/261217-exploit-window-zero/</link>
             <guid isPermaLink="false">https://cn.x-cmd.com/blog/261217-exploit-window-zero/</guid>
             <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
