@@ -4,7 +4,7 @@
         <title>X-CMD Blog</title>
         <link>https://cn.x-cmd.com/blog/</link>
         <description>X-CMD 官方博客，分享命令行工具、开发技巧与技术洞察。</description>
-        <lastBuildDate>Fri, 18 Dec 2026 11:49:43 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 19 Dec 2026 02:16:23 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <image>
@@ -14,6 +14,16 @@
         </image>
         <copyright>CC BY-NC-ND 4.0 2024 © 李均豪(Li Junhao)</copyright>
         <atom:link href="https://cn.x-cmd.com/feed.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[一个漏洞换一套房：白帽黑客和极客，到底是怎么靠找 Bug 合法赚大钱的？]]></title>
+            <link>https://cn.x-cmd.com/blog/261218-bug-bounty-economics/</link>
+            <guid isPermaLink="false">https://cn.x-cmd.com/blog/261218-bug-bounty-economics/</guid>
+            <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[赏金差距极大：低危网页 Bug 500 美元，常规高危 2 万，Chrome 高危 25 万，Apple 零点击完整攻击链 200 万（叠加最高超 500 万）；大厂出手很阔：HackerOne 一年发放 8910 万美元，微软…（2026-12-18 · X-CMD Blog）]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>赏金差距极大</strong>：低危网页 Bug 500 美元，常规高危 2 万，Chrome 高危 25 万，Apple 零点击完整攻击链 200 万（叠加最高超 500 万）。</li><li><strong>大厂出手很阔</strong>：HackerOne 一年发放 8910 万美元，微软、Google 年度赏金分别超过 2000 万和 1700 万美元。</li><li><strong>人均不等于人人有份</strong>：微软、Google 人均约 3.56 万、2.29 万美元；重复提交（Duplicate）会让正确的发现也拿不到赏金。</li><li><strong>AI 能挖基础洞，挖不动业务逻辑</strong>：机器人报告有效率约 49%，其中 78% 是基础 XSS；58% 的研究者认为 AI 仍会漏掉业务逻辑漏洞。</li><li><strong>入行有成熟平台</strong>：HackerOne、Bugcrowd、Immunefi，国内各大厂 SRC 与补天、漏洞盒子，Google Bug Hunters；测试必须在授权范围内。</li></ul><p><a href="https://cn.x-cmd.com/blog/261218-bug-bounty-economics/">阅读原文<a/></p>]]></content:encoded>
+            <author>official@x-cmd.com (X-CMD Blog)</author>
+            <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
+        </item>
         <item>
             <title><![CDATA[AI 招聘诈骗正在收割应届生、打工人，找工作前花 3 分钟，看完就避坑]]></title>
             <link>https://cn.x-cmd.com/blog/261217-ai-job-scam/</link>
@@ -2999,16 +3009,6 @@
             <pubDate>Sun, 02 Nov 2025 00:00:00 GMT</pubDate>
             <description><![CDATA[本文介绍了由xAI推出的AI生成在线百科全书Grokipedia。它旨在成为Wikipedia的替代品，但其内容生成方式、潜在偏见以及与Wikipedia的相似性引发了广泛讨论和争议（2025-11-02 · X-CMD Blog）]]></description>
             <content:encoded><![CDATA[<p><b>TLDR</b></p><p>本文介绍了由xAI推出的AI生成在线百科全书Grokipedia。它旨在成为Wikipedia的替代品，但其内容生成方式、潜在偏见以及与Wikipedia的相似性引发了广泛讨论和争议。</p><p><a href="https://cn.x-cmd.com/blog/251102/">阅读原文<a/></p>]]></content:encoded>
-            <author>official@x-cmd.com (X-CMD Blog)</author>
-            <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[Fedora Linux 43 "Questing Quokka" 登场：从 Anaconda WebUI 到 RPM 6.0，不容错过的技术飞跃]]></title>
-            <link>https://cn.x-cmd.com/blog/251101/</link>
-            <guid isPermaLink="false">https://cn.x-cmd.com/blog/251101/</guid>
-            <pubDate>Sat, 01 Nov 2025 00:00:00 GMT</pubDate>
-            <description><![CDATA[Fedora Linux 43 Questing Quokka 正式发布，带来了新的 Anaconda WebUI 默认安装界面、GNOME 49 的 Wayland-only 模式、RPM 6.0 安全增强以及 Fedora C…（2025-11-01 · X-CMD Blog）]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><p>Fedora Linux 43 &quot;Questing Quokka&quot; 正式发布，带来了新的 Anaconda WebUI 默认安装界面、GNOME 49 的 Wayland-only 模式、RPM 6.0 安全增强以及 Fedora CoreOS 的 OCI 镜像更新方式。新版本还包含大量软件包升级和改进，并宣布了 11 月 21 日的虚拟发布派对。</p><p><a href="https://cn.x-cmd.com/blog/251101/">阅读原文<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
