@@ -5369,9 +5369,13 @@ url: /mod/disk.md
 ---
 # x disk
 
-磁盘工具，包含设备管理和挂载/卸载操作
+磁盘工具：设备管理与挂载/卸载，跨平台统一输出，支持 TTY 彩色输出与 --tsv 机器可读格式
 
+
+::: tip 磁盘工具，包含设备管理和挂载/卸载操作
 跨平台统一输出格式，支持 TTY 彩色输出和 --tsv 机器可读格式。
+:::
+
 
 ## 例子
 
@@ -14970,6 +14974,10 @@ url: /mod/repo.md
 :::
 
 ::: tip
+裸库存远端状态（refs/remotes/origin/*），worktree 存本地状态（refs/heads/*）；update 先 fetch 到前者，再让每个 wt 快进，并把各 wt 的分支推到远端；wt 有未提交改动时会先问再推（非交互环境则跳过并报告）。
+:::
+
+::: tip
 打开 tmux：`x repo t <id>` 或 `x tmux repo <id>`，session 名按 `<provider>/<owner>/<name>` 命名（github.com→gh, codeberg.org→cb, gitlab.com→gl, gitee.com→gt, bitbucket.org→bb）。
 :::
 
@@ -15112,12 +15120,13 @@ x repo which x-bash/repo@feat~auth
 | [x repo fresh](/mod/repo/fresh.md) | 解析后用 fresh 编辑器打开本地仓库 |
 | [x repo code](/mod/repo/code.md) | 解析后用 vscode 打开本地仓库（不存在则 update 克隆再打开） |
 | [x repo tmux](/mod/repo/tmux.md) | 解析后打开 tmux session（命名规则与 x tmux repo 一致，见 tip） |
-| [x repo update](/mod/repo/update.md) | 解析每个 id；本地存在则 update，不存在则 clone；接受多个 id |
+| [x repo update](/mod/repo/update.md) | 解析每个 id；本地存在则更新所有 worktree 并把各自分支推到远端，不存在则 clone；接受多个 id |
 | [x repo prepare](/mod/repo/prepare.md) | 为多仓协作准备本地工作面；每个 id clone 或 update 一次，并打印解析路径 |
 | [x repo card](/mod/repo/card.md) | 为仓库生成评分卡：1 次 GraphQL（合并 16 个 search 计数）+ 1 次 REST /stats/commit_activity，默认 --auto（TTY 表格 / 管道 YAML），全程 API，不碰本地 clone |
 | [x repo starhistory](/mod/repo/starhistory.md) | 输出仓库 star 历史的 TSV（date\tcount），写到 ~/.x-repo/.stat/&lt;owner&gt;/&lt;repo&gt;/star.tsv 并打印到 TTY |
 | [x repo pulse](/mod/repo/pulse.md) | 输出仓库 9 列指标快照 TSV 到 TTY 并写入 ~/.x-repo/.stat/&lt;owner&gt;/&lt;repo&gt;/pulse.tsv，bucket 含 10 个年点 + 12 个月点 + 31 个日点 |
-| [x repo init](/mod/repo/init.md) | 把空裸库推进到 initialized 状态：scaffold 一份最小 README，commit 后 push 到 main，再 attach 默认 wt |
+| [x repo init](/mod/repo/init.md) | 把裸库推进到 initialized 状态：裸库不存在则按需创建（远端可 clone 则 clone，否则本地新建），scaffold 一份最小 README，commit 后 push 到 main，再 attach 默认 wt |
+| [x repo rm](/mod/repo/rm.md) | 删除仓库：先用 git worktree remove 移除所有 worktree，再删除裸库（危险操作，裸库是提交的唯一副本） |
 | [x repo loc](/mod/repo/loc.md) | 统计本地克隆的代码行数（tokei） |
 | [x repo wt](/mod/repo/wt.md) | 管理 worktree：创建或 attach（默认）、显式 create、列出（ls）、删除（rm）；仅做 worktree 层面的包装，不参与 git fetch/merge |
 
@@ -18616,7 +18625,10 @@ url: /mod/usb.md
 ---
 # x usb
 
-USB 工具三种模式：
+USB 工具：三种模式（x usb、x usb info、x usb ls），跨平台，支持 TTY 彩色输出
+
+
+::: tip USB 工具三种模式：
 - "x usb"（默认 = sum）：详细设备信息 + 紧凑设备表格
 - "x usb info"：key:value 格式的详细 USB 设备信息
 
@@ -18628,6 +18640,8 @@ USB 工具三种模式：
 速度显示人类可读标签：12M (USB 1.1)、480M (USB 2.0)、
 
 5G (USB 3.0)、10G (USB 3.1/3.2)。
+:::
+
 
 ## 例子
 
@@ -19265,7 +19279,10 @@ url: /mod/wifi.md
 ---
 # x wifi
 
-WiFi 工具多种模式：
+WiFi 工具：多种模式（x wifi、x wifi info、x wifi stat、x wifi scan、x wifi connect 等），跨平台，支持 TTY 彩色输出
+
+
+::: tip WiFi 工具多种模式：
 - "x wifi"（默认 = sum）：接口硬件信息 + 所有可用网络表格
 - "x wifi info"：WiFi 适配器硬件信息（网卡类型、MAC、固件、PHY 模式）
 - "x wifi stat"：紧凑表格显示所有可用网络（当前 + 扫描到的），
@@ -19277,6 +19294,8 @@ WiFi 工具多种模式：
 - "x wifi prefer"：管理已保存/首选网络
 
 跨平台（macOS/Linux/Windows），支持 TTY 彩色输出。
+:::
+
 
 ## 例子
 
@@ -80521,56 +80540,41 @@ x hub account upgrade --plan <plan>
 
 
 
-::: tip AI Agent 登录流程：
-1. 执行 `x hub login`
-2. 读取输出中的 URL=xxx
-3. 将 URL 发送给用户，让用户在浏览器中打开并完成授权（无需用户回复已授权，程序会自动轮询检测）
-4. 等待输出 STATUS=success 即表示登录成功
-
-若轮询超时或被中断（输出 STATUS=timeout），可在用户完成授权后执行
-
-`x hub login verify` 手动复查：返回 STATUS=success 表示登录成功，
-
-STATUS=pending 表示尚未完成浏览器授权。
+::: tip
+非阻塞登录：输出的 URL 发给用户授权；TOKEN 与本地配置均已就绪，授权后（最长 60 秒）API 与 x hub 子命令直接可用，期间 401 token_not_active 重试即可。
 :::
 
 
 - **例子**:
 
-登录/注册账户，AI Agent 直接运行即可
+登录/注册账户（统一认证），AI Agent 直接运行即可
 
 ```sh
 x hub login
 ```
 
-使用 GitHub 登录
+打开浏览器授权登录（浏览器内可选 GitHub/微信/邮箱完成登录）
 
 ```sh
-x hub login github
+x hub login website
 ```
 
-使用邮箱登录
+终端内微信扫码直接登录（本人认证，无授权确认页）
+
+```sh
+x hub login wxqr
+```
+
+邮箱验证直接登录（本人认证，无授权确认页）
 
 ```sh
 x hub login email <email>
 ```
 
-微信登录，指定过期时间（如 1d、7d）
+非阻塞登录：输出 URL 与 TOKEN 立即返回，配置已就绪
 
 ```sh
-x hub login --expire <duration> wechat
-```
-
-邮箱登录，指定过期时间和地区
-
-```sh
-x hub login --expire <duration> --region <region> email <email>
-```
-
-手动查询登录是否完成（自动轮询退出后复查）
-
-```sh
-x hub login verify
+x hub login agent
 ```
 
 - **子命令**:
@@ -80578,16 +80582,26 @@ x hub login verify
 
 | 名称 | 描述 |
 | ------- | ------- |
-| [x hub account login wxqr](#x-hub-account-login-wxqr) | 微信扫码登录 |
-| [x hub account login wechat](#x-hub-account-login-wechat) | 网页端微信登录 |
-| [x hub account login github](#x-hub-account-login-github) | 网页端 GitHub 登录 |
-| [x hub account login email](#x-hub-account-login-email) | 邮箱登录（需提前绑定邮箱） |
-| [x hub account login verify](#x-hub-account-login-verify) | 手动查询登录是否完成（用于自动轮询退出后复查） |
+| [x hub account login website](#x-hub-account-login-website) | 打开浏览器完成登录与授权 |
+| [x hub account login wxqr](#x-hub-account-login-wxqr) | 终端内微信扫码，验证即登录 |
+| [x hub account login email](#x-hub-account-login-email) | 邮箱验证登录（需已绑定邮箱） |
+| [x hub account login agent](#x-hub-account-login-agent) | 非阻塞：输出 URL 与 TOKEN 后立即退出，配置已写入，按输出 HINT 操作 |
 
+
+### x hub account login website
+
+打开浏览器完成登录与授权
+
+
+- **使用**:
+
+```sh
+x hub account login website
+```
 
 ### x hub account login wxqr
 
-微信扫码登录
+终端内微信扫码，验证即登录
 
 
 - **使用**:
@@ -80596,31 +80610,9 @@ x hub login verify
 x hub account login wxqr
 ```
 
-### x hub account login wechat
-
-网页端微信登录
-
-
-- **使用**:
-
-```sh
-x hub account login wechat
-```
-
-### x hub account login github
-
-网页端 GitHub 登录
-
-
-- **使用**:
-
-```sh
-x hub account login github
-```
-
 ### x hub account login email
 
-邮箱登录（需提前绑定邮箱）
+邮箱验证登录（需已绑定邮箱）
 
 
 - **使用**:
@@ -80629,24 +80621,16 @@ x hub account login github
 x hub account login email
 ```
 
-### x hub account login verify
+### x hub account login agent
 
-手动查询登录是否完成（用于自动轮询退出后复查）
+非阻塞：输出 URL 与 TOKEN 后立即退出，配置已写入，按输出 HINT 操作
 
 
 - **使用**:
 
 ```sh
-x hub account login verify <#1>
+x hub account login agent
 ```
-
-- **参数**:
-
-
-| 参数 | 描述 |
-| ------- | ------- |
-| `#1` | 登录 ticket（可选，缺省读取上一次轮询的 ticket） |
-
 
 ### x hub account logout
 
@@ -81463,72 +81447,67 @@ url: /mod/hub/login.md
 登录/注册账户
 
 
-::: tip AI Agent 登录流程：
-1. 执行 `x hub login`
-2. 读取输出中的 URL=xxx
-3. 将 URL 发送给用户，让用户在浏览器中打开并完成授权（无需用户回复已授权，程序会自动轮询检测）
-4. 等待输出 STATUS=success 即表示登录成功
-
-若轮询超时或被中断（输出 STATUS=timeout），可在用户完成授权后执行
-
-`x hub login verify` 手动复查：返回 STATUS=success 表示登录成功，
-
-STATUS=pending 表示尚未完成浏览器授权。
+::: tip
+非阻塞登录：输出的 URL 发给用户授权；TOKEN 与本地配置均已就绪，授权后（最长 60 秒）API 与 x hub 子命令直接可用，期间 401 token_not_active 重试即可。
 :::
 
 
 ## 例子
 
-登录/注册账户，AI Agent 直接运行即可
+登录/注册账户（统一认证），AI Agent 直接运行即可
 
 ```sh
 x hub login
 ```
 
-使用 GitHub 登录
+打开浏览器授权登录（浏览器内可选 GitHub/微信/邮箱完成登录）
 
 ```sh
-x hub login github
+x hub login website
 ```
 
-使用邮箱登录
+终端内微信扫码直接登录（本人认证，无授权确认页）
+
+```sh
+x hub login wxqr
+```
+
+邮箱验证直接登录（本人认证，无授权确认页）
 
 ```sh
 x hub login email <email>
 ```
 
-微信登录，指定过期时间（如 1d、7d）
+非阻塞登录：输出 URL 与 TOKEN 立即返回，配置已就绪
 
 ```sh
-x hub login --expire <duration> wechat
-```
-
-邮箱登录，指定过期时间和地区
-
-```sh
-x hub login --expire <duration> --region <region> email <email>
-```
-
-手动查询登录是否完成（自动轮询退出后复查）
-
-```sh
-x hub login verify
+x hub login agent
 ```
 
 ## 子命令
 
 | 名称 | 描述 |
 | ------- | ------- |
-| [x hub login wxqr](#x-hub-login-wxqr) | 微信扫码登录 |
-| [x hub login wechat](#x-hub-login-wechat) | 网页端微信登录 |
-| [x hub login github](#x-hub-login-github) | 网页端 GitHub 登录 |
-| [x hub login email](#x-hub-login-email) | 邮箱登录（需提前绑定邮箱） |
-| [x hub login verify](#x-hub-login-verify) | 手动查询登录是否完成（用于自动轮询退出后复查） |
+| [x hub login website](#x-hub-login-website) | 打开浏览器完成登录与授权 |
+| [x hub login wxqr](#x-hub-login-wxqr) | 终端内微信扫码，验证即登录 |
+| [x hub login email](#x-hub-login-email) | 邮箱验证登录（需已绑定邮箱） |
+| [x hub login agent](#x-hub-login-agent) | 非阻塞：输出 URL 与 TOKEN 后立即退出，配置已写入，按输出 HINT 操作 |
 
+
+### x hub login website
+
+打开浏览器完成登录与授权
+
+
+- **使用**:
+
+```sh
+x hub login website
+```
 
 ### x hub login wxqr
 
-微信扫码登录
+终端内微信扫码，验证即登录
 
 
 - **使用**:
@@ -81537,31 +81516,9 @@ x hub login verify
 x hub login wxqr
 ```
 
-### x hub login wechat
-
-网页端微信登录
-
-
-- **使用**:
-
-```sh
-x hub login wechat
-```
-
-### x hub login github
-
-网页端 GitHub 登录
-
-
-- **使用**:
-
-```sh
-x hub login github
-```
-
 ### x hub login email
 
-邮箱登录（需提前绑定邮箱）
+邮箱验证登录（需已绑定邮箱）
 
 
 - **使用**:
@@ -81570,24 +81527,16 @@ x hub login github
 x hub login email
 ```
 
-### x hub login verify
+### x hub login agent
 
-手动查询登录是否完成（用于自动轮询退出后复查）
+非阻塞：输出 URL 与 TOKEN 后立即退出，配置已写入，按输出 HINT 操作
 
 
 - **使用**:
 
 ```sh
-x hub login verify <#1>
+x hub login agent
 ```
-
-- **参数**:
-
-
-| 参数 | 描述 |
-| ------- | ------- |
-| `#1` | 登录 ticket（可选，缺省读取上一次轮询的 ticket） |
-
 ---
 url: /mod/hub/logout.md
 ---
@@ -100484,7 +100433,7 @@ url: /mod/repo/init.md
 ---
 # x repo init
 
-把空裸库推进到 initialized 状态：scaffold 一份最小 README，commit 后 push 到 main，再 attach 默认 wt
+把裸库推进到 initialized 状态：裸库不存在则按需创建（远端可 clone 则 clone，否则本地新建），scaffold 一份最小 README，commit 后 push 到 main，再 attach 默认 wt
 
 ## 使用
 
@@ -100503,12 +100452,12 @@ x repo init [FLAGS] [SUB_COMMAND]
 
 | 名称 | 描述 |
 | ------- | ------- |
-| [x repo init id](#x-repo-init-id) | 仓库 id（如 x-bash/repo）；裸库不存在则先 clone --bare |
+| [x repo init id](#x-repo-init-id) | 仓库 id（如 x-bash/repo）；裸库不存在则按需创建 |
 
 
 ### x repo init id
 
-仓库 id（如 x-bash/repo）；裸库不存在则先 clone --bare
+仓库 id（如 x-bash/repo）；裸库不存在则按需创建
 
 
 - **使用**:
@@ -100707,6 +100656,43 @@ x repo pulse [FLAGS] [SUB_COMMAND]
 x repo pulse id
 ```
 ---
+url: /mod/repo/rm.md
+---
+# x repo rm
+
+删除仓库：先用 git worktree remove 移除所有 worktree，再删除裸库（危险操作，裸库是提交的唯一副本）
+
+## 使用
+
+```sh
+x repo rm [FLAGS] [SUB_COMMAND]
+```
+
+## 指令
+
+| 名称, 名称简写 | 描述 |
+| ------- | ------- |
+| `-h` | 查看 rm 帮助 |
+
+
+## 子命令
+
+| 名称 | 描述 |
+| ------- | ------- |
+| [x repo rm id](#x-repo-rm-id) | 仓库 id（如 x-bash/repo） |
+
+
+### x repo rm id
+
+仓库 id（如 x-bash/repo）
+
+
+- **使用**:
+
+```sh
+x repo rm id
+```
+---
 url: /mod/repo/starhistory.md
 ---
 # x repo starhistory
@@ -100798,7 +100784,7 @@ url: /mod/repo/update.md
 ---
 # x repo update
 
-解析每个 id；本地存在则 update，不存在则 clone；接受多个 id
+解析每个 id；本地存在则更新所有 worktree 并把各自分支推到远端，不存在则 clone；接受多个 id
 
 ## 使用
 

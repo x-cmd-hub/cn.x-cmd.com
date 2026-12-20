@@ -15,6 +15,10 @@ url: /mod/repo.md
 :::
 
 ::: tip
+裸库存远端状态（refs/remotes/origin/*），worktree 存本地状态（refs/heads/*）；update 先 fetch 到前者，再让每个 wt 快进，并把各 wt 的分支推到远端；wt 有未提交改动时会先问再推（非交互环境则跳过并报告）。
+:::
+
+::: tip
 打开 tmux：`x repo t <id>` 或 `x tmux repo <id>`，session 名按 `<provider>/<owner>/<name>` 命名（github.com→gh, codeberg.org→cb, gitlab.com→gl, gitee.com→gt, bitbucket.org→bb）。
 :::
 
@@ -157,11 +161,12 @@ x repo which x-bash/repo@feat~auth
 | [x repo fresh](/mod/repo/fresh.md) | 解析后用 fresh 编辑器打开本地仓库 |
 | [x repo code](/mod/repo/code.md) | 解析后用 vscode 打开本地仓库（不存在则 update 克隆再打开） |
 | [x repo tmux](/mod/repo/tmux.md) | 解析后打开 tmux session（命名规则与 x tmux repo 一致，见 tip） |
-| [x repo update](/mod/repo/update.md) | 解析每个 id；本地存在则 update，不存在则 clone；接受多个 id |
+| [x repo update](/mod/repo/update.md) | 解析每个 id；本地存在则更新所有 worktree 并把各自分支推到远端，不存在则 clone；接受多个 id |
 | [x repo prepare](/mod/repo/prepare.md) | 为多仓协作准备本地工作面；每个 id clone 或 update 一次，并打印解析路径 |
 | [x repo card](/mod/repo/card.md) | 为仓库生成评分卡：1 次 GraphQL（合并 16 个 search 计数）+ 1 次 REST /stats/commit_activity，默认 --auto（TTY 表格 / 管道 YAML），全程 API，不碰本地 clone |
 | [x repo starhistory](/mod/repo/starhistory.md) | 输出仓库 star 历史的 TSV（date\tcount），写到 ~/.x-repo/.stat/&lt;owner&gt;/&lt;repo&gt;/star.tsv 并打印到 TTY |
 | [x repo pulse](/mod/repo/pulse.md) | 输出仓库 9 列指标快照 TSV 到 TTY 并写入 ~/.x-repo/.stat/&lt;owner&gt;/&lt;repo&gt;/pulse.tsv，bucket 含 10 个年点 + 12 个月点 + 31 个日点 |
-| [x repo init](/mod/repo/init.md) | 把空裸库推进到 initialized 状态：scaffold 一份最小 README，commit 后 push 到 main，再 attach 默认 wt |
+| [x repo init](/mod/repo/init.md) | 把裸库推进到 initialized 状态：裸库不存在则按需创建（远端可 clone 则 clone，否则本地新建），scaffold 一份最小 README，commit 后 push 到 main，再 attach 默认 wt |
+| [x repo rm](/mod/repo/rm.md) | 删除仓库：先用 git worktree remove 移除所有 worktree，再删除裸库（危险操作，裸库是提交的唯一副本） |
 | [x repo loc](/mod/repo/loc.md) | 统计本地克隆的代码行数（tokei） |
 | [x repo wt](/mod/repo/wt.md) | 管理 worktree：创建或 attach（默认）、显式 create、列出（ls）、删除（rm）；仅做 worktree 层面的包装，不参与 git fetch/merge |

@@ -6,72 +6,67 @@ url: /mod/hub/login.md
 登录/注册账户
 
 
-::: tip AI Agent 登录流程：
-1. 执行 `x hub login`
-2. 读取输出中的 URL=xxx
-3. 将 URL 发送给用户，让用户在浏览器中打开并完成授权（无需用户回复已授权，程序会自动轮询检测）
-4. 等待输出 STATUS=success 即表示登录成功
-
-若轮询超时或被中断（输出 STATUS=timeout），可在用户完成授权后执行
-
-`x hub login verify` 手动复查：返回 STATUS=success 表示登录成功，
-
-STATUS=pending 表示尚未完成浏览器授权。
+::: tip
+非阻塞登录：输出的 URL 发给用户授权；TOKEN 与本地配置均已就绪，授权后（最长 60 秒）API 与 x hub 子命令直接可用，期间 401 token_not_active 重试即可。
 :::
 
 
 ## 例子
 
-登录/注册账户，AI Agent 直接运行即可
+登录/注册账户（统一认证），AI Agent 直接运行即可
 
 ```sh
 x hub login
 ```
 
-使用 GitHub 登录
+打开浏览器授权登录（浏览器内可选 GitHub/微信/邮箱完成登录）
 
 ```sh
-x hub login github
+x hub login website
 ```
 
-使用邮箱登录
+终端内微信扫码直接登录（本人认证，无授权确认页）
+
+```sh
+x hub login wxqr
+```
+
+邮箱验证直接登录（本人认证，无授权确认页）
 
 ```sh
 x hub login email <email>
 ```
 
-微信登录，指定过期时间（如 1d、7d）
+非阻塞登录：输出 URL 与 TOKEN 立即返回，配置已就绪
 
 ```sh
-x hub login --expire <duration> wechat
-```
-
-邮箱登录，指定过期时间和地区
-
-```sh
-x hub login --expire <duration> --region <region> email <email>
-```
-
-手动查询登录是否完成（自动轮询退出后复查）
-
-```sh
-x hub login verify
+x hub login agent
 ```
 
 ## 子命令
 
 | 名称 | 描述 |
 | ------- | ------- |
-| [x hub login wxqr](#x-hub-login-wxqr) | 微信扫码登录 |
-| [x hub login wechat](#x-hub-login-wechat) | 网页端微信登录 |
-| [x hub login github](#x-hub-login-github) | 网页端 GitHub 登录 |
-| [x hub login email](#x-hub-login-email) | 邮箱登录（需提前绑定邮箱） |
-| [x hub login verify](#x-hub-login-verify) | 手动查询登录是否完成（用于自动轮询退出后复查） |
+| [x hub login website](#x-hub-login-website) | 打开浏览器完成登录与授权 |
+| [x hub login wxqr](#x-hub-login-wxqr) | 终端内微信扫码，验证即登录 |
+| [x hub login email](#x-hub-login-email) | 邮箱验证登录（需已绑定邮箱） |
+| [x hub login agent](#x-hub-login-agent) | 非阻塞：输出 URL 与 TOKEN 后立即退出，配置已写入，按输出 HINT 操作 |
 
+
+### x hub login website
+
+打开浏览器完成登录与授权
+
+
+- **使用**:
+
+```sh
+x hub login website
+```
 
 ### x hub login wxqr
 
-微信扫码登录
+终端内微信扫码，验证即登录
 
 
 - **使用**:
@@ -80,31 +75,9 @@ x hub login verify
 x hub login wxqr
 ```
 
-### x hub login wechat
-
-网页端微信登录
-
-
-- **使用**:
-
-```sh
-x hub login wechat
-```
-
-### x hub login github
-
-网页端 GitHub 登录
-
-
-- **使用**:
-
-```sh
-x hub login github
-```
-
 ### x hub login email
 
-邮箱登录（需提前绑定邮箱）
+邮箱验证登录（需已绑定邮箱）
 
 
 - **使用**:
@@ -113,20 +86,13 @@ x hub login github
 x hub login email
 ```
 
-### x hub login verify
+### x hub login agent
 
-手动查询登录是否完成（用于自动轮询退出后复查）
+非阻塞：输出 URL 与 TOKEN 后立即退出，配置已写入，按输出 HINT 操作
 
 
 - **使用**:
 
 ```sh
-x hub login verify <#1>
+x hub login agent
 ```
-
-- **参数**:
-
-
-| 参数 | 描述 |
-| ------- | ------- |
-| `#1` | 登录 ticket（可选，缺省读取上一次轮询的 ticket） |

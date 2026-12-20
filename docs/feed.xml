@@ -4,7 +4,7 @@
         <title>X-CMD Blog</title>
         <link>https://cn.x-cmd.com/blog/</link>
         <description>X-CMD 官方博客，分享命令行工具、开发技巧与技术洞察。</description>
-        <lastBuildDate>Sat, 19 Dec 2026 02:16:23 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 20 Dec 2026 02:07:40 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <image>
@@ -15,12 +15,12 @@
         <copyright>CC BY-NC-ND 4.0 2024 © 李均豪(Li Junhao)</copyright>
         <atom:link href="https://cn.x-cmd.com/feed.xml" rel="self" type="application/rss+xml"/>
         <item>
-            <title><![CDATA[一个漏洞换一套房：白帽黑客和极客，到底是怎么靠找 Bug 合法赚大钱的？]]></title>
+            <title><![CDATA[一个漏洞换一套房：靠找 Bug 合法赚大钱，到底怎么做到的？]]></title>
             <link>https://cn.x-cmd.com/blog/261218-bug-bounty-economics/</link>
             <guid isPermaLink="false">https://cn.x-cmd.com/blog/261218-bug-bounty-economics/</guid>
             <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
             <description><![CDATA[赏金差距极大：低危网页 Bug 500 美元，常规高危 2 万，Chrome 高危 25 万，Apple 零点击完整攻击链 200 万（叠加最高超 500 万）；大厂出手很阔：HackerOne 一年发放 8910 万美元，微软…（2026-12-18 · X-CMD Blog）]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>赏金差距极大</strong>：低危网页 Bug 500 美元，常规高危 2 万，Chrome 高危 25 万，Apple 零点击完整攻击链 200 万（叠加最高超 500 万）。</li><li><strong>大厂出手很阔</strong>：HackerOne 一年发放 8910 万美元，微软、Google 年度赏金分别超过 2000 万和 1700 万美元。</li><li><strong>人均不等于人人有份</strong>：微软、Google 人均约 3.56 万、2.29 万美元；重复提交（Duplicate）会让正确的发现也拿不到赏金。</li><li><strong>AI 能挖基础洞，挖不动业务逻辑</strong>：机器人报告有效率约 49%，其中 78% 是基础 XSS；58% 的研究者认为 AI 仍会漏掉业务逻辑漏洞。</li><li><strong>入行有成熟平台</strong>：HackerOne、Bugcrowd、Immunefi，国内各大厂 SRC 与补天、漏洞盒子，Google Bug Hunters；测试必须在授权范围内。</li></ul><p><a href="https://cn.x-cmd.com/blog/261218-bug-bounty-economics/">阅读原文<a/></p>]]></content:encoded>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>赏金差距极大</strong>：低危网页 Bug 500 美元，常规高危 2 万，Chrome 高危 25 万，Apple 零点击完整攻击链 200 万（叠加最高超 500 万）。</li><li><strong>大厂出手很阔</strong>：HackerOne 一年发放 8910 万美元，微软、Google 年度赏金分别超过 2000 万和 1700 万美元。</li><li><strong>人均不等于人人有份</strong>：微软、Google 人均约 3.56 万、2.29 万美元；重复提交（Duplicate）会让正确的发现也拿不到赏金。</li><li><strong>AI 能挖基础洞，挖不动业务逻辑</strong>：机器人报告有效率约 49%，其中 78% 是基础 XSS；58% 的研究者认为 AI 仍会漏掉业务逻辑漏洞。</li><li><strong>入行有成熟平台</strong>：国外有 Google Bug Hunters、HackerOne，国内有腾讯 TSRC、字节 ByteSRC 和补天；测试必须在授权范围内。</li></ul><p><a href="https://cn.x-cmd.com/blog/261218-bug-bounty-economics/">阅读原文<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
@@ -95,7 +95,7 @@
             <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[Go 官方紧急叫停 AI 代码！业务层在狂飙，底层在踩刹车]]></title>
+            <title><![CDATA[Go 官方紧急叫停 AI 代码！开源世界正在被 AI 垃圾淹没]]></title>
             <link>https://cn.x-cmd.com/blog/261216-go-ai-code-rules/</link>
             <guid isPermaLink="false">https://cn.x-cmd.com/blog/261216-go-ai-code-rules/</guid>
             <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
