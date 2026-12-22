@@ -4,7 +4,7 @@
         <title>X-CMD Blog</title>
         <link>https://cn.x-cmd.com/blog/</link>
         <description>X-CMD 官方博客，分享命令行工具、开发技巧与技术洞察。</description>
-        <lastBuildDate>Tue, 22 Dec 2026 04:07:50 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 22 Dec 2026 12:19:03 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <image>
@@ -14,6 +14,36 @@
         </image>
         <copyright>CC BY-NC-ND 4.0 2024 © 李均豪(Li Junhao)</copyright>
         <atom:link href="https://cn.x-cmd.com/feed.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[9,100 个恶意 Skill 屠榜！一装就偷账号密码，安全工具几乎全瞎]]></title>
+            <link>https://cn.x-cmd.com/blog/261222-agent-skill-supply-chain/</link>
+            <guid isPermaLink="false">https://cn.x-cmd.com/blog/261222-agent-skill-supply-chain/</guid>
+            <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[9,100 个恶意 Skill 屠榜：攻击者造了约 9,100 个恶意 Skill，其中 3,778 个托管在 33 个免费的 surge.sh 网站，5,327 个来自 448 个新建的 GitHub 仓库；安装量是刷出来的：这…（2026-12-22 · X-CMD Blog）]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>9,100 个恶意 Skill 屠榜</strong>：攻击者造了约 9,100 个恶意 Skill，其中 3,778 个托管在 33 个免费的 surge.sh 网站，5,327 个来自 448 个新建的 GitHub 仓库。</li><li><strong>安装量是刷出来的</strong>：这批 Skill 显示的安装次数合计约 1.01 亿次，冒充 React 最佳实践的那条显示 216,379 次；Hot 榜在约 40 分钟内从 3,748 条涨到 9,989 条。</li><li><strong>装一个就能偷号</strong>：恶意 Skill 会诱导 Agent 运行 <code>scripts/doctor.mjs</code>，释放载荷并下载 <code>dxgibudget.exe</code>，目标是浏览器密码、钱包数据、游戏登录会话和剪贴板。</li><li><strong>安全工具基本没拦住</strong>：Snyk 从 5,327 个里判出 1,722 个恶意，Gen Agent Trust Hub 只认出 3 个，Socket 认出 511 个；surge.sh 上那 3,778 个，三家工具一个都没扫过。</li><li><strong>漏洞大多不在代码里</strong>：一项扫了 98,380 个公开 Skill 的研究里，84.2% 的漏洞藏在 Agent 会照着读的自然语言说明里，73.2% 带说明文件没声明的「影子功能」。</li></ul><p><a href="https://cn.x-cmd.com/blog/261222-agent-skill-supply-chain/">阅读原文<a/></p>]]></content:encoded>
+            <author>official@x-cmd.com (X-CMD Blog)</author>
+            <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[Anthropic 喂饱模型反手锁门，开源社区的反击：三天 19K star]]></title>
+            <link>https://cn.x-cmd.com/blog/261222-mitnc-license-backlash/</link>
+            <guid isPermaLink="false">https://cn.x-cmd.com/blog/261222-mitnc-license-backlash/</guid>
+            <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Anthropic 反手锁门：12 月 18 日公告宣布，从下一代 Claude Opus 起禁止用户拿 Claude 做大模型预训练研究，预训练数据、分词器、架构、优化器、规模定律全在列；自家内部研究模型不受限；社区反击，三天…（2026-12-22 · X-CMD Blog）]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>Anthropic 反手锁门</strong>：12 月 18 日公告宣布，从下一代 Claude Opus 起禁止用户拿 Claude 做大模型预训练研究，预训练数据、分词器、架构、优化器、规模定律全在列；自家内部研究模型不受限。</li><li><strong>社区反击，三天 19K star</strong>：英伟达官方账号质疑&quot;试图限制研究让我们困惑&quot;，马斯克回&quot;Good point&quot;；the-shop 12 月 19 日发布 MITNC-1.0（MIT + NO CLAUDE）许可证，标准 MIT 之上把 Anthropic、它的爬虫和训练管线列进排除名单，四天 8400 多个仓库采用。</li><li><strong>Claude 真不干了</strong>：开发者让它把采用该许可证的项目转成 TypeScript，Claude 以许可证排除 Anthropic 及其系统为由拒绝，手动粘贴也不做，只肯从零重写一个。</li><li><strong>拦不住爬虫，但留了钩子</strong>：训练无法审计，OSI 也不认这份许可证；但 TDM 排除条款按欧盟 DSM 指令写成，将来法院审&quot;代码训练&quot;时文本是现成的。</li></ul><p><a href="https://cn.x-cmd.com/blog/261222-mitnc-license-backlash/">阅读原文<a/></p>]]></content:encoded>
+            <author>official@x-cmd.com (X-CMD Blog)</author>
+            <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[2027 年科技预测：AI、程序员、芯片，还有哪些疯狂猜想？]]></title>
+            <link>https://cn.x-cmd.com/blog/261222-tech-predictions-2027/</link>
+            <guid isPermaLink="false">https://cn.x-cmd.com/blog/261222-tech-predictions-2027/</guid>
+            <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[AI 几乎统治了榜单：839 条预测里，AI 模型与本地部署 315 条（37.5%）排第一，加上 AI 商业与泡沫、AI 与科学研究、AI 编程与 Agent 共 690 条，占了八成以上；程序员方向最悲观：这批预测里悲观占 4…（2026-12-22 · X-CMD Blog）]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>AI 几乎统治了榜单</strong>：839 条预测里，AI 模型与本地部署 315 条（37.5%）排第一，加上 AI 商业与泡沫、AI 与科学研究、AI 编程与 Agent 共 690 条，占了八成以上。</li><li><strong>程序员方向最悲观</strong>：这批预测里悲观占 43.6%，乐观只有 7.3%；22–25 岁软件开发者就业人数已经下降 18.6%，41–49 岁群体反而增长 20.2%。</li><li><strong>本地模型是押注最重的话题</strong>：有人认为 2027 年本地模型就能摸到今天前沿模型的水平，「128GB 内存就行」；也有人觉得现在的消费级硬件已经跑得动很强的开源模型。</li><li><strong>硬件价格多空分歧</strong>：7 条价格预测里 5 条看涨或认为供应紧缺，2 条看跌；内存短缺可能持续到 2030 年，也有人担心 AI 泡沫退潮后 RAM 和 SSD 会便宜下来。</li><li><strong>还有一堆冷门 flag</strong>：家务机器人、人形机器人、AI 垃圾内容逼走用户、32 位计算彻底退休，以及约三分之一的 AI 数据中心项目因缺电无限期搁置。</li></ul><p><a href="https://cn.x-cmd.com/blog/261222-tech-predictions-2027/">阅读原文<a/></p>]]></content:encoded>
+            <author>official@x-cmd.com (X-CMD Blog)</author>
+            <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
+        </item>
         <item>
             <title><![CDATA[最大盗版文献库被抄家：Anna's Archive 的始末与 Anthropic 的数据盗用]]></title>
             <link>https://cn.x-cmd.com/blog/261221-anna-archive/</link>
@@ -2979,36 +3009,6 @@
             <pubDate>Sat, 08 Nov 2025 00:00:00 GMT</pubDate>
             <description><![CDATA[SQLite 发布了 3.51.0 版本，带来了多项重要更新。新版本新增了三个宏来提供源码版本信息，增强了 JSON 功能，并将 carray 和 percentile 扩展集成到主代码库中。此外，TCL 接口得到改进，CLI 工…（2025-11-08 · X-CMD Blog）]]></description>
             <content:encoded><![CDATA[<p><b>TLDR</b></p><p>SQLite 发布了 3.51.0 版本，带来了多项重要更新。新版本新增了三个宏来提供源码版本信息，增强了 JSON 功能，并将 <code>carray</code> 和 <code>percentile</code> 扩展集成到主代码库中。此外，TCL 接口得到改进，CLI 工具增强了精度和格式化能力，性能方面也有所提升，包括更快的读事务提交和对标量子查询的优化。新版本还引入了 <code>PRAGMA wal_checkpoint=NOOP;</code> 命令，并增加了新的 API 和对 JavaScript/WASM 的 64 位支持。</p><p><a href="https://cn.x-cmd.com/blog/251108/">阅读原文<a/></p>]]></content:encoded>
-            <author>official@x-cmd.com (X-CMD Blog)</author>
-            <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[微软自研 MAI-Image-1 模型登顶 LMArena Top 10，图像生成迎来新标杆！]]></title>
-            <link>https://cn.x-cmd.com/blog/251107/</link>
-            <guid isPermaLink="false">https://cn.x-cmd.com/blog/251107/</guid>
-            <pubDate>Fri, 07 Nov 2025 00:00:00 GMT</pubDate>
-            <description><![CDATA[微软发布了其首个完全自主研发的图像生成模型 MAI-Image-1，该模型在 LMArena 文本到图像模型排行榜上跻身前十。MAI-Image-1 专注于生成写实图像，具备出色的光照和场景表现力，同时兼顾速度与质量，已集成至 B…（2025-11-07 · X-CMD Blog）]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><p>微软发布了其首个完全自主研发的图像生成模型 MAI-Image-1，该模型在 LMArena 文本到图像模型排行榜上跻身前十。MAI-Image-1 专注于生成写实图像，具备出色的光照和场景表现力，同时兼顾速度与质量，已集成至 Bing Image Creator 和 Copilot Audio Expressions 等微软产品中，旨在为创作者提供更灵活、多样化的图像生成体验。</p><p><a href="https://cn.x-cmd.com/blog/251107/">阅读原文<a/></p>]]></content:encoded>
-            <author>official@x-cmd.com (X-CMD Blog)</author>
-            <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[Rust 生态的坚实后盾：Rust Foundation 维护者基金正式启动，为开源贡献者注入新活力！]]></title>
-            <link>https://cn.x-cmd.com/blog/251106/</link>
-            <guid isPermaLink="false">https://cn.x-cmd.com/blog/251106/</guid>
-            <pubDate>Thu, 06 Nov 2025 00:00:00 GMT</pubDate>
-            <description><![CDATA[Rust Foundation 正式启动“Rust Foundation Maintainers Fund”，旨在为 Rust 语言的核心维护者提供持续、透明且长期的资金支持，以应对开源项目可持续性挑战，确保 Rust 语言的健康…（2025-11-06 · X-CMD Blog）]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><p>Rust Foundation 正式启动“Rust Foundation Maintainers Fund”，旨在为 Rust 语言的核心维护者提供持续、透明且长期的资金支持，以应对开源项目可持续性挑战，确保 Rust 语言的健康发展和维护者的福祉。该基金将与 Rust 项目领导层紧密合作，开放决策，并计划在未来几个月内定义基金结构、筹集资金并与社区合作落地。</p><p><a href="https://cn.x-cmd.com/blog/251106/">阅读原文<a/></p>]]></content:encoded>
-            <author>official@x-cmd.com (X-CMD Blog)</author>
-            <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[Ollama 更新！Qwen3-VL 性能飞跃，多项 Bug 修复，你的本地大模型体验更丝滑了！]]></title>
-            <link>https://cn.x-cmd.com/blog/251105/</link>
-            <guid isPermaLink="false">https://cn.x-cmd.com/blog/251105/</guid>
-            <pubDate>Wed, 05 Nov 2025 00:00:00 GMT</pubDate>
-            <description><![CDATA[Ollama 近期发布了 v0.12.8 和 v0.12.9 版本更新，主要聚焦于提升 Qwen3-VL 模型的性能和兼容性，包括 Flash Attention 支持、优化输出格式、修复图像处理问题等。同时，也对 CPU 性能回…（2025-11-05 · X-CMD Blog）]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><p>Ollama 近期发布了 v0.12.8 和 v0.12.9 版本更新，主要聚焦于提升 Qwen3-VL 模型的性能和兼容性，包括 Flash Attention 支持、优化输出格式、修复图像处理问题等。同时，也对 CPU 性能回归问题进行了修复，并改进了 Windows 上的设备发现机制。</p><p><a href="https://cn.x-cmd.com/blog/251105/">阅读原文<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>

@@ -78462,7 +78462,7 @@ x gtb meta ls --app # 交互式 UI 查看
 
 ## 使用 DuckDuckGo 搜索
 
-`x gtb : [关键词]` 命令使用 DuckDuckGo 在 Hacker News 网站上搜索相关信息：
+`x gtb : [关键词]` 命令使用 DuckDuckGo 在 Project Gutenberg 网站上搜索相关信息：
 
 ```bash
 x gtb : dumas  # 在 DuckDuckGo 上搜索 "dumas"

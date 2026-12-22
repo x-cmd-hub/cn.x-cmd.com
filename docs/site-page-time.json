@@ -68,8 +68,8 @@
     "contentChangedAt": "2026-10-31T10:51:50Z"
   },
   "/blog/": {
-    "contentHash": "sha256:654e1385d3ee17a7d20b2ae3d3e74c82afdd47735c3e0861d6b91e0a2258c0ba",
-    "contentChangedAt": "2026-12-22T03:56:11Z"
+    "contentHash": "sha256:d98b49ff91c8fb48bf7e42bfcd779db664f1189b0a62a1ac9b2417c157b67874",
+    "contentChangedAt": "2026-12-22T12:08:23Z"
   },
   "/blog/240503/": {
     "contentHash": "sha256:38a8a2d4d0f759edd7d89864ab90b4f4d06d323699a14e5488caf8b3fd6d404c",
@@ -3459,6 +3459,18 @@
     "contentHash": "sha256:b42990f9768e14363fbb5ca0148f3bd6f987f291db9ac2ec4e19c9f4dcd3e2f0",
     "contentChangedAt": "2026-12-22T03:56:11Z"
   },
+  "/blog/261222-agent-skill-supply-chain/": {
+    "contentHash": "sha256:fe136cc324b2da3e6fed4e8f76f5f52f2e163ef3dfc752096f2cada010d6c4dc",
+    "contentChangedAt": "2026-12-22T12:08:23Z"
+  },
+  "/blog/261222-mitnc-license-backlash/": {
+    "contentHash": "sha256:2f2b454120b6c04fe5658ee187b25ef8218d4674d0de9edad416a945834282a8",
+    "contentChangedAt": "2026-12-22T12:08:23Z"
+  },
+  "/blog/261222-tech-predictions-2027/": {
+    "contentHash": "sha256:b5d891d186bca00cbf5b0642decf0e1532b3d8b113195ccd92e4fcdfc2ba0d06",
+    "contentChangedAt": "2026-12-22T12:08:23Z"
+  },
   "/contact/": {
     "contentHash": "sha256:01badff0ed2a5b13744a644f14bba55e414b9d16e983d71b663bf05253b87d1c",
     "contentChangedAt": "2026-08-18T08:10:47Z"
@@ -3928,16 +3940,16 @@
     "contentChangedAt": "2026-12-15T16:47:01Z"
   },
   "/install/25-ai-cli/": {
-    "contentHash": "sha256:5be4b70ff075ae44c982b501a2e724e710aefca55d686454a1080732a444484a",
-    "contentChangedAt": "2026-12-09T07:42:26Z"
+    "contentHash": "sha256:7e890a7a2f4a3fb21f803ad49be3a6b65b61b70f3ce4626ea9ade55f60037bb6",
+    "contentChangedAt": "2026-12-22T12:08:23Z"
   },
   "/install/25-hex/": {
-    "contentHash": "sha256:01c78b2056611b7f73cde1301bb08b36486a71a49baf4722658cf20f9e74f98b",
-    "contentChangedAt": "2026-08-22T10:01:19Z"
+    "contentHash": "sha256:7ce100c39716c76f01b93c83ccc9e7255209b0b15e3d8a48e2dce30f54484a35",
+    "contentChangedAt": "2026-12-22T12:08:23Z"
   },
   "/install/25-ls/": {
-    "contentHash": "sha256:ec893520aa7d892ee853886ad27c0e36a5e7bffd710c79c40d51bd52ba5b8985",
-    "contentChangedAt": "2026-08-22T10:01:19Z"
+    "contentHash": "sha256:146162bcf90c156dd6ebeac02a905c96d0754f0f04fa72b8fe7df95aa50e0103",
+    "contentChangedAt": "2026-12-22T12:08:23Z"
   },
   "/install/3270-nerd-font/": {
     "contentHash": "sha256:c3d610ad288799c12b43cec3c359e9bc76086705a41d6d946642a5b446531416",
@@ -5476,8 +5488,8 @@
     "contentChangedAt": "2026-12-15T16:47:01Z"
   },
   "/install/contribute/": {
-    "contentHash": "sha256:597334cf1051ac88bc30ccedce707e1a2dd2561c193209708e4296a6ba5a1b47",
-    "contentChangedAt": "2026-08-22T10:01:19Z"
+    "contentHash": "sha256:4277f5bbde9663159861bb42f1c6bdf01a05b2c59edf793b4339bb99e5cdca6d",
+    "contentChangedAt": "2026-12-22T12:08:23Z"
   },
   "/install/convco/": {
     "contentHash": "sha256:a19e3b76b4b73038ca4bd631fba8ac4edbc1ba76b93df6845b077275b823e444",
@@ -6052,8 +6064,8 @@
     "contentChangedAt": "2026-12-15T16:47:01Z"
   },
   "/install/docker-snap-awesome/": {
-    "contentHash": "sha256:02089be4a131101a6543e5dd958b04d95fb23f560040e340b811f38817383907",
-    "contentChangedAt": "2026-08-22T10:01:19Z"
+    "contentHash": "sha256:f02aa8022ca9f200f94ab622b48aaf8b3961000fa6ced6d317dc835d7d371f18",
+    "contentChangedAt": "2026-12-22T12:08:23Z"
   },
   "/install/docker-test/": {
     "contentHash": "sha256:b047c7b0f066f3495bce8c7c025dcd0144546b1a94171c0abba936a2def944a5",
@@ -6992,8 +7004,8 @@
     "contentChangedAt": "2026-12-19T02:05:57Z"
   },
   "/install/get-started/": {
-    "contentHash": "sha256:2a389fba1204508e7bd4e6537c676680a73d0d2322416c4fe7c7c07974349c2a",
-    "contentChangedAt": "2026-07-02T15:31:45Z"
+    "contentHash": "sha256:3206b80127b3bdaf7f0a7120e28167aee0a7733f7d44c5066c1fbfe28fcbd06e",
+    "contentChangedAt": "2026-12-22T12:08:23Z"
   },
   "/install/gfold/": {
     "contentHash": "sha256:37ed79266040670b63fd71410d2a4ffae8ed52b73862037b8c5d51ed00674881",
@@ -11268,8 +11280,8 @@
     "contentChangedAt": "2026-12-18T02:15:37Z"
   },
   "/install/repo-card/": {
-    "contentHash": "sha256:8a7403c5a81604a8388b0fa75d4f2d3930ad9086dec15728dc7594d66bfadf5d",
-    "contentChangedAt": "2026-09-12T10:48:37Z"
+    "contentHash": "sha256:ba1cbcb135a9697f0215cbdac5c4d04c8efd3dc902de5e7adf02be94b4234026",
+    "contentChangedAt": "2026-12-22T12:08:23Z"
   },
   "/install/repomix/": {
     "contentHash": "sha256:e65467f87c9a51155fb4ac344d4006d8b90513c84029bb3c6bfffba1bd6a50ef",
@@ -12140,8 +12152,8 @@
     "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/submit/": {
-    "contentHash": "sha256:e14625550b74b7e1b318835c58b15dd7365eecacc61ae76d1f88c7164770b93a",
-    "contentChangedAt": "2026-08-22T10:01:19Z"
+    "contentHash": "sha256:acf82da0e4b5c450731d42b85ffcb09c9605816665e166189538f1684999fe3c",
+    "contentChangedAt": "2026-12-22T12:08:23Z"
   },
   "/install/subversion/": {
     "contentHash": "sha256:488771bbc9c79e9813cfb31835a4541d4b280863a7257fc961bb9b73ddeaab98",
@@ -12960,8 +12972,8 @@
     "contentChangedAt": "2026-12-16T08:55:00Z"
   },
   "/install/uninstall/": {
-    "contentHash": "sha256:4cbc0bf8bd6da57f54ce83e4b4fe6a592db72bdf9eb5f7cc47b7b87e4c847899",
-    "contentChangedAt": "2026-08-22T10:01:19Z"
+    "contentHash": "sha256:6e6df9ce819b808baf7e7e5ee5e4f3a3282f6795643348b6a1862d20237fa89a",
+    "contentChangedAt": "2026-12-22T12:08:23Z"
   },
   "/install/unoconv/": {
     "contentHash": "sha256:274c1ddd88ba3d4ce3383af39a231c9893be9d6ba159a6b6fa7472529e3ed1ba",
@@ -17244,8 +17256,8 @@
     "contentChangedAt": "2026-11-27T14:53:48Z"
   },
   "/mod/gtb/cookbook-1/": {
-    "contentHash": "sha256:4f611bf6ec5071f35cfdcf796b7155d2389d6f86e5e297e52dad9d756ca79c49",
-    "contentChangedAt": "2026-05-26T11:51:19Z"
+    "contentHash": "sha256:fa6371876cea06bf2e992c3d588b79c2150130ca17e9da49cbb70c789ed00444",
+    "contentChangedAt": "2026-12-22T12:08:23Z"
   },
   "/mod/gtb/ddgo/": {
     "contentHash": "sha256:81b8cb06ab484a26ab6f736163769ee5e5f52c1f0f4a16ee4ca7411c5fc79da7",
