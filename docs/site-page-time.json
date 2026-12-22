@@ -68,8 +68,8 @@
     "contentChangedAt": "2026-10-31T10:51:50Z"
   },
   "/blog/": {
-    "contentHash": "sha256:3509355f7bd726cf3ba9ec772bc5bd8925a2b2746c69f27b261ec302bc1d1938",
-    "contentChangedAt": "2026-12-20T01:54:55Z"
+    "contentHash": "sha256:654e1385d3ee17a7d20b2ae3d3e74c82afdd47735c3e0861d6b91e0a2258c0ba",
+    "contentChangedAt": "2026-12-22T03:56:11Z"
   },
   "/blog/240503/": {
     "contentHash": "sha256:38a8a2d4d0f759edd7d89864ab90b4f4d06d323699a14e5488caf8b3fd6d404c",
@@ -3446,6 +3446,18 @@
   "/blog/261218-bug-bounty-economics/": {
     "contentHash": "sha256:a6dcc856a897dedde3143e9f4bd6348975adee61387b4feb6642d8249276e819",
     "contentChangedAt": "2026-12-20T01:54:55Z"
+  },
+  "/blog/261221-anna-archive/": {
+    "contentHash": "sha256:6b853d98f5c849f4a30520087cb423671d64fd0d40e4b42b1692abdce6ed3283",
+    "contentChangedAt": "2026-12-22T03:56:11Z"
+  },
+  "/blog/261221-anthropic-rattle/": {
+    "contentHash": "sha256:9b4fb39cb112e28d4bf65a9419c98d97f044829b7749f82a4dfd7bfe47be3a5d",
+    "contentChangedAt": "2026-12-22T03:56:11Z"
+  },
+  "/blog/261221-junior-dev-path-blocked/": {
+    "contentHash": "sha256:b42990f9768e14363fbb5ca0148f3bd6f987f291db9ac2ec4e19c9f4dcd3e2f0",
+    "contentChangedAt": "2026-12-22T03:56:11Z"
   },
   "/contact/": {
     "contentHash": "sha256:01badff0ed2a5b13744a644f14bba55e414b9d16e983d71b663bf05253b87d1c",
