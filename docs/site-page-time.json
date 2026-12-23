@@ -4080,8 +4080,8 @@
     "contentChangedAt": "2026-12-19T02:05:57Z"
   },
   "/install/aichat/": {
-    "contentHash": "sha256:95cde40b7e6b34f5cf2bdda4a4ffd11d867e13aaf408808b8b54efd9fdd9407b",
-    "contentChangedAt": "2026-12-19T02:05:57Z"
+    "contentHash": "sha256:91e5a2b445d6db63ae87f287184c62979e440752f76016093b1618ee97911969",
+    "contentChangedAt": "2026-12-23T03:20:09Z"
   },
   "/install/aicommit2/": {
     "contentHash": "sha256:cf597bdf440accbaab8fef77d83d9dbce130a4a271828d427df5495f310d9f30",
@@ -5920,8 +5920,8 @@
     "contentChangedAt": "2026-12-18T02:15:37Z"
   },
   "/install/diagon/": {
-    "contentHash": "sha256:ae4874a6dadb0111acf31b6ba5cec8b6100fe223a60a472af12c855f8aca6c2c",
-    "contentChangedAt": "2026-12-19T02:05:57Z"
+    "contentHash": "sha256:60bbaa58dc9c9ea6db1c2784f2b327a8dfd579bf668644ecb8ed38af371ad22b",
+    "contentChangedAt": "2026-12-23T03:20:09Z"
   },
   "/install/didyoumean/": {
     "contentHash": "sha256:8ca70edb9428704747ffe39b175dc75afaba9a76c3e37f717e2b8a370971bdb9",
@@ -7932,8 +7932,8 @@
     "contentChangedAt": "2026-12-12T02:19:13Z"
   },
   "/install/hyperframes/": {
-    "contentHash": "sha256:abc1030e4395af8e231da69df964e0981b43908a87374305216794a0260c2994",
-    "contentChangedAt": "2026-12-19T02:05:57Z"
+    "contentHash": "sha256:78e44cec2bc7eebe705b172d34f30c7abad70c7c94d884adaba6dd9a36e15401",
+    "contentChangedAt": "2026-12-23T03:20:09Z"
   },
   "/install/hzfind/": {
     "contentHash": "sha256:a7593a7867dace9a3a9f26f5194a5db614e0ac4341837bcb9347a078a2dc243f",
@@ -8184,8 +8184,8 @@
     "contentChangedAt": "2026-12-19T02:05:57Z"
   },
   "/install/jenv/": {
-    "contentHash": "sha256:8cb4d36020cee772ac4d01a97c69ecfb9c80babaa8b3cc970806a0b09c70b654",
-    "contentChangedAt": "2026-12-19T02:05:57Z"
+    "contentHash": "sha256:474a7ba3daf7619ac7024f3678d5bfaf44a219634ae496cdbac521d0ff509ac1",
+    "contentChangedAt": "2026-12-23T03:20:09Z"
   },
   "/install/jetbrainsmono-nerd-font/": {
     "contentHash": "sha256:37238014dcc33858cabb3963b9fea7c3a814b20deb86666d337adad8b9ea1813",
@@ -9388,8 +9388,8 @@
     "contentChangedAt": "2026-12-19T02:05:57Z"
   },
   "/install/mcp-cli/": {
-    "contentHash": "sha256:72e000802558ba2a9b12948470db79387d065b09c0a0425df0db32f3a9a67a1c",
-    "contentChangedAt": "2026-12-19T02:05:57Z"
+    "contentHash": "sha256:e7acfec89a39fd358e916b1e406e73fda06a70a66f0ac04d51b63c2f431a7ba7",
+    "contentChangedAt": "2026-12-23T03:20:09Z"
   },
   "/install/mcp-client-cli/": {
     "contentHash": "sha256:34b2207e75f82591bf6efcef72b945380b6c6553ff3c657648fbcb1c5693bb19",
@@ -12788,8 +12788,8 @@
     "contentChangedAt": "2026-12-14T20:17:57Z"
   },
   "/install/trzsz/": {
-    "contentHash": "sha256:13a575f1b4c3f680997006f32ba84203b7c6f913ea49bdc57bffea8b92d71311",
-    "contentChangedAt": "2026-12-19T02:05:57Z"
+    "contentHash": "sha256:6237b0f5142510a257b4ccdb5dedd61ab39bacdeeaca652341c9d24572805bdc",
+    "contentChangedAt": "2026-12-23T03:20:09Z"
   },
   "/install/ts-node/": {
     "contentHash": "sha256:19b2e4b01011837db2b77386401f2fa41021847f79c9023d1b92997246927e41",
