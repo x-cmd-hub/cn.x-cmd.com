@@ -1,7 +1,7 @@
 {
   "/": {
-    "contentHash": "sha256:8dfd58c94ae44aab4d9da8a0125504ddc7a151edc6e0e3715314301b0a680d8d",
-    "contentChangedAt": "2026-12-10T11:19:10Z"
+    "contentHash": "sha256:f6aa5d040d9a322a80e026082170b7fae1c91e2679b4007986a3507a45fb03f7",
+    "contentChangedAt": "2026-12-23T07:54:07Z"
   },
   "/about-zhongshan/": {
     "contentHash": "sha256:71bf977774cbd10bbaeb12d7dc291cc22c95da74f130c9c97b37cdbfbd3ba63b",
@@ -36,8 +36,8 @@
     "contentChangedAt": "2026-10-16T13:28:03.946Z"
   },
   "/ai/": {
-    "contentHash": "sha256:b0741ade8e0888e3b2a6b8067c5d2f6cb7ee0c6ba4c17a89d439a0a12dba12e2",
-    "contentChangedAt": "2026-10-23T14:32:59Z"
+    "contentHash": "sha256:7dfa4c067b878febbb25b1779d742c6655d3c3a8246e2e6a60072fcd3dcb3f24",
+    "contentChangedAt": "2026-12-23T07:54:07Z"
   },
   "/ai/awesome-skills/": {
     "contentHash": "sha256:2b0e362017a7b40a4d7f49aabf5bdd5f0a01e906c556070c0e51190a377be1c8",
@@ -54,6 +54,22 @@
   "/ai/skill-for-vibe-agent/": {
     "contentHash": "sha256:ed7049a4333184cb648410a0300af98d80c13a66f84d0d89388be9251100aa68",
     "contentChangedAt": "2026-05-26T10:14:22Z"
+  },
+  "/apk/": {
+    "contentHash": "sha256:60516f571b222c424197e5bc896c5e6e743f762c25a92ca0a979bf3819fcfe4b",
+    "contentChangedAt": "2026-12-23T07:54:07Z"
+  },
+  "/apk/packaging/": {
+    "contentHash": "sha256:a601b7a30207c5379a7ff2fbfd200a115d9fecea4201e89e8e803d4613fcf957",
+    "contentChangedAt": "2026-12-23T07:54:07Z"
+  },
+  "/apk/security/": {
+    "contentHash": "sha256:7bea465bd01ad8ab76452de22b8cd7d81e8c87a367e839aa364174ac26432a4b",
+    "contentChangedAt": "2026-12-23T07:54:07Z"
+  },
+  "/apk/stats/": {
+    "contentHash": "sha256:469f7b395005eab037639391f048f9f46343d0e0e289cb933b439c233fca2b22",
+    "contentChangedAt": "2026-12-23T07:54:07Z"
   },
   "/asn/": {
     "contentHash": "sha256:d9c4935fb3165f46098bc8ed1e8278c08dc8c41295f0a663d6c3d4e118fe24b5",
@@ -3460,16 +3476,16 @@
     "contentChangedAt": "2026-12-22T03:56:11Z"
   },
   "/blog/261222-agent-skill-supply-chain/": {
-    "contentHash": "sha256:fe136cc324b2da3e6fed4e8f76f5f52f2e163ef3dfc752096f2cada010d6c4dc",
-    "contentChangedAt": "2026-12-22T12:08:23Z"
+    "contentHash": "sha256:22f711aec97a6dac81af97ab30c1f01945b3330ab4f269ed6abf27b4ee8bdf5d",
+    "contentChangedAt": "2026-12-23T07:54:07Z"
   },
   "/blog/261222-mitnc-license-backlash/": {
     "contentHash": "sha256:2f2b454120b6c04fe5658ee187b25ef8218d4674d0de9edad416a945834282a8",
     "contentChangedAt": "2026-12-22T12:08:23Z"
   },
   "/blog/261222-tech-predictions-2027/": {
-    "contentHash": "sha256:b5d891d186bca00cbf5b0642decf0e1532b3d8b113195ccd92e4fcdfc2ba0d06",
-    "contentChangedAt": "2026-12-22T12:08:23Z"
+    "contentHash": "sha256:f9ad72f7dac7c3fc26ec3d68fb27dae1d6e028c13da57553dd34db1ff440d2eb",
+    "contentChangedAt": "2026-12-23T07:54:07Z"
   },
   "/contact/": {
     "contentHash": "sha256:01badff0ed2a5b13744a644f14bba55e414b9d16e983d71b663bf05253b87d1c",
@@ -13916,8 +13932,8 @@
     "contentChangedAt": "2026-03-11T10:44:43Z"
   },
   "/mcp/medidata/": {
-    "contentHash": "sha256:4cb2cb0c1987d77b7f1f693859b932c9e770e04c5bef0d7d8fa0541c6042ca53",
-    "contentChangedAt": "2026-03-11T10:44:43Z"
+    "contentHash": "sha256:9f8fd9a0d941ae35a9fa65fa35dc0d398c573bb67991140b0295ecf4187c2f7d",
+    "contentChangedAt": "2026-12-23T07:54:07Z"
   },
   "/mcp/melon/": {
     "contentHash": "sha256:ac9e42ffff4c345b1e38887e449d910ad2a50c474702d75b58ab3f4a8e935853",
@@ -14080,8 +14096,8 @@
     "contentChangedAt": "2026-03-11T10:44:43Z"
   },
   "/mod/": {
-    "contentHash": "sha256:271ce58b41095752f951e186ec46544df790597e923cded4423dbfab8eab3f2b",
-    "contentChangedAt": "2026-11-03T10:37:20Z"
+    "contentHash": "sha256:a32dcef6f93eb04aff393fba4f33f71f31c2a1b560577459bf53234c0dc96b36",
+    "contentChangedAt": "2026-12-23T07:54:07Z"
   },
   "/mod/abox/": {
     "contentHash": "sha256:bfee4271c69ca089a6266c4b4444cf586e3dc6c758fe17880fa59398cb766561",
@@ -14188,8 +14204,8 @@
     "contentChangedAt": "2026-10-26T14:57:58Z"
   },
   "/mod/agent/": {
-    "contentHash": "sha256:868acb86b22e9397b0d0591ef0bac89c3ac5efcfbf0ddfe7928972a24ac902b7",
-    "contentChangedAt": "2026-11-27T14:53:48Z"
+    "contentHash": "sha256:228f4843ed6a526b7b4269250a423ebb9e346000a52b4b536b302295f23b3b26",
+    "contentChangedAt": "2026-12-23T07:54:07Z"
   },
   "/mod/agent/--cfg/": {
     "contentHash": "sha256:e4cd686ac82f7ee7b03cf09889b685324c08afcf17ca37ba37f0af411200c6fb",
@@ -14368,8 +14384,8 @@
     "contentChangedAt": "2026-10-31T10:51:50Z"
   },
   "/mod/asdf/": {
-    "contentHash": "sha256:2b5a25567b9acee490aa34ed7434bd199215d337e989f7ebfa1ca2f49c7e526c",
-    "contentChangedAt": "2026-11-27T14:53:48Z"
+    "contentHash": "sha256:2d37c04df9459288d4b0725959530c07362061361317e51c2214f39a01f8824f",
+    "contentChangedAt": "2026-12-23T07:54:07Z"
   },
   "/mod/asdf/--/": {
     "contentHash": "sha256:2a65d9d60d71907359a75f681d3203e9e5e5cda7a349afcd1947c984b06dc7bb",
@@ -14788,8 +14804,8 @@
     "contentChangedAt": "2026-10-31T10:51:50Z"
   },
   "/mod/cb/repo/": {
-    "contentHash": "sha256:08547eb70d3dab6681136d5b87cd32ed8685a1a387a8950eef7457be6e2e92f1",
-    "contentChangedAt": "2026-10-31T10:51:50Z"
+    "contentHash": "sha256:b9b055668f2f3e19330afb0a6056fc7fa668fbd67d68424101dd73c27df63caa",
+    "contentChangedAt": "2026-12-23T07:54:07Z"
   },
   "/mod/cb/team/": {
     "contentHash": "sha256:0b3a2a827e539eccaddcf7beb3de00203bfe37d538688e2e72259c8ee3c31f1c",
@@ -15984,8 +16000,8 @@
     "contentChangedAt": "2026-11-27T14:53:48Z"
   },
   "/mod/docker/alpine/": {
-    "contentHash": "sha256:397a9786ec347e560c62a447ec897033f91f12b0ea979b900ebad0c7fdc42483",
-    "contentChangedAt": "2026-10-31T10:51:50Z"
+    "contentHash": "sha256:8db7276f55bfabd1499f964edbc08351ac389b5a01100c3ff0886702c2322170",
+    "contentChangedAt": "2026-12-23T07:54:07Z"
   },
   "/mod/docker/cfg/": {
     "contentHash": "sha256:6aa216d04ec9fa4bc5ef0648739f6ccfb82062e58b2cacd5b0beb158d6e1aff4",
@@ -16480,8 +16496,8 @@
     "contentChangedAt": "2026-10-31T10:51:50Z"
   },
   "/mod/fjo/repo/": {
-    "contentHash": "sha256:967d6f13ea40052fd69c586396f5dbad3aedef9ebfa8c8bdb4ba97deb62d4440",
-    "contentChangedAt": "2026-10-31T10:51:50Z"
+    "contentHash": "sha256:71bfbe3cb918084c184074ac3d4d721ef592503439aa08febbedb149e925fc52",
+    "contentChangedAt": "2026-12-23T07:54:07Z"
   },
   "/mod/fjo/team/": {
     "contentHash": "sha256:13bac666f25b334517ed48b7ca2007421d9f392aec762ce379762403d7bf0cf1",
@@ -16792,8 +16808,8 @@
     "contentChangedAt": "2026-11-23T13:00:47Z"
   },
   "/mod/gh/repo-release/": {
-    "contentHash": "sha256:4318bdf57b7b528bb54a5439c940809da0b0e6947445aad4c65f961b9bf43386",
-    "contentChangedAt": "2026-11-23T13:00:47Z"
+    "contentHash": "sha256:835b2803e93b1c00d4b1a5f30cb6bf46d140847ea3c1d63b4e14368d96a072dc",
+    "contentChangedAt": "2026-12-23T07:54:07Z"
   },
   "/mod/gh/repo-tag/": {
     "contentHash": "sha256:603adfe5ea6ab6432e5649d2f219dc324b8c8002458b18fe12f0003ba786dc96",
@@ -17904,8 +17920,8 @@
     "contentChangedAt": "2026-10-26T14:57:58Z"
   },
   "/mod/jina/reranker/": {
-    "contentHash": "sha256:fe69252de7e0c080e355a1645475454d5061ea28eeaacb31a60d055378cdc356",
-    "contentChangedAt": "2026-10-26T14:57:58Z"
+    "contentHash": "sha256:af08d9f5df35a576ac8786fd08d1363e20dabe26c2a842cb6731737fc245d00b",
+    "contentChangedAt": "2026-12-23T07:54:07Z"
   },
   "/mod/jina/search/": {
     "contentHash": "sha256:f93a62f16e6d605f2a8d159e8fced86b4bbd6857cd4e6b01fefc520450f690f6",
@@ -18560,8 +18576,8 @@
     "contentChangedAt": "2026-10-26T14:57:58Z"
   },
   "/mod/mistral/": {
-    "contentHash": "sha256:cd37fbb7cc8636da6de3b6b8008bb45ff614b7f69a3dbf2e8f1d0d32c202116c",
-    "contentChangedAt": "2026-10-26T14:57:58Z"
+    "contentHash": "sha256:2ff4bce0444c8bc143b983c31c0f6f292be6936bd518a0a43358c0d5520b6092",
+    "contentChangedAt": "2026-12-23T07:54:07Z"
   },
   "/mod/mistral/--cfg/": {
     "contentHash": "sha256:675da5d10e6b5e3f14a1297902ee807d93cee6e76014f7ae97f1bfee535c32e0",
@@ -18576,8 +18592,8 @@
     "contentChangedAt": "2026-10-31T10:51:50Z"
   },
   "/mod/mistral/init/": {
-    "contentHash": "sha256:f22cbe1bb9f7eab538f0380416b5c4f6e61a1c95c78c31fca847714c6adaa0a7",
-    "contentChangedAt": "2026-10-26T14:57:58Z"
+    "contentHash": "sha256:c3d30cf88a88ce9dd9a737911da8de7274fd7a39d77c449d46db60c0cc5053a6",
+    "contentChangedAt": "2026-12-23T07:54:07Z"
   },
   "/mod/mistral/model/": {
     "contentHash": "sha256:1813f5448453bdc4a2e1ed88de4ebcbc1473f2097f180c35d2a9e2542837e958",
@@ -20500,8 +20516,8 @@
     "contentChangedAt": "2026-10-31T10:51:50Z"
   },
   "/mod/tea/repo/": {
-    "contentHash": "sha256:ec417dfa4d986abd1d089181666ab12bcc245c6c410a67c8c0bbc30d2d271099",
-    "contentChangedAt": "2026-10-31T10:51:50Z"
+    "contentHash": "sha256:51f8fa5c0486ad9b44d491400ae9ff3bd003e63ddab2b0a85eb9752050649a4c",
+    "contentChangedAt": "2026-12-23T07:54:07Z"
   },
   "/mod/tea/team/": {
     "contentHash": "sha256:d437a6f413e29fc509760e7a1f4562ab1ac1a71d9ce850266858cf123443f80f",
@@ -20960,8 +20976,8 @@
     "contentChangedAt": "2026-10-26T14:57:58Z"
   },
   "/mod/uuid/parsev7/": {
-    "contentHash": "sha256:c233df008f912892977081a6e0d9295e61badc7517c336140996fb75f22cf043",
-    "contentChangedAt": "2026-10-26T14:57:58Z"
+    "contentHash": "sha256:3552e5351aa8b8e8bd21b80c5940b73f430bb26c88d9987a9edee17a4e3a1e2c",
+    "contentChangedAt": "2026-12-23T07:54:07Z"
   },
   "/mod/uuid/pv4/": {
     "contentHash": "sha256:dfa548f62dda39d7b4cf3b5aae7db710f62598add240386fec94a5ceb6c58a7c",
@@ -22244,8 +22260,8 @@
     "contentChangedAt": "2026-12-11T12:03:18Z"
   },
   "/pkg/gh/1min/": {
-    "contentHash": "sha256:e8260b120de33fc059676da118c6b588962abdeaa3eee528bb31f4116894e385",
-    "contentChangedAt": "2026-12-21T09:11:56Z"
+    "contentHash": "sha256:b68480c7f7ae1babe9cee7a3a2230b90f945be24a12f740b258beb4748baf35d",
+    "contentChangedAt": "2026-12-23T07:54:07Z"
   },
   "/pkg/gifski/": {
     "contentHash": "sha256:07578d34e0a775babfddc9927c89e2d06df8068fcaf89459430fc3dec3d30a70",
@@ -23072,8 +23088,8 @@
     "contentChangedAt": "2026-12-09T14:36:22Z"
   },
   "/pkg/nmap/1min/": {
-    "contentHash": "sha256:4539e96fa9d2fcfaf993c69eba70a406b9fe43537da2e41630a860cb19fe4c22",
-    "contentChangedAt": "2026-12-21T09:11:56Z"
+    "contentHash": "sha256:0f42b71499cfb1c3ccbfcc781a549e2676e015b25158eb70ea174c0d40263914",
+    "contentChangedAt": "2026-12-23T07:54:07Z"
   },
   "/pkg/node/": {
     "contentHash": "sha256:fff92b82b1d1aabc679dadef60d13c3e90eee139b69f31c39cba844bbb61c210",
@@ -23560,8 +23576,8 @@
     "contentChangedAt": "2026-12-14T20:17:57Z"
   },
   "/pkg/sqlite3/1min/": {
-    "contentHash": "sha256:354064d1117d05c1f87939741b9f88e3ded8d918dd8822a5c95302c9594e9529",
-    "contentChangedAt": "2026-12-21T09:11:56Z"
+    "contentHash": "sha256:ac2926c78c08a4ee525e4ec53627a6c120d836af9cfe76a037d404e14446bdfb",
+    "contentChangedAt": "2026-12-23T07:54:07Z"
   },
   "/pkg/ssh-audit/": {
     "contentHash": "sha256:e5f375fc37221b3b554aaec9ba4b2944a1913fcac7e264d086bcd42939a7fbf9",
@@ -24332,8 +24348,8 @@
     "contentChangedAt": "2026-03-11T10:44:43Z"
   },
   "/skill/affaanmustafa/nutrient-document-processing/": {
-    "contentHash": "sha256:2642c60b696178d46c3b9f77f3f740440a5870e6a5e5dddc7253a78fa947bdad",
-    "contentChangedAt": "2026-03-11T10:44:43Z"
+    "contentHash": "sha256:09deafd46d680a602aae83015e09717a94c95de3a26cb0df83d7f0ff590ca94a",
+    "contentChangedAt": "2026-12-23T07:54:07Z"
   },
   "/skill/affaanmustafa/plankton-code-quality/": {
     "contentHash": "sha256:0e6f6d14df57a57d09aaed8d42a58561f2c59c4c55dd34ab77b291726e07bc46",
@@ -24576,8 +24592,8 @@
     "contentChangedAt": "2026-03-11T10:44:43Z"
   },
   "/skill/k-dense-ai/denario/": {
-    "contentHash": "sha256:231fefc40a480076e3da5cbb4f592fa24017b175511fce337b5828fafc27b0d3",
-    "contentChangedAt": "2026-03-11T10:44:43Z"
+    "contentHash": "sha256:405ca962ad004fa27041ee5694a1dd498bf365f0eff5ce24f0ce9cf7afe80676",
+    "contentChangedAt": "2026-12-23T07:54:07Z"
   },
   "/skill/k-dense-ai/diffdock/": {
     "contentHash": "sha256:fc3fc8e17e6245eac4de3e5fdf1ac3fa4588512ac5699cf7d30ee5cb97447b73",
@@ -24652,16 +24668,16 @@
     "contentChangedAt": "2026-03-11T10:44:43Z"
   },
   "/skill/k-dense-ai/histolab/": {
-    "contentHash": "sha256:b6df75827ba07d8ed712d3ce65231e560eec2dfa4dea5eae4c1b4a6d80a2a858",
-    "contentChangedAt": "2026-03-11T10:44:43Z"
+    "contentHash": "sha256:9c80cab0d5ca22b8346001e03373c71cd8d8504821b0ebe1685b07916276b397",
+    "contentChangedAt": "2026-12-23T07:54:07Z"
   },
   "/skill/k-dense-ai/hmdb-database/": {
     "contentHash": "sha256:c945a7e8dcfce127f8628742dabf82224f8c91d86662f18d1e6215cf10ed55b8",
     "contentChangedAt": "2026-03-11T10:44:43Z"
   },
   "/skill/k-dense-ai/hypogenic/": {
-    "contentHash": "sha256:095cf6c5e7e154259dc58e4f3868ba911446af10b4a4b46143a82cd0481d6a29",
-    "contentChangedAt": "2026-03-11T10:44:43Z"
+    "contentHash": "sha256:ed93d1f60da586a70942d8b3af72d110e346456e253a5339b4afc84c97292e3d",
+    "contentChangedAt": "2026-12-23T07:54:07Z"
   },
   "/skill/k-dense-ai/hypothesis-generation/": {
     "contentHash": "sha256:bcf12692b989c8f7737b9ebd8156b80386fed49d5a68e7705a1c1e86fd57f2f2",
@@ -24752,8 +24768,8 @@
     "contentChangedAt": "2026-03-11T10:44:43Z"
   },
   "/skill/k-dense-ai/peer-review/": {
-    "contentHash": "sha256:42796dee3e66ef3fd8b1f4490c9de7d0bbc16fc976176dde1fe251c48f5c9991",
-    "contentChangedAt": "2026-03-11T10:44:43Z"
+    "contentHash": "sha256:6d27bbf5ff7cce4cd58fdec21a250fe87471cc0b6f26c490103b850d7e9deb1e",
+    "contentChangedAt": "2026-12-23T07:54:07Z"
   },
   "/skill/k-dense-ai/perplexity-search/": {
     "contentHash": "sha256:51f4ca96d78232cdbb9d550f09770c7bf600334505db705b1607da607d6abe3d",
@@ -24796,8 +24812,8 @@
     "contentChangedAt": "2026-03-11T10:44:43Z"
   },
   "/skill/k-dense-ai/pymatgen/": {
-    "contentHash": "sha256:586bccb53f7cc1661ccc72a375286a65abe5a8f32250c1477cf1ecc2c8cb72b8",
-    "contentChangedAt": "2026-03-11T10:44:43Z"
+    "contentHash": "sha256:99594df4de7477cd043687e33690d9c0d3a662aaeba7be5fd3673b85f6fbcbc6",
+    "contentChangedAt": "2026-12-23T07:54:07Z"
   },
   "/skill/k-dense-ai/pymc/": {
     "contentHash": "sha256:547f4827a04fa3e48989638b6feef339e95b227dd8f7f62a17de37555a7b0ec3",
@@ -24824,16 +24840,16 @@
     "contentChangedAt": "2026-03-11T10:44:43Z"
   },
   "/skill/k-dense-ai/rdkit/": {
-    "contentHash": "sha256:da980897ff0b8e4fb7568a819963b273939ca9fb68e566e08aa71b7711cddc81",
-    "contentChangedAt": "2026-03-11T10:44:43Z"
+    "contentHash": "sha256:801930a76fb80468b82f2c61306a8c1f8ea3816748607e5a4f2137c4d7bbab29",
+    "contentChangedAt": "2026-12-23T07:54:07Z"
   },
   "/skill/k-dense-ai/reactome-database/reactome-database/": {
     "contentHash": "sha256:3fe6f894f32e9a71cacb2231c5b546c487e4f1fb9e6cf59ce4e1d52d557d1573",
     "contentChangedAt": "2026-03-11T10:44:43Z"
   },
   "/skill/k-dense-ai/reportlab/": {
-    "contentHash": "sha256:a1c6c974442b5f5eb0e13d4402566fb15ea82c33f2cb2da7b1daa92e1593e0e0",
-    "contentChangedAt": "2026-03-11T10:44:43Z"
+    "contentHash": "sha256:24b046ecc01fe027c0ac6ee9a0cb304a21af9fa1a429566299dae78889a72773",
+    "contentChangedAt": "2026-12-23T07:54:07Z"
   },
   "/skill/k-dense-ai/scanpy/": {
     "contentHash": "sha256:fbdc6d80f80f5ce925615ef79c329beee38aaa62f460bcd328eff6aebb61d473",
@@ -24936,8 +24952,8 @@
     "contentChangedAt": "2026-03-11T10:44:43Z"
   },
   "/skill/k-dense-ai/uspto-database/": {
-    "contentHash": "sha256:e410934af4bb84aab7386e3f5882dc8a2892b3663a0a9f082cf678f476f1d43d",
-    "contentChangedAt": "2026-03-11T10:44:43Z"
+    "contentHash": "sha256:4d97db2f6433ee8cb41a1c5eb653919a63e025ac681d5e4ee129987fd65320f3",
+    "contentChangedAt": "2026-12-23T07:54:07Z"
   },
   "/skill/k-dense-ai/vaex/": {
     "contentHash": "sha256:f45cce132064d30c5435c57b648768d856bd0d52e9093a5b21b624d9588b6833",
@@ -24968,8 +24984,8 @@
     "contentChangedAt": "2026-03-27T09:55:00Z"
   },
   "/skill/minimax/gif-sticker-maker/": {
-    "contentHash": "sha256:25aa204e84dfb0ef6e7efb6e66f691a6e05eb952ad4135fcfea28714418d5ee7",
-    "contentChangedAt": "2026-03-27T09:55:00Z"
+    "contentHash": "sha256:e2b515627331192d3d4ec6b56e6d10ba4aefeac8072e13b29e118d8a369a5763",
+    "contentChangedAt": "2026-12-23T07:54:07Z"
   },
   "/skill/minimax/ios-application-dev/": {
     "contentHash": "sha256:eff0097cf5e9d5ba6f8865ec8561b5747dbe59f9c8bf32df0070489f8ce4e79b",
@@ -25040,8 +25056,8 @@
     "contentChangedAt": "2026-03-11T10:44:43Z"
   },
   "/skill/openai/.curated/gh-fix-ci/": {
-    "contentHash": "sha256:f6f2d45d92a0f6e314cddd288ff74408f8b2df8c18c89c3dc6c20e895afc76e4",
-    "contentChangedAt": "2026-03-11T10:44:43Z"
+    "contentHash": "sha256:4b9c86fdddb71daf79d17b3a36780d3a7985a7d0377ed5ac43a452c501ccca44",
+    "contentChangedAt": "2026-12-23T07:54:07Z"
   },
   "/skill/openai/.curated/imagegen/": {
     "contentHash": "sha256:056fa4c2e64705691283f0a744b4389930e1e4cf071bd0f381b749867e60722c",
@@ -25112,8 +25128,8 @@
     "contentChangedAt": "2026-03-11T10:44:43Z"
   },
   "/skill/openai/.curated/sora/": {
-    "contentHash": "sha256:82f020b823e09d967f0c723649912bd7bdbcd72ce1b73f03b01b0ac8d591d77f",
-    "contentChangedAt": "2026-03-11T10:44:43Z"
+    "contentHash": "sha256:134e2fc8e2b989169f8a1e68e1857c2ebe4db2a9f56d5080faefd7bc9150d0f8",
+    "contentChangedAt": "2026-12-23T07:54:07Z"
   },
   "/skill/openai/.curated/speech/": {
     "contentHash": "sha256:66480aabd0373813f5eff8943df4db9db7b82c469a6801a4649909b88f7dcc34",

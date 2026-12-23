@@ -14,7 +14,7 @@ url: /mod/docker/alpine.md
 
 未来计划:
 - 适配 podman 等容器运行时。
-- 以合适的方式集成 x-cmd, pixi, adsf, pkgx 等工具，扩展功能。
+- 以合适的方式集成 x-cmd, pixi, asdf, pkgx 等工具，扩展功能。
 :::
 
 ::: tip

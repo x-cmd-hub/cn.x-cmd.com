@@ -46,7 +46,7 @@ x jina reranker generate  --yml -f ./a -f ./b how are you
 x jina reranker model ls
 ```
 
-设置向量模型为 jina-reranker-v1-base-en
+设置重排模型为 jina-reranker-v1-base-en
 
 ```sh
 x jina reranker model set jina-reranker-v1-base-en

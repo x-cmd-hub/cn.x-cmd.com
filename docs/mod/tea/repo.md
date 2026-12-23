@@ -1004,16 +1004,16 @@ x tea repo release latest
 
 - **例子**:
 
-罗列 &lt;owner/repo&gt; 仓库中 &lt;releaese_id&gt; 发行版本中的所有附件资源
+罗列 &lt;owner/repo&gt; 仓库中 &lt;release_id&gt; 发行版本中的所有附件资源
 
 ```sh
-x tea repo release attachment ls --repo <owner/repo> --release_id <releaese_id>
+x tea repo release attachment ls --repo <owner/repo> --release_id <release_id>
 ```
 
-上传 &lt;file_path&gt; 文件作为 &lt;owner/repo&gt; 仓库中 &lt;releaese_id&gt; 发行版本的附件资源
+上传 &lt;file_path&gt; 文件作为 &lt;owner/repo&gt; 仓库中 &lt;release_id&gt; 发行版本的附件资源
 
 ```sh
-x tea repo release attachment upload --repo <owner/repo> --release_id <releaese_id> <file_path>
+x tea repo release attachment upload --repo <owner/repo> --release_id <release_id> <file_path>
 ```
 
 - **子命令**:

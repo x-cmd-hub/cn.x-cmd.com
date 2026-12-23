@@ -59,7 +59,7 @@ url: /ai.md
 - [investor-outreach](/skill/affaanmustafa/investor-outreach): 起草冷邮件、温暖介绍简介、后续邮件、更新邮件和投资者沟通，用于融资。
 - [liquid-glass-design](/skill/affaanmustafa/liquid-glass-design): iOS 26 Liquid Glass 设计系统——具有模糊、反射和交互式变形的动态玻璃材质，用于 SwiftUI、UIKit 和 WidgetKit。
 - [market-research](/skill/affaanmustafa/market-research): 进行市场研究、竞争分析、投资者尽职调查和行业情报，并提供来源归属和面向决策的摘要。
-- [nutrient-document-processing](/skill/affaanmustafa/nutrient-document-processing): 使用 Nutrient DWS API 处理、转换、OCR、提取、编辑、签名和填写文档。
+- [nutrient-document-processing](/skill/affaanmustafa/nutrient-document-processing): 使用 Nutrient DWS API 处理、转换、OCR、提取、涂黑、签名和填写文档。
 - [plankton-code-quality](/skill/affaanmustafa/plankton-code-quality): 使用 Plankton 在写入时强制执行代码质量——通过钩子在每次文件编辑时自动格式化、linting 和 Claude 驱动的修复。
 - [python-patterns](/skill/affaanmustafa/python-patterns): Pythonic 习惯用法、PEP 8 标准、类型提示和构建健壮、高效、可维护 Python 应用程序的最佳实践。
 - [python-testing](/skill/affaanmustafa/python-testing): 使用 pytest 的 Python 测试策略、TDD 方法论、fixtures、模拟、参数化和覆盖率要求。
@@ -95,7 +95,7 @@ url: /ai.md
 ### K-Dense-AI
 
 - [metabolomics-workbench-database](/skill/k-dense-ai/metabolomics-workbench-database): 通过 REST API 访问 NIH Metabolomics Workbench（4,200+ 项研究）。查询代谢物、RefMet 命名法、MS/NMR 数据、m/z 搜索、研究元数据，用于代谢组学和生物标志物发现。
-- [uspto-database](/skill/k-dense-ai/uspto-database): 访问 USPTO API 进行专利/商标搜索、审查历史 (PEDS)、转让、引用的现有技术搜索。
+- [uspto-database](/skill/k-dense-ai/uspto-database): 访问 USPTO API 进行专利/商标搜索、审查历史 (PEDS)、转让、引用、审查意见通知书、TSDR，用于知识产权分析和现有技术检索。
 - [kegg-database](/skill/k-dense-ai/kegg-database): 直接 REST API 访问 KEGG（仅供学术使用）。通路分析、基因-通路映射、代谢通路、药物相互作用、ID 转换。对于使用多个数据库的 Python 工作流，建议使用 bioservices。用于直接 HTTP/REST 工作或 KEGG 特定控制。
 - [zinc-database](/skill/k-dense-ai/zinc-database): 访问 ZINC（2.3 亿+ 可购买化合物）。按 ZINC ID/SMILES 搜索、相似性搜索、用于对接的 3D 就绪结构、类似物发现，用于虚拟筛选和药物发现。
 - [alphafold-database](/skill/k-dense-ai/alphafold-database): 访问 AlphaFold 2 亿+ AI 预测蛋白结构。按 UniProt ID 获取结构、下载 PDB/mmCIF 文件、分析置信度指标（pLDDT、PAE），用于药物发现和结构生物学。
@@ -145,12 +145,12 @@ url: /ai.md
 - [seaborn](/skill/k-dense-ai/seaborn): 集成 pandas 的统计可视化。用于快速探索分布、关系和分类比较，具有吸引人的默认设置。最好用于箱线图、小提琴图、配对图、热图。基于 matplotlib 构建。对于交互式图表使用 plotly；对于出版样式使用 scientific-visualization。
 - [deeptools](/skill/k-dense-ai/deeptools): NGS 分析工具包。BAM 到 bigWig 转换、QC（相关性、PCA、指纹）、热图/剖面图（TSS、峰），用于 ChIP-seq、RNA-seq、ATAC-seq 可视化。
 - [medchem](/skill/k-dense-ai/medchem): 药物化学过滤器。应用类药性规则（Lipinski、Veber）、PAINS 过滤器、结构警报、复杂性度量，用于化合物优先级排序和库筛选。
-- [pymatgen](/skill/k-dense-ai/pymatgen): 计算材料科学工具包。晶体结构（CIF、POSCAR）、相图、能带结构、态密度、材料项目集成、格式转换。
+- [pymatgen](/skill/k-dense-ai/pymatgen): 材料科学工具包。晶体结构（CIF、POSCAR）、相图、能带结构、态密度、Materials Project 集成、格式转换，用于计算材料科学。
 - [molfeat](/skill/k-dense-ai/molfeat): 分子特征化（100+ 特征器）。ECFP、MACCS、描述符、预训练模型（ChemBERTa）、SMILES 转特征，用于 QSAR 和分子机器学习。
 - [pydicom](/skill/k-dense-ai/pydicom): 用于处理 DICOM（医学数字成像和通信）文件的 Python 库。读取、写入或修改 DICOM 格式的医学成像数据；从医学图像（CT、MRI、X 射线、超声）提取像素数据；匿名化 DICOM 文件；处理 DICOM 元数据和标签；将 DICOM 图像转换为其他格式；处理压缩 DICOM 数据或处理医学成像数据集时使用。适用于医学图像分析、PACS 系统、放射学工作流和医疗成像应用的任务。
 - [markitdown](/skill/k-dense-ai/markitdown): 将文件和 Office 文档转换为 Markdown。支持 PDF、DOCX、PPTX、XLSX、图片（带 OCR）、音频（带转录）、HTML、CSV、JSON、XML、ZIP、YouTube URL、EPUB 等。
 - [pytdc](/skill/k-dense-ai/pytdc): 治疗数据 Commons。AI 就绪的药物发现数据集（ADME、毒性、DTI）、基准、支架分割、分子预言，用于治疗机器学习和药理学预测。
-- [histolab](/skill/k-dense-ai/histolab): 轻量级 WSI 切片提取和预处理。用于基本切片处理、组织检测、切片提取、H&E 图像的组织化学染色归一化。最适合简单管道、数据集准备、快速基于切片的分析。用于高级空间蛋白质组学、多重成像或深度学习管道，请使用 pathml。
+- [histolab](/skill/k-dense-ai/histolab): 轻量级 WSI 切片提取和预处理。用于基本切片处理、组织检测、切片提取、H&E 图像的染色归一化。最适合简单管道、数据集准备、快速基于切片的分析。用于高级空间蛋白质组学、多重成像或深度学习管道，请使用 pathml。
 - [cobrapy](/skill/k-dense-ai/cobrapy): 基于约束的代谢建模（COBRA）。FBA、FVA、基因敲除、通量采样、SBML 模型，用于系统生物学和代谢工程分析。
 - [biopython](/skill/k-dense-ai/biopython): 全面的分子生物学工具包。用于序列操作、文件解析（FASTA/GenBank/PDB）、系统发育和编程访问 NCBI/PubMed (Bio.Entrez)。最适合批量处理、自定义生物信息学管道、BLAST 自动化。快速查询使用 gget；多服务集成使用 bioservices。
 - [scvi-tools](/skill/k-dense-ai/scvi-tools): 单细胞组学的深度生成模型。当需要概率批次校正（scVI）、迁移学习、带不确定性的差异表达或多模态集成（TOTALVI、MultiVI）时使用。最适合高级建模、批次效应、多模态数据。标准分析管道使用 scanpy。
@@ -175,11 +175,11 @@ url: /ai.md
 - [pysam](/skill/k-dense-ai/pysam): 基因组文件工具包。读/写 SAM/BAM/CRAM 比对、VCF/BCF 变体、FASTA/FASTQ 序列、提取区域、计算覆盖度，用于 NGS 数据处理管道。
 - [matplotlib](/skill/k-dense-ai/matplotlib): 用于完全自定义的低级绘图库。需要对每个绘图元素进行细粒度控制、创建新颖的绘图类型或与特定科学工作流集成时使用。导出为 PNG/PDF/SVG 用于发表。快速统计图使用 seaborn；交互式图表使用 plotly；带有期刊样式的发表就绪多面板图表使用 scientific-visualization。
 - [pytorch-lightning](/skill/k-dense-ai/pytorch-lightning): 深度学习框架（PyTorch Lightning）。将 PyTorch 代码组织成 LightningModules，配置多 GPU/TPU 的 Trainers，实现数据管道、回调、日志（W&B、TensorBoard）、分布式训练（DDP、FSDP、DeepSpeed），用于可扩展神经网络训练。
-- [hypogenic](/skill/k-dense-ai/hypogenic): 表格数据集上自动 LLM 驱动的假设生成和测试。系统探索经验数据中的模式假设时使用（如欺诈检测、内容分析）。结合文献洞察与数据驱动的假设检验。手动假设制定使用 hypothesis-generation；创意构思使用 scientific-brainstorming。
+- [hypogenic](/skill/k-dense-ai/hypogenic): 表格数据集上自动 LLM 驱动的假设生成和测试。系统探索经验数据中的模式假设时使用（如欺骗检测、内容分析）。结合文献洞察与数据驱动的假设检验。手动假设制定使用 hypothesis-generation；创意构思使用 scientific-brainstorming。
 - [torchdrug](/skill/k-dense-ai/torchdrug): 用于分子和蛋白质的 PyTorch 原生图神经网络。构建用于药物发现、蛋白质建模或知识图推理的自定义 GNN 架构时使用。最适合自定义模型开发、蛋白质性质预测、逆合成分析。预训练模型和多样特征器使用 deepchem；基准数据集使用 pytdc。
 - [flowio](/skill/k-dense-ai/flowio): 解析 FCS（流式细胞术标准）文件 v2.0-3.1。将事件提取为 NumPy 数组，读取元数据/通道，转换为 CSV/DataFrame，用于流式细胞术数据预处理。
 - [datacommons-client](/skill/k-dense-ai/datacommons-client): 使用 Data Commons，这是一个提供对来自全球来源的公共统计数据编程访问的平台。处理人口统计数据、经济指标、健康统计、环境数据或通过 Data Commons 提供的任何公共数据集时使用。适用于查询人口统计数据、GDP 数字、失业率、疾病患病率、地理实体解析以及探索统计实体之间的关系。
-- [rdkit](/skill/k-dense-ai/rdkit): 用于细粒度分子控制的化学信息学工具包。SMILES/SDF 解析、描述符（MW、LogP、TPSA）、指纹、子结构搜索、2D/3D 生成、相似性、反应用于具有更简单界面的标准工作流，使用 datamol（RDKit 封装）。高级控制、自定义清理、专业算法直接使用 rdkit。
+- [rdkit](/skill/k-dense-ai/rdkit): 用于细粒度分子控制的化学信息学工具包。SMILES/SDF 解析、描述符（MW、LogP、TPSA）、指纹、子结构搜索、2D/3D 生成、相似性、反应。界面更简单的标准工作流请使用 datamol（RDKit 封装）。高级控制、自定义清理、专业算法直接使用 rdkit。
 - [stable-baselines3](/skill/k-dense-ai/stable-baselines3): 生产就绪的强化学习算法（PPO、SAC、DQN、TD3、DDPG、A2C），具有类似 scikit-learn 的 API。用于标准强化学习实验、快速原型设计和文档完善的算法实现。最适合使用 Gymnasium 环境的单代理强化学习。高性能并行训练、多代理系统或自定义向量化环境改用 pufferlib。
 - [pylabrobot](/skill/k-dense-ai/pylabrobot): 供应商无关的实验室自动化框架。控制多种设备类型（Hamilton、Tecan、Opentrons、读板机、泵）或需要在不同供应商之间统一编程时使用。最适合复杂工作流、多供应商设置、模拟。仅 Opentrons 协议使用官方 API，opentrons-integration 可能更简单。
 - [aeon](/skill/k-dense-ai/aeon): 此技能应用于时间序列机器学习任务，包括分类、回归、聚类、预测、异常检测、分割和相似性搜索。处理时间数据、顺序模式或需要超越标准机器学习方法的专业算法的时间索引观测时使用。特别适合单变量和多变量时间序列分析与 scikit-learn 兼容的 API。
@@ -187,7 +187,7 @@ url: /ai.md
 - [statsmodels](/skill/k-dense-ai/statsmodels): Python 统计模型库。需要特定模型类（OLS、GLM、混合模型、ARIMA）及详细诊断、残差和推断时使用。最适合计量经济学、时间序列、带系数表的严格推断。带 APA 报告的指导性统计检验选择使用 statistical-analysis。
 - [scanpy](/skill/k-dense-ai/scanpy): 标准单细胞 RNA-seq 分析管道。用于质控、归一化、降维（PCA/UMAP/t-SNE）、聚类、差异表达和可视化。最适合使用已建立工作流的探索性 scRNA-seq 分析。深度学习模型使用 scvi-tools；数据格式问题使用 anndata。
 - [astropy](/skill/k-dense-ai/astropy): 全面的 Python 天文学和天体物理学库。处理天文数据时使用，包括天球坐标、物理单位、FITS 文件、宇宙计算、时间系统、表格、世界坐标系统（WCS）和天文数据分析。任务涉及坐标变换、单位转换、FITS 文件操作、宇宙距离计算、时间尺度转换或天文数据处理。
-- [reportlab](/skill/k-dense-ai/reportlab): PDF 生成工具包。创建发票、报告、证书、表格、图表、表格、条形码、二维码、Canvas/Platypus API，用于专业文档自动化。
+- [reportlab](/skill/k-dense-ai/reportlab): PDF 生成工具包。创建发票、报告、证书、表单、图表、表格、条形码、二维码、Canvas/Platypus API，用于专业文档自动化。
 - [pufferlib](/skill/k-dense-ai/pufferlib): 针对速度和规模优化的高性能强化学习框架。需要快速并行训练、矢量化环境、多代理系统或与游戏环境集成（Atari、Procgen、NetHack）时使用。相比标准实现实现 2-10 倍加速。快速原型设计或具有广泛文档的标准算法实现改用 stable-baselines3。
 - [pymoo](/skill/k-dense-ai/pymoo): 多目标优化框架。NSGA-II、NSGA-III、MOEA/D、Pareto 前沿、约束处理、基准（ZDT、DTLZ），用于工程设计和优化问题。
 - [scikit-learn](/skill/k-dense-ai/scikit-learn): Python 机器学习与 scikit-learn。处理监督学习（分类、回归）、无监督学习（聚类、降维）、模型评估、超参数调优、预处理或构建机器学习管道时使用。提供算法、预处理技术、管道和最佳实践的综合参考文档。
@@ -202,12 +202,12 @@ url: /ai.md
 - [scholar-evaluation](/skill/k-dense-ai/scholar-evaluation): 使用 ScholarEval 框架系统评估学术工作，提供涵盖研究质量维度的结构化评估，包括问题表述、方法论、分析和写作，并提供量化评分和可操作反馈。
 - [scientific-visualization](/skill/k-dense-ai/scientific-visualization): 发表就绪图表的元技能。创建需要多面板布局、显著性注释、误差条、盲人安全调色板和特定期刊格式（Nature、Science、Cell）的期刊投稿图表时使用。协调 matplotlib/seaborn/plotly 与发表样式。快速探索直接使用 seaborn 或 plotly。
 - [hypothesis-generation](/skill/k-dense-ai/hypothesis-generation): 从观测进行结构化假设制定。有实验观测或数据并需要制定具有预测的可检验假设、提出机制和设计实验来检验它们时使用。遵循科学方法框架。开放式构思使用 scientific-brainstorming；数据集上自动 LLM 驱动假设检验使用 hypogenic。
-- [peer-review](/skill/k-dense-ai/peer-review): 带清单式评估的结构化手稿/资助评审。编写具有特定标准方法论评估、统计有效性、报告标准合规性（CONSORT/STROBE）和建设性反馈的正式同行评审时使用。最适合实际评审写作、手稿修订。评估主张/证据质量使用 scientific-critical-thinking；量化评分框架使用 scholar-evaluation。
+- [peer-review](/skill/k-dense-ai/peer-review): 带清单式评估的结构化手稿/资助评审。按特定标准（方法论评估、统计有效性、报告标准合规性 CONSORT/STROBE）撰写正式同行评审并给出建设性反馈时使用。最适合实际评审写作、手稿修订。评估主张/证据质量使用 scientific-critical-thinking；量化评分框架使用 scholar-evaluation。
 - [perplexity-search](/skill/k-dense-ai/perplexity-search): 通过 LiteLLM 和 OpenRouter 使用 Perplexity 模型执行具有实时信息的 AI 驱动网络搜索。进行当前信息的网络搜索、查找最近的科学文献、获取带有来源引用的可靠答案或访问超出模型知识截止日期的信息时使用此技能。通过单个 OpenRouter API 密钥提供对多种 Perplexity 模型的访问，包括 Sonar Pro、Sonar Pro Search（高级代理搜索）和 Sonar Reasoning Pro。
 - [geniml](/skill/k-dense-ai/geniml): 此技能应用于机器学习任务的基因组区间数据（BED 文件）。用于训练区域嵌入（Region2Vec、BEDspace）、单细胞 ATAC-seq 分析（scEmbed）、构建共识峰（universes）或任何基于机器学习的基因组区域分析。适用于 BED 文件集合、scATAC-seq 数据、染色质可及性数据集和基于区域的基因组特征学习。
 - [fluidsim](/skill/k-dense-ai/fluidsim): 使用 Python 的计算流体动力学模拟框架。运行流体动力学模拟时使用，包括 Navier-Stokes 方程（2D/3D）、浅水方程、分层流，或分析湍流、涡流动力学或地球物理流时使用。提供带 FFT 的伪谱方法、HPC 支持和全面输出分析。
 - [gtars](/skill/k-dense-ai/gtars): Rust 中用于基因组区间分析的高性能工具包，带 Python 绑定。处理基因组区域、BED 文件、覆盖度轨迹、ML 模型的标记化或计算基因组学和机器学习应用中的片段分析时使用。
-- [denario](/skill/k-dense-ai/denario): 自动化从数据分析到发表的研究工作流的科学研宕助手多代理 AI 系统。从数据集生成研究想法、开发研究方法、执行计算实验、执行文献搜索或生成 LaTeX 格式的发表就绪论文时使用。支持具有可自定义代理编排的端到端研究管道。
+- [denario](/skill/k-dense-ai/denario): 自动化从数据分析到发表的研究工作流的科学研究助手多代理 AI 系统。从数据集生成研究想法、开发研究方法、执行计算实验、执行文献搜索或生成 LaTeX 格式的发表就绪论文时使用。支持具有可自定义代理编排的端到端研究管道。
 - [adaptyv](/skill/k-dense-ai/adaptyv): 用于自动蛋白质测试和验证的云实验室平台。设计蛋白质并需要实验验证时使用，包括结合测定、表达测试、热稳定性测量、酶活性测定或蛋白质序列优化。也可用于通过 API 提交实验、跟踪实验状态、下载结果、使用计算工具（NetSolP、SoluProt、SolubleMPNN、ESM）优化蛋白质序列以获得更好的表达，或管理与湿实验室验证的蛋白质设计工作流。
 - [openalex-database](/skill/k-dense-ai/openalex-database): 使用 OpenAlex 数据库查询和分析学术文献。搜索学术论文、分析研究趋势、查找作者或机构作品、跟踪引文、发现开放获取出版物或进行 2.4 亿+ 学术作品的文献计量分析时使用。用于文献搜索、研究输出分析、引文分析和学术数据库查询。
 - [modal](/skill/k-dense-ai/modal): 使用无服务器容器、GPU 和自动扩展在云中运行 Python 代码。部署机器学习模型、运行批处理作业、调度计算密集型任务或提供需要 GPU 加速或动态扩展的 API 时使用。
@@ -218,7 +218,7 @@ url: /ai.md
 - [flutter-dev](/skill/minimax/flutter-dev): Flutter 跨平台开发指南，涵盖组件模式、 Riverpod/Bloc 状态管理、GoRouter 导航、性能优化和平台特定实现。包括 const 优化、响应式布局、测试策略和 DevTools 性能分析。
 - [frontend-dev](/skill/minimax/frontend-dev): 全栈前端开发，结合优质 UI 设计、电影级动画、AI 生成的多媒体资源、有说服力的文案和视觉艺术。构建具有真实媒体、高级动效和引人入胜文案的完整视觉效果网页。
 - [fullstack-dev](/skill/minimax/fullstack-dev): 全栈后端架构和前后端集成指南。涵盖前端 REST API、后端服务脚手架、构建待办/CRUD/实时/聊天应用、Express + React、Next.js API、Node.js/Python/Go 后端、服务层、错误处理、配置/认证、API 客户端、认证流程、文件上传、实时功能（SSE/WebSocket）和生产环境强化。
-- [gif-sticker-maker](/skill/minimax/gif-sticker-maker): 将照片（人物、宠物、物体、标志）转换为带标题的 4 格动画 GIF 贴纸。采用 Funko Pop / Pop Mart 盲盒风格。
+- [gif-sticker-maker](/skill/minimax/gif-sticker-maker): 将照片（人物、宠物、物体、标志）转换为带标题的 4 个动画 GIF 贴纸。采用 Funko Pop / Pop Mart 盲盒风格。
 - [ios-application-dev](/skill/minimax/ios-application-dev): iOS 应用开发指南，涵盖 UIKit、SnapKit 和 SwiftUI。包括触控目标、安全区域、导航模式、动态类型、深色模式、无障碍功能、集合视图、常见 UI 组件和 SwiftUI 设计指南。
 - [minimax-docx](/skill/minimax/minimax-docx): 使用 OpenXML SDK (.NET) 进行专业的 DOCX 文档创建、编辑和格式化。三种流程：创建新文档、填充/编辑现有文档内容、应用模板格式化（带 XSD 验证）。
 - [minimax-multimodal-toolkit](/skill/minimax/minimax-multimodal-toolkit): MiniMax 多模态模型技能，支持语音、音乐、视频和图像生成。包括 TTS（文本转语音、语音克隆、语音设计、多段）、音乐（歌曲、配乐）、视频（文生视频、图生视频、起止帧、主体参考、模板、长篇多场景）、图像（文生图、图生图带角色参考）和媒体处理（转换、合并、裁剪、提取）。
@@ -246,7 +246,7 @@ url: /ai.md
 - [figma](/skill/openai/.curated/figma): 使用 Figma MCP 服务器获取设计上下文、截图、资产
 - [figma-implement-design](/skill/openai/.curated/figma-implement-design): 将 Figma 节点转换为生产级代码
 - [gh-address-comments](/skill/openai/.curated/gh-address-comments): 处理 GitHub PR 审查中的评论
-- [gh-fix-ci](/skill/openai/.curated/gh-fix-ci): 修复失败的 Github CI 操作
+- [gh-fix-ci](/skill/openai/.curated/gh-fix-ci): 修复失败的 GitHub CI 操作
 - [imagegen](/skill/openai/.curated/imagegen): 通过 OpenAI Image API 生成或编辑图像
 - [jupyter-notebook](/skill/openai/.curated/jupyter-notebook): 创建、搭建或编辑 Jupyter notebooks
 - [linear](/skill/openai/.curated/linear): 在 Linear 中管理问题、项目和团队工作流
@@ -264,7 +264,7 @@ url: /ai.md
 - [security-ownership-map](/skill/openai/.curated/security-ownership-map): 从 git 构建安全所有权拓扑
 - [security-threat-model](/skill/openai/.curated/security-threat-model): 基于存储库的威胁建模
 - [sentry](/skill/openai/.curated/sentry): 检查 Sentry 问题和事件
-- [sora](/skill/openai/.curated/sora): 生成、混音、投票、下载 Sora 视频
+- [sora](/skill/openai/.curated/sora): 生成、改编、轮询、下载 Sora 视频
 - [speech](/skill/openai/.curated/speech): 通过 OpenAI Audio API 进行文字转语音解说
 - [spreadsheet](/skill/openai/.curated/spreadsheet): 创建、编辑、分析电子表格 (.xlsx, .csv)
 - [transcribe](/skill/openai/.curated/transcribe): 将音频文件转录为文本
@@ -478,7 +478,7 @@ url: /ai.md
 
 ### Medidata
 
-- [medidata](/mcp/medidata): 临床试验软件和网站排名工具
+- [medidata](/mcp/medidata): 临床试验软件和研究中心排名工具
 
 ### Intercom
 
@@ -820,7 +820,7 @@ url: /mod.md
 - [x pkg](/mod/pkg.md): 包管理器
 - [x eget](/mod/eget.md): 直连项目官仓取一手可运行二进制、新旧版本随取；新增裸名一键安装、免 sudo，为中国区内置托管加速
 - [x cosmo](/mod/cosmo.md): 运行 cosmo 系列的应用程序
-- [x asdf](/mod/asdf.md): 为增强 adsf 而设计的模块
+- [x asdf](/mod/asdf.md): 为增强 asdf 而设计的模块
 - [x pixi](/mod/pixi.md): 为 pixi 设计的增强模块
 - [x pkgx](/mod/pkgx.md): 为 pkgx 设计的增强模块
 - [x apt](/mod/apt.md): apt 命令增强
@@ -1339,7 +1339,7 @@ url: /mod/agent.md
 :::
 
 ::: tip claude-code 需要 2.1.41+ 才支持 `claude auth` 子命令
-升级命令：`x env use claude-code` 或 `npm install -g @anthropics/claude-code`
+升级命令：`x env use claude-code` 或 `npm install -g @anthropic-ai/claude-code`
 :::
 
 
@@ -12102,7 +12102,7 @@ url: /mod/mistral.md
 
 
 ::: tip
-- mistral 私人令牌获取: mistral: https://console.mistral.ai/api-keys/
+- mistral 私人令牌获取: https://console.mistral.ai/api-keys/
 - 交互环境中可使用 `x mistral init` 进行初始化配置，配置信息将存放于本地保存
 - 亦可运行命令 `x mistral --cfg apikey=<apikey>` 添加私人令牌
 :::
@@ -33993,10 +33993,10 @@ x cb repo release ls -r x-cmd/x-cmd
 x cb repo release create --repo x-cmd/x-cmd --tag v0.0.1
 ```
 
-上传 &lt;file_path&gt; 文件作为 &lt;owner/repo&gt; 仓库中 &lt;releaese_id&gt; 发行版本的附件资源
+上传 &lt;file_path&gt; 文件作为 &lt;owner/repo&gt; 仓库中 &lt;release_id&gt; 发行版本的附件资源
 
 ```sh
-x cb repo release attachment upload --repo <owner/repo> --release_id <releaese_id> <file_path>
+x cb repo release attachment upload --repo <owner/repo> --release_id <release_id> <file_path>
 ```
 
 - **子命令**:
@@ -34179,16 +34179,16 @@ x cb repo release latest
 
 - **例子**:
 
-罗列 &lt;owner/repo&gt; 仓库中 ID 为 &lt;releaese_id&gt; 的发行版本中的所有附件资源
+罗列 &lt;owner/repo&gt; 仓库中 ID 为 &lt;release_id&gt; 的发行版本中的所有附件资源
 
 ```sh
-x cb repo release attachment ls --repo <owner/repo> --release_id <releaese_id>
+x cb repo release attachment ls --repo <owner/repo> --release_id <release_id>
 ```
 
-上传 &lt;file_path&gt; 文件作为 &lt;owner/repo&gt; 仓库中 &lt;releaese_id&gt; 发行版本的附件资源
+上传 &lt;file_path&gt; 文件作为 &lt;owner/repo&gt; 仓库中 &lt;release_id&gt; 发行版本的附件资源
 
 ```sh
-x cb repo release attachment upload --repo <owner/repo> --release_id <releaese_id> <file_path>
+x cb repo release attachment upload --repo <owner/repo> --release_id <release_id> <file_path>
 ```
 
 下载 &lt;owner/repo&gt; 仓库中 ID 为 &lt;release_id&gt; 的发布版本的全部附件
@@ -34218,10 +34218,10 @@ x cb repo release attachment downloadall --repo <owner/repo> <release_id>
 
 - **例子**:
 
-罗列 &lt;owner/repo&gt; 仓库中 ID 为 &lt;releaese_id&gt; 的发行版本中的所有附件资源
+罗列 &lt;owner/repo&gt; 仓库中 ID 为 &lt;release_id&gt; 的发行版本中的所有附件资源
 
 ```sh
-x cb repo release attachment ls --repo <owner/repo> --release_id <releaese_id>
+x cb repo release attachment ls --repo <owner/repo> --release_id <release_id>
 ```
 
 - **使用**:
@@ -34240,7 +34240,7 @@ x cb repo release attachment|asset ls
 查看 &lt;owner/repo&gt; 仓库中 ID 为 &lt;attachment_id&gt; 的附件资源的信息
 
 ```sh
-x cb repo release attachment info --repo <owner/repo> --release_id <releaese_id> <attachment_id>
+x cb repo release attachment info --repo <owner/repo> --release_id <release_id> <attachment_id>
 ```
 
 - **使用**:
@@ -34264,10 +34264,10 @@ x cb repo release attachment|asset info <#1>
 
 - **例子**:
 
-上传 &lt;file_path&gt; 文件作为 &lt;owner/repo&gt; 仓库中 &lt;releaese_id&gt; 发行版本的附件资源
+上传 &lt;file_path&gt; 文件作为 &lt;owner/repo&gt; 仓库中 &lt;release_id&gt; 发行版本的附件资源
 
 ```sh
-x cb repo release attachment upload --repo <owner/repo> --release_id <releaese_id> <file_path>
+x cb repo release attachment upload --repo <owner/repo> --release_id <release_id> <file_path>
 ```
 
 - **使用**:
@@ -34294,7 +34294,7 @@ x cb repo release attachment|asset upload <#1>
 修改 &lt;owner/repo&gt; 仓库中附件的名称
 
 ```sh
-x cb repo release attachment edit --repo <owner/repo> --release_id <releaese_id> --name <file_name> <attachment_id>
+x cb repo release attachment edit --repo <owner/repo> --release_id <release_id> --name <file_name> <attachment_id>
 ```
 
 - **使用**:
@@ -34321,7 +34321,7 @@ x cb repo release attachment|asset edit|ed <#1>
 删除 &lt;owner/repo&gt; 仓库中 ID 为 &lt;attachment_id&gt; 的附件资源
 
 ```sh
-x cb repo release attachment rm --repo <owner/repo> --release_id <releaese_id> <attachment_id>
+x cb repo release attachment rm --repo <owner/repo> --release_id <release_id> <attachment_id>
 ```
 
 - **使用**:
@@ -34348,7 +34348,7 @@ x cb repo release attachment|asset rm <#1>
 下载 &lt;owner/repo&gt; 仓库中 ID 为 &lt;attachment_id&gt; 的附件资源
 
 ```sh
-x cb repo release attachment download --repo <owner/repo> --release_id <releaese_id> <attachment_id>
+x cb repo release attachment download --repo <owner/repo> --release_id <release_id> <attachment_id>
 ```
 
 - **使用**:
@@ -49277,7 +49277,7 @@ url: /mod/docker/alpine.md
 
 未来计划:
 - 适配 podman 等容器运行时。
-- 以合适的方式集成 x-cmd, pixi, adsf, pkgx 等工具，扩展功能。
+- 以合适的方式集成 x-cmd, pixi, asdf, pkgx 等工具，扩展功能。
 :::
 
 ::: tip
@@ -58623,10 +58623,10 @@ x fjo repo release ls -r x-cmd/x-cmd
 x fjo repo release create --repo x-cmd/x-cmd --tag v0.0.1
 ```
 
-上传 &lt;file_path&gt; 文件作为 &lt;owner/repo&gt; 仓库中 &lt;releaese_id&gt; 发行版本的附件资源
+上传 &lt;file_path&gt; 文件作为 &lt;owner/repo&gt; 仓库中 &lt;release_id&gt; 发行版本的附件资源
 
 ```sh
-x fjo repo release attachment upload --repo <owner/repo> --release_id <releaese_id> <file_path>
+x fjo repo release attachment upload --repo <owner/repo> --release_id <release_id> <file_path>
 ```
 
 - **子命令**:
@@ -58809,16 +58809,16 @@ x fjo repo release latest
 
 - **例子**:
 
-罗列 &lt;owner/repo&gt; 仓库中 ID 为 &lt;releaese_id&gt; 的发行版本中的所有附件资源
+罗列 &lt;owner/repo&gt; 仓库中 ID 为 &lt;release_id&gt; 的发行版本中的所有附件资源
 
 ```sh
-x fjo repo release attachment ls --repo <owner/repo> --release_id <releaese_id>
+x fjo repo release attachment ls --repo <owner/repo> --release_id <release_id>
 ```
 
-上传 &lt;file_path&gt; 文件作为 &lt;owner/repo&gt; 仓库中 &lt;releaese_id&gt; 发行版本的附件资源
+上传 &lt;file_path&gt; 文件作为 &lt;owner/repo&gt; 仓库中 &lt;release_id&gt; 发行版本的附件资源
 
 ```sh
-x fjo repo release attachment upload --repo <owner/repo> --release_id <releaese_id> <file_path>
+x fjo repo release attachment upload --repo <owner/repo> --release_id <release_id> <file_path>
 ```
 
 下载 &lt;owner/repo&gt; 仓库中 ID 为 &lt;release_id&gt; 的发布版本的全部附件
@@ -58848,10 +58848,10 @@ x fjo repo release attachment downloadall --repo <owner/repo> <release_id>
 
 - **例子**:
 
-罗列 &lt;owner/repo&gt; 仓库中 ID 为 &lt;releaese_id&gt; 的发行版本中的所有附件资源
+罗列 &lt;owner/repo&gt; 仓库中 ID 为 &lt;release_id&gt; 的发行版本中的所有附件资源
 
 ```sh
-x fjo repo release attachment ls --repo <owner/repo> --release_id <releaese_id>
+x fjo repo release attachment ls --repo <owner/repo> --release_id <release_id>
 ```
 
 - **使用**:
@@ -58870,7 +58870,7 @@ x fjo repo release attachment|asset ls
 查看 &lt;owner/repo&gt; 仓库中 ID 为 &lt;attachment_id&gt; 的附件资源的信息
 
 ```sh
-x fjo repo release attachment info --repo <owner/repo> --release_id <releaese_id> <attachment_id>
+x fjo repo release attachment info --repo <owner/repo> --release_id <release_id> <attachment_id>
 ```
 
 - **使用**:
@@ -58894,10 +58894,10 @@ x fjo repo release attachment|asset info <#1>
 
 - **例子**:
 
-上传 &lt;file_path&gt; 文件作为 &lt;owner/repo&gt; 仓库中 &lt;releaese_id&gt; 发行版本的附件资源
+上传 &lt;file_path&gt; 文件作为 &lt;owner/repo&gt; 仓库中 &lt;release_id&gt; 发行版本的附件资源
 
 ```sh
-x fjo repo release attachment upload --repo <owner/repo> --release_id <releaese_id> <file_path>
+x fjo repo release attachment upload --repo <owner/repo> --release_id <release_id> <file_path>
 ```
 
 - **使用**:
@@ -58924,7 +58924,7 @@ x fjo repo release attachment|asset upload <#1>
 修改 &lt;owner/repo&gt; 仓库中附件的名称
 
 ```sh
-x fjo repo release attachment edit --repo <owner/repo> --release_id <releaese_id> --name <file_name> <attachment_id>
+x fjo repo release attachment edit --repo <owner/repo> --release_id <release_id> --name <file_name> <attachment_id>
 ```
 
 - **使用**:
@@ -58951,7 +58951,7 @@ x fjo repo release attachment|asset edit|ed <#1>
 删除 &lt;owner/repo&gt; 仓库中 ID 为 &lt;attachment_id&gt; 的附件资源
 
 ```sh
-x fjo repo release attachment rm --repo <owner/repo> --release_id <releaese_id> <attachment_id>
+x fjo repo release attachment rm --repo <owner/repo> --release_id <release_id> <attachment_id>
 ```
 
 - **使用**:
@@ -58978,7 +58978,7 @@ x fjo repo release attachment|asset rm <#1>
 下载 &lt;owner/repo&gt; 仓库中 ID 为 &lt;attachment_id&gt; 的附件资源
 
 ```sh
-x fjo repo release attachment download --repo <owner/repo> --release_id <releaese_id> <attachment_id>
+x fjo repo release attachment download --repo <owner/repo> --release_id <release_id> <attachment_id>
 ```
 
 - **使用**:
@@ -65601,10 +65601,10 @@ x gh repo release ls -r x-cmd/x-cmd
 x gh repo release create -r x-cmd/x-cmd --tag v0.0.1
 ```
 
-上传 &lt;file_path&gt; 文件作为 &lt;owner/repo&gt; 仓库中 &lt;releaese_id&gt; 发行版本的附件资源
+上传 &lt;file_path&gt; 文件作为 &lt;owner/repo&gt; 仓库中 &lt;release_id&gt; 发行版本的附件资源
 
 ```sh
-x gh repo release attachment upload --repo <owner/repo> --release_id <releaese_id> <file_path>
+x gh repo release attachment upload --repo <owner/repo> --release_id <release_id> <file_path>
 ```
 
 ## 子命令
@@ -65771,16 +65771,16 @@ x gh repo release rm <#1>
 
 - **例子**:
 
-罗列 &lt;owner/repo&gt; 仓库中 ID 为 &lt;releaese_id&gt; 的发行版本中的所有附件资源
+罗列 &lt;owner/repo&gt; 仓库中 ID 为 &lt;release_id&gt; 的发行版本中的所有附件资源
 
 ```sh
-x gh repo release attachment ls --repo <owner/repo> --release_id <releaese_id>
+x gh repo release attachment ls --repo <owner/repo> --release_id <release_id>
 ```
 
-上传 &lt;file_path&gt; 文件作为 &lt;owner/repo&gt; 仓库中 &lt;releaese_id&gt; 发行版本的附件资源
+上传 &lt;file_path&gt; 文件作为 &lt;owner/repo&gt; 仓库中 &lt;release_id&gt; 发行版本的附件资源
 
 ```sh
-x gh repo release attachment upload --repo <owner/repo> --release_id <releaese_id> <file_path>
+x gh repo release attachment upload --repo <owner/repo> --release_id <release_id> <file_path>
 ```
 
 下载 &lt;owner/repo&gt; 仓库中 ID 为 &lt;release_id&gt; 的发布版本的全部附件
@@ -65810,10 +65810,10 @@ x gh repo release attachment downloadall --repo <owner/repo> <release_id>
 
 - **例子**:
 
-罗列 &lt;owner/repo&gt; 仓库中 ID 为 &lt;releaese_id&gt; 的发行版本中的所有附件资源
+罗列 &lt;owner/repo&gt; 仓库中 ID 为 &lt;release_id&gt; 的发行版本中的所有附件资源
 
 ```sh
-x gh repo release attachment ls --repo <owner/repo> --release_id <releaese_id>
+x gh repo release attachment ls --repo <owner/repo> --release_id <release_id>
 ```
 
 - **使用**:
@@ -65856,10 +65856,10 @@ x gh repo release attachment|asset info <#1>
 
 - **例子**:
 
-上传 &lt;file_path&gt; 文件作为 &lt;owner/repo&gt; 仓库中 &lt;releaese_id&gt; 发行版本的附件资源
+上传 &lt;file_path&gt; 文件作为 &lt;owner/repo&gt; 仓库中 &lt;release_id&gt; 发行版本的附件资源
 
 ```sh
-x gh repo release attachment upload --repo <owner/repo> --release_id <releaese_id> <file_path>
+x gh repo release attachment upload --repo <owner/repo> --release_id <release_id> <file_path>
 ```
 
 - **使用**:
@@ -84551,7 +84551,7 @@ x jina reranker generate  --yml -f ./a -f ./b how are you
 x jina reranker model ls
 ```
 
-设置向量模型为 jina-reranker-v1-base-en
+设置重排模型为 jina-reranker-v1-base-en
 
 ```sh
 x jina reranker model set jina-reranker-v1-base-en
@@ -92368,7 +92368,7 @@ url: /mod/mistral/init.md
 
 
 ::: tip
-获取 mistral apikey: mistral: https://console.mistral.ai/api-keys/
+获取 mistral apikey: https://console.mistral.ai/api-keys/
 :::
 
 
@@ -109602,16 +109602,16 @@ x tea repo release latest
 
 - **例子**:
 
-罗列 &lt;owner/repo&gt; 仓库中 &lt;releaese_id&gt; 发行版本中的所有附件资源
+罗列 &lt;owner/repo&gt; 仓库中 &lt;release_id&gt; 发行版本中的所有附件资源
 
 ```sh
-x tea repo release attachment ls --repo <owner/repo> --release_id <releaese_id>
+x tea repo release attachment ls --repo <owner/repo> --release_id <release_id>
 ```
 
-上传 &lt;file_path&gt; 文件作为 &lt;owner/repo&gt; 仓库中 &lt;releaese_id&gt; 发行版本的附件资源
+上传 &lt;file_path&gt; 文件作为 &lt;owner/repo&gt; 仓库中 &lt;release_id&gt; 发行版本的附件资源
 
 ```sh
-x tea repo release attachment upload --repo <owner/repo> --release_id <releaese_id> <file_path>
+x tea repo release attachment upload --repo <owner/repo> --release_id <release_id> <file_path>
 ```
 
 - **子命令**:
@@ -116213,7 +116213,8 @@ url: /mod/uuid/parsev7.md
 | [x uuid parsev7 es](#x-uuid-parsev7-es) |  |
 | [x uuid parsev7 fr](#x-uuid-parsev7-fr) |  |
 | [x uuid parsev7 it](#x-uuid-parsev7-it) |  |
-| [x uuid parsev7 pt](#x-uuid-parsev7-pt) |  |
+| [x uuid parsev7 pt-br](#x-uuid-parsev7-pt-br) |  |
+| [x uuid parsev7 pt-pt](#x-uuid-parsev7-pt-pt) |  |
 | [x uuid parsev7 ru](#x-uuid-parsev7-ru) |  |
 | [x uuid parsev7 uk](#x-uuid-parsev7-uk) |  |
 | [x uuid parsev7 ja](#x-uuid-parsev7-ja) |  |
@@ -116293,7 +116294,7 @@ x uuid parsev7 fr
 x uuid parsev7 it
 ```
 
-### x uuid parsev7 pt
+### x uuid parsev7 pt-br
 
 
 
@@ -116301,7 +116302,18 @@ x uuid parsev7 it
 - **使用**:
 
 ```sh
-x uuid parsev7 pt
+x uuid parsev7 pt-br
+```
+
+### x uuid parsev7 pt-pt
+
+
+
+
+- **使用**:
+
+```sh
+x uuid parsev7 pt-pt
 ```
 
 ### x uuid parsev7 ru

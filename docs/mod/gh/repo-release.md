@@ -19,10 +19,10 @@ x gh repo release ls -r x-cmd/x-cmd
 x gh repo release create -r x-cmd/x-cmd --tag v0.0.1
 ```
 
-上传 &lt;file_path&gt; 文件作为 &lt;owner/repo&gt; 仓库中 &lt;releaese_id&gt; 发行版本的附件资源
+上传 &lt;file_path&gt; 文件作为 &lt;owner/repo&gt; 仓库中 &lt;release_id&gt; 发行版本的附件资源
 
 ```sh
-x gh repo release attachment upload --repo <owner/repo> --release_id <releaese_id> <file_path>
+x gh repo release attachment upload --repo <owner/repo> --release_id <release_id> <file_path>
 ```
 
 ## 子命令
@@ -189,16 +189,16 @@ x gh repo release rm <#1>
 
 - **例子**:
 
-罗列 &lt;owner/repo&gt; 仓库中 ID 为 &lt;releaese_id&gt; 的发行版本中的所有附件资源
+罗列 &lt;owner/repo&gt; 仓库中 ID 为 &lt;release_id&gt; 的发行版本中的所有附件资源
 
 ```sh
-x gh repo release attachment ls --repo <owner/repo> --release_id <releaese_id>
+x gh repo release attachment ls --repo <owner/repo> --release_id <release_id>
 ```
 
-上传 &lt;file_path&gt; 文件作为 &lt;owner/repo&gt; 仓库中 &lt;releaese_id&gt; 发行版本的附件资源
+上传 &lt;file_path&gt; 文件作为 &lt;owner/repo&gt; 仓库中 &lt;release_id&gt; 发行版本的附件资源
 
 ```sh
-x gh repo release attachment upload --repo <owner/repo> --release_id <releaese_id> <file_path>
+x gh repo release attachment upload --repo <owner/repo> --release_id <release_id> <file_path>
 ```
 
 下载 &lt;owner/repo&gt; 仓库中 ID 为 &lt;release_id&gt; 的发布版本的全部附件
@@ -228,10 +228,10 @@ x gh repo release attachment downloadall --repo <owner/repo> <release_id>
 
 - **例子**:
 
-罗列 &lt;owner/repo&gt; 仓库中 ID 为 &lt;releaese_id&gt; 的发行版本中的所有附件资源
+罗列 &lt;owner/repo&gt; 仓库中 ID 为 &lt;release_id&gt; 的发行版本中的所有附件资源
 
 ```sh
-x gh repo release attachment ls --repo <owner/repo> --release_id <releaese_id>
+x gh repo release attachment ls --repo <owner/repo> --release_id <release_id>
 ```
 
 - **使用**:
@@ -274,10 +274,10 @@ x gh repo release attachment|asset info <#1>
 
 - **例子**:
 
-上传 &lt;file_path&gt; 文件作为 &lt;owner/repo&gt; 仓库中 &lt;releaese_id&gt; 发行版本的附件资源
+上传 &lt;file_path&gt; 文件作为 &lt;owner/repo&gt; 仓库中 &lt;release_id&gt; 发行版本的附件资源
 
 ```sh
-x gh repo release attachment upload --repo <owner/repo> --release_id <releaese_id> <file_path>
+x gh repo release attachment upload --repo <owner/repo> --release_id <release_id> <file_path>
 ```
 
 - **使用**:

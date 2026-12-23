@@ -46,7 +46,7 @@ url: /mod/agent.md
 :::
 
 ::: tip claude-code 需要 2.1.41+ 才支持 `claude auth` 子命令
-升级命令：`x env use claude-code` 或 `npm install -g @anthropics/claude-code`
+升级命令：`x env use claude-code` 或 `npm install -g @anthropic-ai/claude-code`
 :::
 
 

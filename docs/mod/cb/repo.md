@@ -937,10 +937,10 @@ x cb repo release ls -r x-cmd/x-cmd
 x cb repo release create --repo x-cmd/x-cmd --tag v0.0.1
 ```
 
-上传 &lt;file_path&gt; 文件作为 &lt;owner/repo&gt; 仓库中 &lt;releaese_id&gt; 发行版本的附件资源
+上传 &lt;file_path&gt; 文件作为 &lt;owner/repo&gt; 仓库中 &lt;release_id&gt; 发行版本的附件资源
 
 ```sh
-x cb repo release attachment upload --repo <owner/repo> --release_id <releaese_id> <file_path>
+x cb repo release attachment upload --repo <owner/repo> --release_id <release_id> <file_path>
 ```
 
 - **子命令**:
@@ -1123,16 +1123,16 @@ x cb repo release latest
 
 - **例子**:
 
-罗列 &lt;owner/repo&gt; 仓库中 ID 为 &lt;releaese_id&gt; 的发行版本中的所有附件资源
+罗列 &lt;owner/repo&gt; 仓库中 ID 为 &lt;release_id&gt; 的发行版本中的所有附件资源
 
 ```sh
-x cb repo release attachment ls --repo <owner/repo> --release_id <releaese_id>
+x cb repo release attachment ls --repo <owner/repo> --release_id <release_id>
 ```
 
-上传 &lt;file_path&gt; 文件作为 &lt;owner/repo&gt; 仓库中 &lt;releaese_id&gt; 发行版本的附件资源
+上传 &lt;file_path&gt; 文件作为 &lt;owner/repo&gt; 仓库中 &lt;release_id&gt; 发行版本的附件资源
 
 ```sh
-x cb repo release attachment upload --repo <owner/repo> --release_id <releaese_id> <file_path>
+x cb repo release attachment upload --repo <owner/repo> --release_id <release_id> <file_path>
 ```
 
 下载 &lt;owner/repo&gt; 仓库中 ID 为 &lt;release_id&gt; 的发布版本的全部附件
@@ -1162,10 +1162,10 @@ x cb repo release attachment downloadall --repo <owner/repo> <release_id>
 
 - **例子**:
 
-罗列 &lt;owner/repo&gt; 仓库中 ID 为 &lt;releaese_id&gt; 的发行版本中的所有附件资源
+罗列 &lt;owner/repo&gt; 仓库中 ID 为 &lt;release_id&gt; 的发行版本中的所有附件资源
 
 ```sh
-x cb repo release attachment ls --repo <owner/repo> --release_id <releaese_id>
+x cb repo release attachment ls --repo <owner/repo> --release_id <release_id>
 ```
 
 - **使用**:
@@ -1184,7 +1184,7 @@ x cb repo release attachment|asset ls
 查看 &lt;owner/repo&gt; 仓库中 ID 为 &lt;attachment_id&gt; 的附件资源的信息
 
 ```sh
-x cb repo release attachment info --repo <owner/repo> --release_id <releaese_id> <attachment_id>
+x cb repo release attachment info --repo <owner/repo> --release_id <release_id> <attachment_id>
 ```
 
 - **使用**:
@@ -1208,10 +1208,10 @@ x cb repo release attachment|asset info <#1>
 
 - **例子**:
 
-上传 &lt;file_path&gt; 文件作为 &lt;owner/repo&gt; 仓库中 &lt;releaese_id&gt; 发行版本的附件资源
+上传 &lt;file_path&gt; 文件作为 &lt;owner/repo&gt; 仓库中 &lt;release_id&gt; 发行版本的附件资源
 
 ```sh
-x cb repo release attachment upload --repo <owner/repo> --release_id <releaese_id> <file_path>
+x cb repo release attachment upload --repo <owner/repo> --release_id <release_id> <file_path>
 ```
 
 - **使用**:
@@ -1238,7 +1238,7 @@ x cb repo release attachment|asset upload <#1>
 修改 &lt;owner/repo&gt; 仓库中附件的名称
 
 ```sh
-x cb repo release attachment edit --repo <owner/repo> --release_id <releaese_id> --name <file_name> <attachment_id>
+x cb repo release attachment edit --repo <owner/repo> --release_id <release_id> --name <file_name> <attachment_id>
 ```
 
 - **使用**:
@@ -1265,7 +1265,7 @@ x cb repo release attachment|asset edit|ed <#1>
 删除 &lt;owner/repo&gt; 仓库中 ID 为 &lt;attachment_id&gt; 的附件资源
 
 ```sh
-x cb repo release attachment rm --repo <owner/repo> --release_id <releaese_id> <attachment_id>
+x cb repo release attachment rm --repo <owner/repo> --release_id <release_id> <attachment_id>
 ```
 
 - **使用**:
@@ -1292,7 +1292,7 @@ x cb repo release attachment|asset rm <#1>
 下载 &lt;owner/repo&gt; 仓库中 ID 为 &lt;attachment_id&gt; 的附件资源
 
 ```sh
-x cb repo release attachment download --repo <owner/repo> --release_id <releaese_id> <attachment_id>
+x cb repo release attachment download --repo <owner/repo> --release_id <release_id> <attachment_id>
 ```
 
 - **使用**:

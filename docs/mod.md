@@ -199,7 +199,7 @@ url: /mod.md
 - [x pkg](/mod/pkg.md): 包管理器
 - [x eget](/mod/eget.md): 直连项目官仓取一手可运行二进制、新旧版本随取；新增裸名一键安装、免 sudo，为中国区内置托管加速
 - [x cosmo](/mod/cosmo.md): 运行 cosmo 系列的应用程序
-- [x asdf](/mod/asdf.md): 为增强 adsf 而设计的模块
+- [x asdf](/mod/asdf.md): 为增强 asdf 而设计的模块
 - [x pixi](/mod/pixi.md): 为 pixi 设计的增强模块
 - [x pkgx](/mod/pkgx.md): 为 pkgx 设计的增强模块
 - [x apt](/mod/apt.md): apt 命令增强
