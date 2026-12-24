@@ -67,8 +67,8 @@ x install <软件名>
 - [architecture-diagram-generator](/architecture-diagram-generator): Cocoon-AI 开源的 Claude Skill，向 Claude 描述系统即可生成专业深色主题架构图（自包含 HTML 文件），内置 Copy/PNG/PDF 导出，零设计基础也能迭代。
 - [bark](/bark): 通过简单 HTTP API 将任意自定义推送发送至 iPhone 的 iOS 通知 App，支持分组、自定义图标/声音、时效性提醒、加密与自托管服务器。
 - [beads](/beads): 为您的编码代理提供内存升级
+- [bito](/bito): Bito CLI，为 Bito AI 聊天功能提供命令行界面
 - [brabble](/brabble): Star Trek 式的对话 Agent，可在触发命令后运行钩子，完全本地运行
-- [browser-use-py](/browser-use-py): 让 AI 代理可以访问网站。轻松实现在线任务自动化
 - [byterover-cli](/byterover-cli): ByteRover CLI（brv），面向自主编码 Agent 的便携记忆层（原 Cipher）
 - [camsnap](/camsnap): 针对 RTSP/ONVIF 摄像头抓取快照、短视频并执行运动检测的 CLI
 - [canvas-cli](/canvas-cli): 纯 Rust 实现的类 Canvas API 绘图库，让无法直接生成图像的 AI 模型也能产出图片
@@ -83,7 +83,7 @@ x install <软件名>
 - [ccxt](/ccxt): 一个统一 100+ 加密货币交易所公开与私有 API 的跨语言库，覆盖 JavaScript、Python、PHP、C#、Go、Java。
 - [chatblade](/chatblade): Chatblade 是一个多功能的命令行界面 (CLI) 工具，用于与 OpenAI 的 ChatGPT 交互。
 - [chatbox](/chatbox): 强大的 AI 客户端
-- [chatgpt](/chatgpt): 适用于 ChatGPT 的命令行界面
+- [chatgpt](/chatgpt): OpenAI 官方的 ChatGPT 桌面应用
 - [chroma](/chroma): 面向 AI 的搜索基础设施
 - [clanker](/clanker): 通过终端自然语言命令查询、创建与管理 AWS、Kubernetes 等云基础设施
 - [claude-code-router](/claude-code-router): 一个为 Claude Code 提供多模型支持的路由器，可将请求分配到不同的模型后端，实现灵活切换、自动路由与多模型协作
@@ -102,7 +102,6 @@ x install <软件名>
 - [claurst](/claurst): 面向交付型开发者的智能体编码工具
 - [cli-anything](/cli-anything): 港大数据科学实验室开源的 agent-native 工具,通过 7 阶段自动流水线为任意软件(GIMP、Blender、LibreOffice、Draw.io 等)生成结构化 CLI,让 AI agent 无需脆弱的 GUI 自动化或受限的 API 即可驱动真实专业软件。
 - [cli-pulse](/cli-pulse): 实时追踪 50+ AI CLI 工具的用量、成本与配额，并支持手机远程控制 Mac 上的 AI 编码会话
-- [cli](/cli): Bito CLI，为 Bito AI 聊天功能提供命令行界面
 - [clickclickclick](/clickclickclick): 借助任意 LLM（本地或远程）实现 Android 与电脑的自主操控
 - [cline](/cline): 以 SDK、IDE 扩展或 CLI 助手形式提供的自主编码智能体
 - [clipsketch-ai](/clipsketch-ai): 将视频瞬间转化为手绘故事的工具
@@ -155,7 +154,7 @@ x install <软件名>
 - [gptscript](/gptscript): GPTScript 是一种新的脚本语言，可自动与大型语言模型 (LLM)（即 OpenAI）进行交互
 - [gptui](/gptui): GPTUI 是一个在终端中运行的 GPT 对话 TUI 工具
 - [graphrag](/graphrag): 基于图的模块化检索增强生成（RAG）系统
-- [grok-cli](/grok-cli): 面向 Grok API 的开源编码智能体
+- [grok-build](/grok-build): xAI 官方的终端编码智能体
 - [gtt](/gtt): Google Translate TUI（最初版本）目前支持 Apertium、Bing、ChatGPT、DeepL、DeepLX、Google、LibreTranslate 和 Reverso 等翻译服务。
 - [guardian-cli](/guardian-cli): 基于 Google Gemini 与 LangChain 的生产级 AI 渗透测试自动化 CLI
 - [handler](/handler): 终端中的 A2A 协议客户端
@@ -209,6 +208,7 @@ x install <软件名>
 - [maigret](/maigret): 仅凭用户名即可跨 3000+ 站点探测账号并生成详细 OSINT 档案，用于自查数字足迹、安全研究与授权调查。
 - [many-ai-cli](/many-ai-cli): 用于审批管理与监控并行 AI 编码 CLI 会话的本地 Web 仪表板
 - [markdansi](/markdansi): 基于 Micro-Mark 的 TypeScript Markdown 转 ANSI 工具，支持 URL、表格、列表等
+- [mattpocock-skills](/mattpocock-skills): 从终端运行模块化的 AI 脚本，自动化项目规划、TDD、代码重构、工具配置等软件开发任务
 - [mcp-atlassian](/mcp-atlassian): 面向 Atlassian 工具（Confluence、Jira）的 MCP 服务器
 - [mcp-cli](/mcp-cli): 一个轻量级的、基于 Bun 的 CLI，用于与 MCP（模型上下文协议） 服务器交互
 - [mcp-client-cli](/mcp-client-cli): 运行 LLM 提示并实现 MCP 客户端的简易 CLI
@@ -248,7 +248,7 @@ x install <软件名>
 - [open-notebook](/open-notebook): 可私有化部署的 Google NotebookLM 开源替代方案，支持 18+ AI 提供商、多模态资料库、上下文聊天与专业级多说话人播客生成。
 - [open-webui](/open-webui): 友好的 AI 界面，支持 Ollama、OpenAI API 等
 - [openagent](/openagent): 面向终端的开源 Agent 编码 CLI，多模型供应商、节省 token，支持 Web 搜索和 MCP 服务器
-- [openai-cli](/openai-cli): OpenAI API 的命令行客户端
+- [openai-cli](/openai-cli): OpenAI 官方的 API 命令行工具
 - [openai_realtime_client](/openai_realtime_client): 用于在 Python 中与 OpenAI Realtime API 交互的简单客户端与工具集
 - [openalice](/openalice): 一人即华尔街的 AI 交易代理——覆盖股票、加密、商品、外汇与宏观，从研究到下单、持仓管理、退出全流程，UTA 隔离券商凭证、Trading-as-Git 留审计痕迹、所有交易需人工显式确认。
 - [openapi-tui](/openapi-tui): 用于列出、浏览和运行 OpenAPI v3.0 和 v3.1 规范定义的 API 的终端 UI
@@ -295,7 +295,6 @@ x install <软件名>
 - [shell_gpt](/shell_gpt): 由 GPT-5 等 AI 大模型驱动的命令行生产力工具，助你更快更高效地完成任务
 - [short-video-maker](/short-video-maker): 从文本提示生成短视频，自动配音、加字幕、配素材和背景音乐
 - [skill-seekers](/skill-seekers): 一款自动化工具，可将文档网站、GitHub 代码库和 PDF 文件转换为可用于生产环境的 Claude AI 技能
-- [skills-31](/skills-31): 从终端运行模块化的 AI 脚本，自动化项目规划、TDD、代码重构、工具配置等软件开发任务
 - [skills](/skills): 提供一组开源即插即用的模块，用于构建与区块链协议和去中心化应用交互的 AI Agent
 - [skillspector](/skillspector): NVIDIA 出品的安全扫描器，安装 AI agent skill 前检测漏洞、恶意代码与安全风险。
 - [snow-cli](/snow-cli): 运行在终端的 AI 编程智能体，同时兼容 OpenAI、Gemini 和 Claude
@@ -319,7 +318,6 @@ x install <软件名>
 - [twitter-cli](/twitter-cli): 从命令行读写 Twitter/X 时间线、书签、推文与用户资料，无需官方 API Key
 - [ui-tars-desktop](/ui-tars-desktop): 字节跳动开源的桌面端 GUI Agent，用自然语言驱动视觉语言模型自动操作本地与远程的桌面及浏览器界面
 - [understand-anything](/understand-anything): 分析代码库或 Wiki，生成交互式知识图谱，支持可视化探索、搜索和影响分析
-- [vercel-agent-browser](/vercel-agent-browser): AI 代理的无头浏览器自动化 CLI。快速 Rust CLI，带 Node.js 后备。
 - [vimax](/vimax): 港大数据智能实验室（HKUDS）开源的多 Agent 视频生成框架，从创意、剧本或整本小说出发，自动完成脚本、角色、分镜、镜头与多镜头视频的全流程制作。
 - [vllm-cli](/vllm-cli): 基于 vLLM 提供 LLM 服务的命令行工具
 - [vllm](/vllm): 面向 LLM 的高吞吐、低内存占用的推理与服务引擎
@@ -329,8 +327,8 @@ x install <软件名>
 - [weaviate](/weaviate): 开源向量数据库，同时存储对象和向量，将向量检索与结构化过滤相结合
 - [websum](/websum): 用可插拔的 LLM 后端（Ollama、OpenAI）总结网页和 YouTube 视频，提供 CLI、库与 Gradio 界面
 - [wechat-cli](/wechat-cli): 查询本地微信数据的 CLI 工具，包括聊天记录、联系人、会话、收藏等，专为 LLM 集成设计
+- [whatsapp-cli](/whatsapp-cli): 开源的第三方 WhatsApp 命令行客户端，基于 WhatsApp Web 多设备协议
 - [whatsapp-mcp](/whatsapp-mcp): WhatsApp 的 MCP 服务器
-- [whatsapp](/whatsapp): 一个基于 WhatsApp Web 多设备协议构建的独立 WhatsApp 命令行界面
 - [whichllm](/whichllm): 根据基准测试和硬件规格对 HuggingFace 模型排序，帮你找出能在本机运行的最优本地 LLM
 - [whisper.cpp](/whisper.cpp): OpenAI Whisper 模型的 C/C++ 移植版
 - [whispercpp](/whispercpp): OpenAI 的 Whisper 模型在 C/C++ 中的移植
@@ -344,14 +342,13 @@ x install <软件名>
 - [BaiduNetdisk](/baidunetdisk): 百度网盘是百度公司推出的一款云服务产品,用户可以将照片、文档、音乐、通讯录数据在各类设备中使用，在众多朋友圈里分享与交流
 - [CPU-X](/cpu-x): CPU-X 是一个系统分析和监控应用程序(类似于 Windows 中的 CPU-Z) ，但是 CPU-X 是一个为 GNU/Linux 和 FreeBSD 设计的免费开源软件
 - [CapCut](/capcut): 剪映专业版,全能易用的视频编辑工具
-- [Chrome](/chrome): Google Chrome 是一款由 Google 公司开发的网页浏览器
 - [Discord](/discord): Discord 是一款聊天软件
 - [Geeknote](/geeknote): Geeknote 是 Evernote 的命令行客户端，可以在 Linux、 FreeBSD 和 OSX 上使用
 - [GitHub-Desktop](/github-desktop): GitHub Desktop 是一个基于 Electron 的开源 GitHub 应用程序
 - [Krita](/krita): Krita 是一个免费和开源的数字绘画应用程序
 - [Microsoft-Office](/microsoft-office): Microsoft Office 是微软公司开发的一套基于 Windows 操作系统的办公软件套装
 - [OBS-Studio](/obs-studio): 免费和开源的视频录制和现场流媒体软件
-- [Obsidian-CLI](/obsidian-cli): Obsidian 是一个功能强大且可扩展的知识库应用程序，可以在纯文本注释的本地文件夹之上工作
+- [Obsidian-CLI](/obsidian-cli): Obsidian 官方命令行工具，随 Obsidian 应用一起安装，在设置中启用
 - [PowerToys](/powertoys): MicrosoftPowerToys 是一组工具，供高级用户优化和简化 Windows 体验，以提高生产力
 - [Raspberry-Pi-Imager](/raspberry-pi-imager): Raspberry Pi Imager 是一种将 Raspberry Pi 操作系统和其他操作系统安装到 microSD 卡上的快速简便方法，可随时与 Raspberry Pi 一起使用
 - [Slack](/slack): Slack 是一个工作效率管理平台，让每个人都能够使用无代码自动化和 AI 功能，还可以无缝连接搜索和知识共享，并确保团队保持联系和参与
@@ -379,12 +376,13 @@ x install <软件名>
 - [immich](/immich): 高性能的照片和视频自托管解决方案
 - [iterm2](/iterm2): iTerm2 是一个适用于 macOS 的终端模拟器，具有强大的功能。
 - [lunacy](/lunacy): 免费的设计软件，通过人工智能工具和内置图形让您顺顺利利。
-- [onedrive-cli](/onedrive-cli): OneDrive 的跨平台命令行界面(个人)
+- [notesmd-cli](/notesmd-cli): 无需运行 Obsidian 即可管理 Obsidian 笔记的第三方命令行工具（原名 Obsidian CLI）
+- [onedrive-cli](/onedrive-cli): 开源的第三方 OneDrive（个人版）命令行客户端，跨平台
 - [qtcreator](/qtcreator): Qt Creator 是一个跨平台的集成开发环境（IDE），供应用程序开发人员为多个桌面、嵌入式和移动设备平台创建应用程序
 - [rscode](/rscode): RSCode 是用 Rust 与 GPUI 重写的 Visual Studio Code 原生代码编辑器，可直接沿用 VS Code 的设置、快捷键与扩展
 - [seelen-ui](/seelen-ui): SeelenUI 是一个专注于自定义和生产力的工具，旨在增强您的 Windows 桌面体验
 - [sunlogin-cli](/sunlogin-cli): 贝锐向日葵远程控制软件，支持移动设备、Windows、Mac、Linux 等系统远程控制。
-- [telegram-cli](/telegram-cli): Telegram 的命令行界面
+- [telegram-cli](/telegram-cli): 开源的第三方 Telegram 命令行客户端
 - [tgt](/tgt): Telegram 的终端用户界面
 - [vc-redist](/vc-redist): Visual C++ Redistributable 安装 Microsoft C 和 C++ （MSVC） 运行时库
 - [zen-browser](/zen-browser): 一款基于 Firefox 引擎的类 Arc 开源浏览器
@@ -507,7 +505,7 @@ x install <软件名>
 - [cf-cli](/cf-cli): Cloud Foundry 的官方命令行客户端
 - [create-cloudflare](/create-cloudflare): Cloudflare Workers 的 CLI
 - [doctl](/doctl): DigitalOcean API 的官方命令行工具。
-- [drive](/drive): 用于命令行的 Google Drive 客户端
+- [drive](/drive): 开源的第三方 Google Drive 命令行客户端
 - [eas-cli](/eas-cli): Expo 应用服务(EAS)是世博会背后的团队为世博会和 React 本地应用提供的深度集成云服务
 - [fastly](/fastly): fastly 是一个开源命令行工具，用于与 Fastly API 交互。使用它来创建服务、管理后端和域、上传 VCL 或构建和部署计算包
 - [firebase-tools](/firebase-tools): Firebase 命令行界面 (CLI) 工具可用于从命令行测试、管理和部署 Firebase 项目
@@ -2175,36 +2173,27 @@ x install <软件名>
 
 ### 终端/TUI
 
-- [adembc-lazyssh](/adembc-lazyssh): 灵感来自 lazydocker 和 k9s 的终端 SSH 管理器，用 Go 编写
 - [adguardian](/adguardian): 用于监控 AdGuard Home 实例的终端工具
 - [adsb-tui](/adsb-tui): 基于 ADS-B 数据的现代航班跟踪终端界面，以美观表格展示实时航班信息、国旗与航线
 - [aic](/aic): 获取 AI 编程助手最新更新日志的 CLI，覆盖 Claude Code、Codex、Gemini CLI 等
 - [alacritty](/alacritty): Alacritty 是一个现代终端模拟器，具有合理的默认值，但允许进行广泛的配置
 - [amux](/amux): 轻松并行运行多个编程 Agent 的 TUI
-- [ankitpokhrel-jira-cli](/ankitpokhrel-jira-cli): 功能丰富的交互式 Jira 命令行工具
 - [aptui](/aptui): 面向 APT 系 Linux 发行版的 TUI 包管理器
 - [asciigraph](/asciigraph): 在命令行应用程序中制作轻量级 ASCII 线图╭┈╯，无需其他依赖项
-- [ashish0kumar-stormy](/ashish0kumar-stormy): 极简的 neofetch 风格天气 CLI
-- [bgreenwell-lstr](/bgreenwell-lstr): 用 Rust 编写的快速、极简目录树查看器
 - [bitchat-tui](/bitchat-tui): 终端内的安全、匿名 P2P 蓝牙聊天，Rust 实现的离网加密 TUI 即时通讯
 - [blink](/blink): 最小的 x86-64-linux 模拟器
 - [cfonts](/cfonts): 用于在控制台中显示好看的 ANSI 字体
 - [chatuino](/chatuino): 功能丰富的 TUI Twitch IRC 客户端
 - [cheznav](/cheznav): chezmoi 的 TUI 界面
 - [clin](/clin): 灵感来自 Obsidian 的 TUI 笔记管理应用
-- [coastalwhite-lemurs](/coastalwhite-lemurs): 用 Rust 编写的可定制 TUI 显示/登录管理器
 - [concord](/concord): 功能丰富的 Discord TUI 客户端
 - [cowsay](/cowsay): Neo Cowsay 是用 Go 编写的。这个 cowsay 是原始 cowsay 的扩展。添加了更多有趣的选项，并且可以用作库
-- [cretezy-lazyjj](/cretezy-lazyjj): Jujutsu/jj 的 TUI 界面
 - [cull](/cull): 交互式 TUI 磁盘空间分析器
 - [darya](/darya): 带 TUI 和实时矩形树的磁盘占用分析器
 - [daylight](/daylight): 追踪日出与日落时间的命令行工具
-- [ddworken-hishtory](/ddworken-hishtory): 可同步、可检索、带上下文的 Shell 历史记录
 - [dealve-tui](/dealve-tui): 在终端中淘游戏折扣
 - [depsguard](/depsguard): 加固包管理器配置以抵御供应链攻击
-- [dimonomid-nerdlog](/dimonomid-nerdlog): 快速、远程优先、多主机的 TUI 日志查看器，带时间线直方图，无需中心服务器
 - [envx](/envx): 面向开发者的安全强大的环境变量管理器，提供直观 TUI 与完整 CLI
-- [eugeny-tabby](/eugeny-tabby): Tabby 是 Windows 标准终端 (conhost)、PowerShell ISE、PuTTY、macOS Terminal.app 和 iTerm 的替代品
 - [filessh](/filessh): 面向远程服务器的快速便捷 TUI 文件浏览器
 - [fm](/fm): 终端文件管理器
 - [fnug](/fnug): 一个在终端中同时运行所有 lint、测试和命令的 多路复用器
@@ -2224,7 +2213,6 @@ x install <软件名>
 - [hyper](/hyper): hyper 是基于 web 技术的终端
 - [hzfind](/hzfind): 寻找 Hetzner 专用服务器拍卖最佳性价比的 TUI，内置 PassMark CPU 跑分
 - [jira-cli](/jira-cli): 功能丰富的交互式 Jira 命令行工具
-- [jonas-grgt-ktea](/jonas-grgt-ktea): Kafka 的 TUI 客户端
 - [jql](/jql): JSON 查询语言 CLI 工具
 - [kanban-python](/kanban-python): 用 Python 编写的终端看板应用程序，可提高您的工作效率🚀
 - [kaskade](/kaskade): Kaskade 是一个用于 Apache Kafka 的文本用户界面（TUI）。
@@ -2237,9 +2225,7 @@ x install <软件名>
 - [lsix](/lsix): 像 “ls”，但用于图像。使用 sixel 图形在终端中显示缩略图。
 - [lstr](/lstr): 用 Rust 编写的快速、极简目录树查看器
 - [mac-cleanup-go](/mac-cleanup-go): macOS 清理 TUI，扫描缓存与日志、显示大小与路径，可在移入废纸篓前选择性删除
-- [macmod-godap](/macmod-godap): 功能完整的 LDAP TUI
 - [manly](/manly): 一个用于在终端中查看手册页面的 TUI。
-- [matheus-git-systemd-manager-tui](/matheus-git-systemd-manager-tui): 管理 systemd 服务的 TUI 应用
 - [mcp-probe](/mcp-probe): Rust 实现的 MCP 客户端库与调试工具集，既是构建 MCP 集成的生产级 SDK，也是交互式调试器核心
 - [models](/models): 浏览各 AI 供应商模型、跑分、编程 Agent 与状态的 TUI 和 CLI
 - [moribito](/moribito): 基于终端的 LDAP 浏览器，可遍历目录树、记录和自定义 LDAP 查询
@@ -2259,7 +2245,6 @@ x install <软件名>
 - [rio](/rio): Rio 是一个终端，旨在随处运行，可以作为原生桌面应用程序使用 Rust 编写，甚至通过 WebAssembly 在浏览器中运行。
 - [screen](/screen): Screen 是一个全屏窗口管理器，它在多个进程（通常是交互式 shell）之间复用物理终端
 - [sdrtop](/sdrtop): 面向软件无线电的终端监测工具，提供实时频谱、瀑布图、解调、测量和 SigMF 录制
-- [sharkdp-numbat](/sharkdp-numbat): 支持物理量纲与单位的静态类型科学计算编程语言
 - [snowmachine](/snowmachine): 在终端中模拟下雪效果的小工具
 - [spiel](/spiel): 使用终端显示丰富样式的演示文稿的 CLI 工具和框架。
 - [ssh-list](/ssh-list): 带 TUI 界面的 SSH 连接管理器
@@ -2462,12 +2447,12 @@ x install <软件名>
 - [browser-use](/browser-use): 让 AI Agent 轻松接入并自动化网站任务的工具
 - [browsh](/browsh): Browsh 是一个完全现代化的基于文本的浏览器。
 - [capture-website-cli](/capture-website-cli): 从命令行捕获网站的屏幕截图
+- [chrome](/chrome): Google Chrome 是一个由 Google 开发的快速、安全的网页浏览器，基于 Blink 引擎。
 - [chromium](/chromium): Chromium 是 Google Chrome 的开源上游项目，提供同源代码但无 Google 专有服务。
 - [ddgr](/ddgr): ddgr 是一个命令行实用程序，用于从终端搜索 DuckDuckGo（html 版本）
 - [edge](/edge): Microsoft Edge 是 Microsoft 的 Chromium 浏览器，与 Windows 深度集成，内置 Copilot AI。
 - [elinks](/elinks): ELinks 是一款功能丰富、先进且成熟的文本模式网页浏览器，支持 HTTP、FTP 等协议。
 - [firefox](/firefox): 火狐是自由及开源，由 Mozilla 基金会及其子公司 Mozilla 公司开发的网页浏览器
-- [google-chrome](/google-chrome): Google Chrome 是一个由 Google 开发的快速、安全的网页浏览器，基于 Blink 引擎。
 - [gotty](/gotty): 将终端共享为 Web 应用程序
 - [jekyll](/jekyll): Jekyll 是一个简单的、博客感知的静态站点生成器，非常适合个人、项目或组织站点
 - [librewolf](/librewolf): LibreWolf 是 Firefox 的无遥测分支，移除了所有 Mozilla 跟踪并强化隐私默认。
@@ -2590,7 +2575,7 @@ x install <软件名>
 - [wego](/wego): 终端的天气应用程序
 - [xlings](/xlings): 一个用于编程开发、学习和课程搭建的开发者工具集
 - [zrok](/zrok): 基于 OpenZiti 构建的地理规模、下一代点对点共享平台。
-- [zsh](/zsh): Zsh patched to support Actually Portable Executables git://git.code.sf.net/p/zsh/code (upstream pending)
+- [zsh](/zsh): Zsh 是功能强大的交互式 Unix shell，也可用作脚本解释器
 
 ### temp
 
