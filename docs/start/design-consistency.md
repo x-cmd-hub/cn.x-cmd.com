@@ -33,7 +33,6 @@ x env try jq
 | 主题管理 | [`x theme`](/mod/theme.md)、[`x starship`](/mod/starship.md)、[`x ohmyposh`](/mod/ohmyposh.md) |
 | 包管理 | [`x pixi`](/mod/pixi.md)（[`x pixi use <pkg>`](/mod/pixi.md)）、[`x asdf`](/mod/asdf.md)（[`x asdf use <pkg>`](/mod/asdf.md)）、[`x cosmo`](/mod/cosmo.md)（[`x cosmo use <pkg>`](/mod/cosmo.md)） |
 :::
-:::
 
 :::li 为何不用 install/setup？
 刻意避开 `install`、`setup` 甚至 `global` 这类术语。这些术语已被广泛使用，但不同命令对此有不同解释，导致大量偏差。
@@ -51,7 +50,7 @@ x-cmd 在技术文档中尽量（尽管很难）避免使用"安装"概念，而
 
 该子命令统一返回标准帮助文档，通常附带 tldr 示例及参数说明。每项参数说明通常只占一行；若出现第二行，则为补充信息，第二行及以后内容设置为灰色。
 :::
-:::
+::::
 
 :::details 帮助文档的目标用户 {open}
 帮助文档不会为人类用户和初学者提供过多说明：
@@ -126,4 +125,3 @@ x-cmd 在「建立环境」与「还原环境」这一对语义场景中，统�
 x agent setup
 x agent tdown
 ```
-

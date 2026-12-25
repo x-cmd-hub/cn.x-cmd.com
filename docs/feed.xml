@@ -4,7 +4,7 @@
         <title>X-CMD Blog</title>
         <link>https://cn.x-cmd.com/blog/</link>
         <description>X-CMD 官方博客，分享命令行工具、开发技巧与技术洞察。</description>
-        <lastBuildDate>Fri, 25 Dec 2026 11:43:05 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 25 Dec 2026 12:16:51 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <image>
@@ -25,12 +25,12 @@
             <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[全民养虾还不到一年，腾讯“龙虾”正式停运]]></title>
+            <title><![CDATA[全民养虾还不到一年，腾讯龙虾正式停运]]></title>
             <link>https://cn.x-cmd.com/blog/261225-tencent-qclaw-shutdown/</link>
             <guid isPermaLink="false">https://cn.x-cmd.com/blog/261225-tencent-qclaw-shutdown/</guid>
             <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[QClaw 正式停运：12 月 24 日零点停止运营，从 3 月内测算起运营仅 9 个多月；用户可在 2027 年 3 月 24 日前下载配置、记忆、Agent 人格和对话记录等本地数据备份；Claw 系集体转向：腾讯资源集中到…（2026-12-25 · X-CMD Blog）]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>QClaw 正式停运</strong>：12 月 24 日零点停止运营，从 3 月内测算起运营仅 9 个多月；用户可在 2027 年 3 月 24 日前下载配置、记忆、Agent 人格和对话记录等本地数据备份。</li><li><strong>Claw 系集体转向</strong>：腾讯资源集中到 WorkBuddy；JVS Claw 退出个人端尝鲜市场、ArkClaw 调整套餐权益、Kimi Claw 更新维护放缓。</li><li><strong>用户数据</strong>：近七成用户在前两周就放弃使用；23.5% 专门为 OpenClaw 新购 Mac mini，41% 每月花费超过 200 元；96.1% 的停用者仍愿意重新使用。</li><li><strong>安全顾虑</strong>：CNNVD 统计显示，2026 年 1—3 月披露的 OpenClaw 相关漏洞达 82 个，其中超危 12 个、高危 21 个。</li></ul><p><a href="https://cn.x-cmd.com/blog/261225-tencent-qclaw-shutdown/">阅读原文<a/></p>]]></content:encoded>
+            <description><![CDATA[QClaw 正式停运：12 月 24 日零点停止运营，从 3 月内测算起运营仅 9 个多月；用户可在 2027 年 3 月 24 日前把配置、记忆、Agent 人格和对话记录打包导出；「龙虾」集体分化：阿里云的 JVS Claw…（2026-12-25 · X-CMD Blog）]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>QClaw 正式停运</strong>：12 月 24 日零点停止运营，从 3 月内测算起运营仅 9 个多月；用户可在 2027 年 3 月 24 日前把配置、记忆、Agent 人格和对话记录打包导出。</li><li><strong>「龙虾」集体分化</strong>：阿里云的 JVS Claw 经历产品调整、字节 ArkClaw 收缩套餐权益、Kimi Claw 更新维护放缓，腾讯将资源集中到 WorkBuddy。</li><li><strong>用户数据</strong>：近七成用户前两周内放弃；23.5% 专门为 OpenClaw 新买 Mac mini，41% 每月花费超过 200 元；停用者中 96.1% 仍愿重新使用。</li><li><strong>安全顾虑</strong>：CNNVD 统计显示，2026 年 1—3 月披露的 OpenClaw 相关漏洞达 82 个，其中超危 12 个、高危 21 个。</li></ul><p><a href="https://cn.x-cmd.com/blog/261225-tencent-qclaw-shutdown/">阅读原文<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>

@@ -18,15 +18,23 @@ served across all architectures.
 ## Install (Debian / Ubuntu)
 
 ```sh
-# 1. Add the repository (unsigned for now → [trusted=yes])
+# 1. Install the public key (the repository is signed)
+sudo install -d -m 0755 /etc/apt/keyrings
+curl -fsSL https://www.x-cmd.com/deb/keys/x-cmd-official-signkey.asc \
+  | sudo gpg --dearmor -o /etc/apt/keyrings/x-cmd-archive-keyring.gpg
+
+# 2. Add the repository (signed-by ⇒ apt verifies the index)
 sudo install -m 0644 \
   <(curl -fsSL https://www.x-cmd.com/deb/x-cmd.list) \
   /etc/apt/sources.list.d/x-cmd.list
 
-# 2. Install x-cmd
+# 3. Install
 sudo apt update
 sudo apt install -y x-cmd
 ```
+
+No `[trusted=yes]` — the index is signed with the key from step 1, and apt
+verifies it. If you see `NO_PUBKEY`, the key in step 1 is not in place.
 
 Or, as a one-liner:
 
@@ -51,7 +59,7 @@ This repository currently carries four packages:
 | Package | Version | Architectures | What it does |
 | --- | --- | --- | --- |
 | `x-cmd` | 0.9.9 | all | x-cmd itself: a bootstrapper for 1000+ command line tools (a POSIX shell library) |
-| `spinip` | 0.4.1 | amd64 / arm64 | Speed-pin the fastest edge IPs into `/etc/hosts` (a zero-daemon Zig CLI) |
+| `spinip` | 0.5.0 | amd64 / arm64 | Speed-pin the fastest edge IPs into `/etc/hosts` (a zero-daemon Zig CLI) |
 | `token-actuary` | 0.1.2 | amd64 / arm64 | Audit LLM API tokens and usage |
 | `zhhz` | 0.8.4 | amd64 / arm64 | Simplified/Traditional Chinese conversion (a pure-Rust OpenCC reimplementation) |
 
@@ -134,9 +142,9 @@ and compare its SHA-256:
 curl -fsSL https://www.x-cmd.com/deb/dists/stable/main/binary-amd64/Packages | grep -A5 '^Package: spinip$'
 
 # download and check
-curl -fLO https://github.com/x-cmd/deb/releases/download/x-cmd-0.9.9/spinip_0.4.1_amd64.deb
-sha256sum spinip_0.4.1_amd64.deb
-sudo apt install ./spinip_0.4.1_amd64.deb
+curl -fLO https://github.com/x-cmd-pkgbuild/spinip/releases/download/spinip-0.5.0/spinip_0.5.0_amd64.deb
+sha256sum spinip_0.5.0_amd64.deb
+sudo apt install ./spinip_0.5.0_amd64.deb
 ```
 
 The public key lives in `keys/x-cmd-official-signkey.asc` (also at

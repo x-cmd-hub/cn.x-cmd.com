@@ -97,8 +97,8 @@ x font i nerd/CascadiaCode     # 安装 Cascadia Code Nerd Font
 `x font` 会自动检测你的操作系统并调选下载源，安装到对应系统的目录，并使用 `fc-cache` 刷新字体目录缓存
 :::
 
-:::li 列举 Nerd Fonts (`nerd` ls`)
-如果你不确定有哪些 Nerd Fonts / `nerd 可供安装，可以使用此命令查看支持的列表。
+:::li 列举 Nerd Fonts (`nerd ls`)
+如果你不确定有哪些 Nerd Fonts / `nerd` 可供安装，可以使用此命令查看支持的列表。
 ```bash
 x font nerd
 ## 或者
