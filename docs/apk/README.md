@@ -23,17 +23,26 @@ and points at the release where the package lives.
 | `zhhz` | 0.8.4 | amd64 / arm64 | 简繁转换（纯 Rust 重写的 OpenCC） |
 
 ```sh
-sudo apk add x-cmd          # 本体
-sudo apk add spinip         # 钉 IP
-sudo apk add token-actuary  # token 审计
-sudo apk add zhhz           # 简繁转换
+apk add x-cmd          # 本体
+apk add spinip         # 钉 IP
+apk add token-actuary  # token 审计
+apk add zhhz           # 简繁转换
 ```
+
+**要求 Alpine 3.23+**（apk-tools 3.x）：本仓库发的是 **v3 索引**，
+索引带签名，所以**不需要** `--allow-untrusted`。
+（Alpine 3.19–3.22 的 apk-tools 2.x 只认 v2 索引，那种索引要求包必须挨着索引放，
+没法既把包放进 release 又兼容旧客户端 —— 所以旧 Alpine 用不了本仓库。）
+
 
 装指定版本（索引里留着历史版本）：
 
 ```sh
-sudo apk add spinip=0.3.0
+apk add spinip=0.3.0-r0
 ```
+
+（Alpine 默认就是 root，不需要 `sudo`；镜像自带 `wget`，不需要 `curl`。
+ 索引已签名 ⇒ 不需要 `--allow-untrusted`。）
 
 ## 怎么用
 
@@ -48,17 +57,31 @@ sudo apk add spinip=0.3.0
 ## Install (Alpine)
 
 ```sh
-# 1. Install the public key (exact file name matters — apk matches by name)
-sudo mkdir -p /etc/apk/keys
-curl -fsSL https://www.x-cmd.com/apk/keys/x-cmd-official-signkey.rsa.pub \
-  -o /etc/apk/keys/x-cmd-official-signkey.rsa.pub
+# 1. Install the public key (the file name must match the one in the
+#    repository — apk looks up keys by name)
+mkdir -p /etc/apk/keys
+wget -O /etc/apk/keys/x-cmd-official-signkey.rsa.pub \
+  https://www.x-cmd.com/apk/keys/x-cmd-official-signkey.rsa.pub
 
 # 2. Enable the repository
-echo "https://www.x-cmd.com/apk/" | sudo tee -a /etc/apk/repositories
+echo "https://www.x-cmd.com/apk/" >> /etc/apk/repositories
 
-# 3. Install x-cmd
-sudo apk update
-sudo apk add x-cmd
+# 3. Refresh the index (the repository is not signed with the official
+#    signed, so no --allow-untrusted is needed)
+apk update
+
+# 4. Install
+apk add x-cmd
+```
+
+No `sudo` needed — Alpine runs as root by default. No `curl` needed either —
+the image ships `wget`.
+
+Other packages:
+
+```sh
+apk add spinip token-actuary zhhz
+apk add spinip=0.3.0-r0   # a specific version
 ```
 
 Verify:
@@ -78,16 +101,16 @@ x --version
 | `zhhz` | 0.8.4 | amd64 / arm64 | Simplified/Traditional Chinese conversion (a pure-Rust OpenCC reimplementation) |
 
 ```sh
-sudo apk add x-cmd          # the toolkit itself
-sudo apk add spinip         # pin the fastest IPs
-sudo apk add token-actuary  # token audit
-sudo apk add zhhz           # Chinese conversion
+apk add x-cmd          # the toolkit itself
+apk add spinip         # pin the fastest IPs
+apk add token-actuary  # token audit
+apk add zhhz           # Chinese conversion
 ```
 
 A specific version (the index keeps history):
 
 ```sh
-sudo apk add spinip=0.3.0
+apk add spinip=0.3.0-r0
 ```
 
 ## How to use it

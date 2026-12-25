@@ -60,7 +60,7 @@ Package: x-resvg
 Architecture: amd64
 Version: 1.0.0~dev
 Maintainer: x-cmd <admin@x-cmd.com>
-Filename: pool/main/x/x-resvg/x-resvg_1.0.0~dev_amd64.deb
+Filename: pool/main/x/x-resvg/x-resvg_1.0.0.dev_amd64.deb
 Size: 2281326
 MD5sum: e9ec036760ef644f2fab6192bc0bb24d
 SHA1: 1e0537db3e5d412ae9517048b44ed891cbfa5f45

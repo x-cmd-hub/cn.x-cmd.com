@@ -60,21 +60,7 @@ Package: x-resvg
 Architecture: arm64
 Version: 1.0.0~dev
 Maintainer: x-cmd <admin@x-cmd.com>
-Filename: pool/main/x/x-resvg-1.0.0~dev/x-resvg_1.0.0~dev_arm64.deb
-Size: 2042698
-MD5sum: 4bc81e8eac397dc9a52b614ac2c5cddf
-SHA1: aa1ebb3caef47b6b106efb0a5da98f70ec71a7ea
-SHA256: 9506cbf37d6e028ebb59b06b825a0a2ba5a8f4ad78a464ffebe8d4860f4c9919
-SHA512: 0b8a476aa0550d62049aa503d27f1d3d3ee9c4fadf3f30979771526441578f5270cf55bb2ef984b248619ac4a383fa4c86aa35af8b5506f91c73b845f59c5249
-Homepage: https://github.com/linebender/resvg
-Description: SVG renderer — rasterizes SVG to PNG/PDF; a Rust core with shims for several hosts.
-X-Cmd-Bin: resvg usvg
-
-Package: x-resvg
-Architecture: arm64
-Version: 1.0.0~dev
-Maintainer: x-cmd <admin@x-cmd.com>
-Filename: pool/main/x/x-resvg/x-resvg_1.0.0~dev_arm64.deb
+Filename: pool/main/x/x-resvg/x-resvg_1.0.0.dev_arm64.deb
 Size: 2042698
 MD5sum: 4bc81e8eac397dc9a52b614ac2c5cddf
 SHA1: aa1ebb3caef47b6b106efb0a5da98f70ec71a7ea

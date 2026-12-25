@@ -24,17 +24,24 @@ key, add the repository, install the package.
 
 ```sh
 # 1. Install the public key (the repository's signing key)
-sudo mkdir -p /etc/apk/keys
-curl -fsSL https://www.x-cmd.com/apk/keys/x-cmd-official-signkey.rsa.pub \
-  -o /etc/apk/keys/x-cmd-official-signkey.rsa.pub
+mkdir -p /etc/apk/keys
+wget -O /etc/apk/keys/x-cmd-official-signkey.rsa.pub \
+  https://www.x-cmd.com/apk/keys/x-cmd-official-signkey.rsa.pub
 
 # 2. Add the repository
-echo "https://www.x-cmd.com/apk/" | sudo tee -a /etc/apk/repositories
+echo "https://www.x-cmd.com/apk/" >> /etc/apk/repositories
 
 # 3. Install x-cmd
-sudo apk update
-sudo apk add x-cmd
+apk update
+apk add x-cmd
 ```
+
+**Requires Alpine 3.23+** (apk-tools 3.x): this repository publishes a **v3
+index**, and the index is signed — so you do **not** need `--allow-untrusted`.
+(apk-tools 2.x on Alpine 3.19–3.22 only reads v2 indexes, and a v2 index
+requires the packages to sit right next to it, which cannot be combined with
+keeping the packages in a release.)
+
 
 Verify:
 
@@ -79,8 +86,8 @@ wrong order, install the key and re-run `apk update`.
 If you would rather not touch `/etc/apk/repositories`:
 
 ```sh
-curl -fsSLO https://www.x-cmd.com/apk/x86_64/x-cmd-0.9.9-r0.apk
-sudo apk add --allow-untrusted ./x-cmd-0.9.9-r0.apk
+wget -O x-cmd-0.9.9-r0.apk https://www.x-cmd.com/apk/x86_64/x-cmd-0.9.9-r0.apk
+apk add ./x-cmd-0.9.9-r0.apk
 ```
 
 Packages are downloaded from releases; see
