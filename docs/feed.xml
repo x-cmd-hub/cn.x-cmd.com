@@ -4,7 +4,7 @@
         <title>X-CMD Blog</title>
         <link>https://cn.x-cmd.com/blog/</link>
         <description>X-CMD 官方博客，分享命令行工具、开发技巧与技术洞察。</description>
-        <lastBuildDate>Fri, 25 Dec 2026 03:13:45 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 25 Dec 2026 11:43:05 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <image>
@@ -14,6 +14,36 @@
         </image>
         <copyright>CC BY-NC-ND 4.0 2024 © 李均豪(Li Junhao)</copyright>
         <atom:link href="https://cn.x-cmd.com/feed.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[Claude Code 之父又放大招：亲授 12 条私藏用法，过去一年全变了]]></title>
+            <link>https://cn.x-cmd.com/blog/261225-claude-code-12-workflows/</link>
+            <guid isPermaLink="false">https://cn.x-cmd.com/blog/261225-claude-code-12-workflows/</guid>
+            <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[95% 的活在 Projects 里：Boris Cherny 现在几乎不用 CLI，95% 的工作放在 Projects，剩下 5% 走 Slack Tag；任务丢给 Claude，由多个 Subagents 并行完成；主要开发…（2026-12-25 · X-CMD Blog）]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>95% 的活在 Projects 里</strong>：Boris Cherny 现在几乎不用 CLI，<strong>95% 的工作放在 Projects</strong>，剩下 5% 走 Slack Tag；任务丢给 Claude，由多个 Subagents 并行完成。</li><li><strong>主要开发搬到了云端</strong>：半年前迁过去之后，Claude 能连跑数小时、数天甚至数周，本地会话只留排查 Wi-Fi 和清盘用。</li><li><strong>Auto Mode 减少确认打断</strong>：不是取消权限，而是让另一个 Claude 判断这次调用该不该放行，规则还能用 <code>/permissions</code> 调。</li><li><strong>让 Claude 自己验收</strong>：给真实的验证环境（iOS Simulator、Claude Chrome 扩展、Docker），把构建与检查步骤写进 <code>.claude/skills/verify/SKILL.md</code>。</li><li><strong>提示词变短，目标更清楚</strong>：不再规定每一步，而是给目标、数据来源和周期——「修复所有不稳定测试的根本原因，用 CI 数据找问题，尽可能全面，每周执行一次」。</li></ul><p><a href="https://cn.x-cmd.com/blog/261225-claude-code-12-workflows/">阅读原文<a/></p>]]></content:encoded>
+            <author>official@x-cmd.com (X-CMD Blog)</author>
+            <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[全民养虾还不到一年，腾讯“龙虾”正式停运]]></title>
+            <link>https://cn.x-cmd.com/blog/261225-tencent-qclaw-shutdown/</link>
+            <guid isPermaLink="false">https://cn.x-cmd.com/blog/261225-tencent-qclaw-shutdown/</guid>
+            <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[QClaw 正式停运：12 月 24 日零点停止运营，从 3 月内测算起运营仅 9 个多月；用户可在 2027 年 3 月 24 日前下载配置、记忆、Agent 人格和对话记录等本地数据备份；Claw 系集体转向：腾讯资源集中到…（2026-12-25 · X-CMD Blog）]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>QClaw 正式停运</strong>：12 月 24 日零点停止运营，从 3 月内测算起运营仅 9 个多月；用户可在 2027 年 3 月 24 日前下载配置、记忆、Agent 人格和对话记录等本地数据备份。</li><li><strong>Claw 系集体转向</strong>：腾讯资源集中到 WorkBuddy；JVS Claw 退出个人端尝鲜市场、ArkClaw 调整套餐权益、Kimi Claw 更新维护放缓。</li><li><strong>用户数据</strong>：近七成用户在前两周就放弃使用；23.5% 专门为 OpenClaw 新购 Mac mini，41% 每月花费超过 200 元；96.1% 的停用者仍愿意重新使用。</li><li><strong>安全顾虑</strong>：CNNVD 统计显示，2026 年 1—3 月披露的 OpenClaw 相关漏洞达 82 个，其中超危 12 个、高危 21 个。</li></ul><p><a href="https://cn.x-cmd.com/blog/261225-tencent-qclaw-shutdown/">阅读原文<a/></p>]]></content:encoded>
+            <author>official@x-cmd.com (X-CMD Blog)</author>
+            <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[10 美元买下，9900 万美元成交，域名炒家到底有多暴利？]]></title>
+            <link>https://cn.x-cmd.com/blog/261224-domain-flipping/</link>
+            <guid isPermaLink="false">https://cn.x-cmd.com/blog/261224-domain-flipping/</guid>
+            <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[注册费 10 美元，转手卖几千万：AI.com 成交 7000 万美元，Shop.com 达 9900 万美元；仅 2026 年成交价最高的 25 个域名，合计就超过 2 亿美元；4 亿域名，只有一半在用：截至 2026 年，全球…（2026-12-24 · X-CMD Blog）]]></description>
+            <content:encoded><![CDATA[<p><b>TLDR</b></p><ul><li><strong>注册费 10 美元，转手卖几千万</strong>：<code>AI.com</code> 成交 <strong>7000 万美元</strong>，<code>Shop.com</code> 达 <strong>9900 万美元</strong>；仅 2026 年成交价最高的 25 个域名，合计就超过 <strong>2 亿美元</strong>。</li><li><strong>4 亿域名，只有一半在用</strong>：截至 2026 年，全球注册域名超过 <strong>4 亿个</strong>，真正对应活跃网站的约 <strong>2.18 亿个</strong>，剩下接近一半没有活跃网站。</li><li><strong>短字符早就抢光了</strong>：1～5 位的短字符域名约 <strong>94% 已经被注册</strong>，留给后来者的空间极小。</li><li><strong>.com 仍占高价主流</strong>：公开成交的 Top 25 里 <code>.com</code> 占 <strong>22 席</strong>、<code>.ai</code> 只有 3 席，中位成交价 <strong>75 万美元</strong>，11 笔超过 100 万美元。</li><li><strong>新后缀续费率低得惊人</strong>：<code>.org</code> 86.2%，<code>.com</code>/<code>.net</code> 合计 75.3%，新后缀均值约 32%，<code>.shop</code> 只有 <strong>12.2%</strong>——首年注册 100 个，第二年只剩约 12 个继续付费。</li></ul><p><a href="https://cn.x-cmd.com/blog/261224-domain-flipping/">阅读原文<a/></p>]]></content:encoded>
+            <author>official@x-cmd.com (X-CMD Blog)</author>
+            <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
+        </item>
         <item>
             <title><![CDATA[单款外挂吸金 7700 万美元，年产值 85 亿：寄生在游戏圈的黑产有多疯狂？]]></title>
             <link>https://cn.x-cmd.com/blog/261224-game-cheat-economy/</link>
@@ -2979,36 +3009,6 @@
             <pubDate>Thu, 13 Nov 2025 00:00:00 GMT</pubDate>
             <description><![CDATA[Heroku 正式宣布支持 .NET 10 LTS 版本，开发者现在可以在 Heroku 上构建和运行 .NET 10 应用。新版本带来了文件式应用（file-based apps）和 .slnx 解决方案文件等特性，简化了部署流…（2025-11-13 · X-CMD Blog）]]></description>
             <content:encoded><![CDATA[<p><b>TLDR</b></p><p>Heroku 正式宣布支持 .NET 10 LTS 版本，开发者现在可以在 Heroku 上构建和运行 .NET 10 应用。新版本带来了文件式应用（file-based apps）和 <code>.slnx</code> 解决方案文件等特性，简化了部署流程。Heroku CI 也将自动支持 .NET 10 的测试平台。文章强调了 .NET 10 作为 LTS 版本的稳定性，并建议开发者规划迁移，同时提供了迁移指南和资源。</p><p><a href="https://cn.x-cmd.com/blog/251113/">阅读原文<a/></p>]]></content:encoded>
-            <author>official@x-cmd.com (X-CMD Blog)</author>
-            <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[Gemini API 重磅更新：File Search Tool 登场，让你的数据赋能 AI 更精准！]]></title>
-            <link>https://cn.x-cmd.com/blog/251112/</link>
-            <guid isPermaLink="false">https://cn.x-cmd.com/blog/251112/</guid>
-            <pubDate>Wed, 12 Nov 2025 00:00:00 GMT</pubDate>
-            <description><![CDATA[Google Gemini API 推出了全新的 File Search Tool，这是一个完全托管的 RAG（检索增强生成）系统，旨在简化开发者将自定义数据集成到 Gemini 模型中的流程。该工具负责文件存储、分块、嵌入生成和…（2025-11-12 · X-CMD Blog）]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><p>Google Gemini API 推出了全新的 File Search Tool，这是一个完全托管的 RAG（检索增强生成）系统，旨在简化开发者将自定义数据集成到 Gemini 模型中的流程。该工具负责文件存储、分块、嵌入生成和上下文注入，开发者只需支付初始索引的费用（每百万 tokens 0.15 美元），查询时的嵌入生成和存储免费。File Search Tool 支持多种文件格式，并能在响应中自动提供引用来源，已在支持机器人、知识助手和内容平台等场景中得到应用。</p><p><a href="https://cn.x-cmd.com/blog/251112/">阅读原文<a/></p>]]></content:encoded>
-            <author>official@x-cmd.com (X-CMD Blog)</author>
-            <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[X-CMD v0.7.3 发布：skill 功能交互性增强，chat 会话管理优化]]></title>
-            <link>https://cn.x-cmd.com/blog/251111/</link>
-            <guid isPermaLink="false">https://cn.x-cmd.com/blog/251111/</guid>
-            <pubDate>Tue, 11 Nov 2025 00:00:00 GMT</pubDate>
-            <description><![CDATA[X-CMD 发布 v0.7.3 版本，主要更新包括：；skill 功能的 ll 命令现支持 fzf 进行交互式技能选择和预览；skill 功能新增 use 和 unuse 命令；chat REPL 模式新增 /export 命令以…（2025-11-11 · X-CMD Blog）]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><p>X-CMD 发布 v0.7.3 版本，主要更新包括：</p><ul><li><code>skill</code> 功能的 <code>ll</code> 命令现支持 <code>fzf</code> 进行交互式技能选择和预览；</li><li><code>skill</code> 功能新增 <code>use</code> 和 <code>unuse</code> 命令；</li><li><code>chat</code> REPL 模式新增 <code>/export</code> 命令以导出对话内容，并支持通过 <code>fzf</code> 交互式管理会话历史。</li></ul><p><a href="https://cn.x-cmd.com/blog/251111/">阅读原文<a/></p>]]></content:encoded>
-            <author>official@x-cmd.com (X-CMD Blog)</author>
-            <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[cURL 8.17.0 发布：弃用旧支持，新增 API，性能与安全全面升级！]]></title>
-            <link>https://cn.x-cmd.com/blog/251110/</link>
-            <guid isPermaLink="false">https://cn.x-cmd.com/blog/251110/</guid>
-            <pubDate>Mon, 10 Nov 2025 00:00:00 GMT</pubDate>
-            <description><![CDATA[cURL 8.17.0 版本已发布，本次更新包含 11 项主要变更，并修复了 448 个 bug。值得关注的是，本次发布修复了一个 CVE-2025-10966 安全漏洞，该漏洞涉及 wolfSSH 后端 SFTP 主机验证缺失…（2025-11-10 · X-CMD Blog）]]></description>
-            <content:encoded><![CDATA[<p><b>TLDR</b></p><p>cURL 8.17.0 版本已发布，本次更新包含 11 项主要变更，并修复了 448 个 bug。值得关注的是，本次发布修复了一个 CVE-2025-10966 安全漏洞，该漏洞涉及 wolfSSH 后端 SFTP 主机验证缺失。此外，新版本弃用了对 Heimdal、winbuild 构建系统、Kerberos FTP 和 wolfSSH 的支持，并提高了 libssh2 的最低要求至 1.9.0。其他更新包括新增 libcurl 的 <code>curl_multi_notify_enable</code> API，进度条显示优化，以及对 Apple 原生 CA 证书存储的支持。</p><p><a href="https://cn.x-cmd.com/blog/251110/">阅读原文<a/></p>]]></content:encoded>
             <author>official@x-cmd.com (X-CMD Blog)</author>
             <enclosure url="https://cn.x-cmd.com/og.png" length="0" type="image/png"/>
         </item>

@@ -84,8 +84,8 @@
     "contentChangedAt": "2026-10-31T10:51:50Z"
   },
   "/blog/": {
-    "contentHash": "sha256:e0f22a5860c0ba6054374d9967ab1714e9326aaaa1cebd8eca715bff7a99023a",
-    "contentChangedAt": "2026-12-24T18:56:31Z"
+    "contentHash": "sha256:55ff5c50b7889d8244e91adfea0b0b2280a7d4cab758ff517848f72c87183da8",
+    "contentChangedAt": "2026-12-25T11:42:22Z"
   },
   "/blog/240503/": {
     "contentHash": "sha256:38a8a2d4d0f759edd7d89864ab90b4f4d06d323699a14e5488caf8b3fd6d404c",
@@ -3491,9 +3491,21 @@
     "contentHash": "sha256:50837dc8759f629129b40e6af7ed85bfdaadec8b33ee6851c1fabfd7dc9a1814",
     "contentChangedAt": "2026-12-24T03:15:19Z"
   },
+  "/blog/261224-domain-flipping/": {
+    "contentHash": "sha256:87e872fb5e794328b973986125f73615c7a3ccaefafc64d8f63b98c0cdf6c192",
+    "contentChangedAt": "2026-12-25T11:42:22Z"
+  },
   "/blog/261224-game-cheat-economy/": {
     "contentHash": "sha256:bfb76f3ad4643b0c1cb1a7d2de7ac304cc2c9d3254561e4b7dffe75047e010ee",
     "contentChangedAt": "2026-12-24T18:56:31Z"
+  },
+  "/blog/261225-claude-code-12-workflows/": {
+    "contentHash": "sha256:e5152e3023e7b6eb2ffe853f798be9b2d136c8e8ea8b0657e0c4f331ddfd1eef",
+    "contentChangedAt": "2026-12-25T11:42:22Z"
+  },
+  "/blog/261225-tencent-qclaw-shutdown/": {
+    "contentHash": "sha256:fa5bbc6712e5e8bb0919119d843f0e5f606bcb1c331894c87c95d91e30e0f12c",
+    "contentChangedAt": "2026-12-25T11:42:22Z"
   },
   "/contact/": {
     "contentHash": "sha256:01badff0ed2a5b13744a644f14bba55e414b9d16e983d71b663bf05253b87d1c",
