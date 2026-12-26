@@ -4436,8 +4436,8 @@
     "contentChangedAt": "2026-12-25T08:35:56Z"
   },
   "/install/atomgit-cli/": {
-    "contentHash": "sha256:177751aa85a782db976f4802f9c88ce1f8fcc80a1f6721ec9814e2c0abb664d7",
-    "contentChangedAt": "2026-12-24T18:56:31Z"
+    "contentHash": "sha256:5e3a2daba4459ca680fac75a9f98f2f3a5b4cd426214f9603fba155959171052",
+    "contentChangedAt": "2026-12-26T03:00:03Z"
   },
   "/install/atomicparsley/": {
     "contentHash": "sha256:37ac6c9734f64773c5edfc76216722904efa4b5906108c02dafce847b75a4803",
